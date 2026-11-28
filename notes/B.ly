@@ -4,10 +4,545 @@ KyrieBasso = {
   \relative c {
     \clef bass
     \key c \major \time 4/4 \autoBeamOff \tempoKyrie
-    
+    \mvTr c4.\fE^\tuttiE c8 c4 r
+    b4. b8 b4 r
+    a4. a8 as4 as \noBreak
+    g2 g4 r\fermata \bar "||"
+    \time 3/4 \tempoKyrieB
+      \once \override Staff.TimeSignature.style = #'single-number
+      c4( e) c \noBreak %5
+    g( h) g
+    c f, g
+    h c r
+    f,2 f4
+    c'2 c4 %10
+    g h c
+    g' g, r
+    g'2 g4
+    g2 g4
+    fis?2. %15
+    g4 g, r
+    c2 c4
+    c2( h4)
+    a( a') g
+    fis2 g4 %20
+    c,( d) d
+    g, r8 g' fis([ d)]
+    g4 r8 g fis([ d)]
+    g e c([ a] d4)
+    g, r8 g'\p fis([ d)] %25
+    g4 r8 g fis([ d)]
+    g\fE e c([ a] d4)
+    g, r r
+    R2.*4 %32
+    g'2.
+    g
+    g2 d4 %35
+    fis g r
+    c,2 c4
+    c2 h4
+    c c' cis
+    d d, r %40
+    d2 d4
+    d2 d'4
+    c h a
+    e' e, r
+    d2 d4 %45
+    c2.
+    cis2 cis4
+    d2 d4
+    dis dis dis
+    d2 c4 %50
+    d e2
+    a,4 r8 a' gis([ e)]
+    a4 r8 a gis([ e])
+    a f d4( e)
+    a, r r %55
+    R2.*3
+    c4( e) c
+    g( h) g %60
+    c c c
+    g c r
+    c2 c4
+    c2 c4
+    g( a) h %65
+    c r r
+    c4.\ffE c8\pE c c
+    c4 c r
+    c4.\ffE c8\pE c c
+    c4 c r %70
+    d4.\fE d8 c^\critnote c
+    h2 c4
+    f f f8 f
+    f2 e4
+    f g( g,) %75
+    c r8 c h([ g)]
+    c4 r8 c h([ g)]
+    c a f4( g)
+    c r8 c\p h([ g)]
+    c4 r8 c h([ g)] %80
+    c\f a' f4( g)
+    c,8 f, g2
+    c4 r r
+    R2.*6 %89
+    R2.\fermata \bar "||" %90 finis
   }
 }
 
 KyrieBassoLyrics = \lyricmode {
+  Ky -- ri -- e,
+  Ky -- ri -- e,
+  Ky -- ri -- e e --
+  lei -- son.
+  Ky -- ri -- %5
+  e __ e --
+  lei -- son, e --
+  lei -- son,
+  Ky -- ri --
+  e e -- %10
+  lei -- son, e --
+  lei -- son,
+  Ky -- ri --
+  e e --
+  lei -- %15
+  _ son,
+  Ky -- ri --
+  e, __
+  Ky -- ri --
+  e e -- %20
+  le -- i --
+  son, e -- lei --
+  son, e -- lei --
+  son, e -- lei --
+  son, e -- lei -- %25
+  son, e -- lei --
+  son, e -- lei --
+  son.
 
+  Ky -- %33
+  ri --
+  e e -- %35
+  lei -- son,
+  Ky -- ri --
+  e e --
+  lei -- son, e --
+  lei -- son, %40
+  Ky -- ri --
+  e e --
+  lei -- son, e --
+  lei -- son,
+  Ky -- ri -- %45
+  e,
+  Ky -- ri --
+  e e --
+  lei -- son, e --
+  lei -- son, %50
+  e -- lei --
+  son, e -- lei --
+  son, e -- lei --
+  son, e -- lei --
+  son. %55
+
+  Ky -- ri -- %59
+  e __ e -- %70
+  lei -- son, e --
+  lei -- son,
+  Ky -- ri --
+  e e --
+  le -- i -- %65
+  son,
+  Ky -- ri -- e e --
+  lei -- son,
+  Ky -- ri -- e e --
+  lei -- son, %70
+  Ky -- ri -- e e --
+  lei -- son,
+  Ky -- ri -- e e --
+  lei -- son,
+  e -- lei -- %75
+  son, e -- lei --
+  son, e -- lei --
+  son, e -- lei --
+  son, e -- lei --
+  son, e -- lei -- %80
+  son, e -- lei --
+  son, e -- lei --
+  son. %83 fins
+}
+
+ChristeBasso = {
+  \relative c {
+    \clef bass
+    \twofourtime \key f \major \time 2/4 \autoBeamOff \tempoChriste
+      \set Score.currentBarNumber = #91
+    \partial 8 r8 R2*13 %103
+    r4 r8 \mvTr a'~\pE^\soloE
+    a[ fis] g g %105
+    g16([ e a g)] f8 a
+    \appoggiatura c16 b8 a16 g f8([ e)]\trill
+    f4 r
+    R2
+    r4 c %110
+    f f8 fis
+    g g, r g'
+    g2~
+    g~
+    \once \tieDashed g~ %115
+    g4 c,8 c
+    cis([ a)] d c
+    h([ g)] c c
+    f f16 f g8([ gis)]
+    a4 g!\f %120
+    f8([ e)] d([ f])
+    g4( g,)
+    c r8 a'
+    d, d r g
+    c, c r c %125
+    f f16 f g8([ g,)]
+    c4 r
+    R2*3 %130
+    r4 r8 e\pE
+    cis4( d8) r
+    r4 r8 c
+    f f16 f g8([ g,)]
+    c4 r %135
+    r8 a' d d,
+    r g c c,
+    f([ d] g4)
+    c, r
+    R2*4 %143
+    f4 es8 es
+    d([ c)] b b' %145
+    a4 b16([ a)] g([ f)]
+    f8 e r4
+    r r8 c
+    a'8.([ b16] a8[ g16 f)]
+    e4 r8 c %150
+    f4 r8 f
+    f8.[ g32 a] b16[ f b a]
+    g8[ g,] b h
+    c c r c
+    \once \tieDashed c2~ %155
+    c4 c8 c
+    e8.([\trillE f16)] g8 g
+    g16([ f b a)] a8 g
+    fis([ d)] g f
+    e([ c)] f f, %160
+    b4( c8[ cis)]
+    d4 c\f
+    b8([ b')] fis4
+    g f
+    e8([ c d e)] %165
+    f b, c4
+    f r8 d
+    g g, r c
+    f f, r f
+    b4( c) %170
+    f,8 r r d'\p
+    g g, r c
+    f4\crescE d
+    b( c)
+    f d\ff %175
+    b( c)
+    f, r
+    R2*2
+    R2\fermata \bar "||" %180 finis
+  }
+}
+
+ChristeBassoLyrics = \lyricmode {
+  Chri -- %104
+  ste e -- %105
+  lei -- son, e --
+  lei -- son, e -- lei --
+  son,
+
+  e -- %110
+  lei -- son, e --
+  lei -- son, e --
+  lei --
+
+  son, e -- %116
+  lei -- son, e --
+  lei -- son, e --
+  lei -- son, e --
+  lei -- son, Chri -- %120
+  ste e --
+  lei --
+  son, e --
+  lei -- son, e --
+  lei -- son, e -- %125
+  lei -- son, e -- lei --
+  son.
+
+  Chri -- %131
+  ste __
+  e --
+  lei -- son, e -- lei --
+  son, %135
+  e -- lei -- son,
+  Chri -- ste e --
+  lei --
+  son,
+
+  Chri -- ste e -- %144
+  lei -- son, e -- %145
+  lei -- son, e --
+  lei -- son,
+  e --
+  lei --
+  son, Chri -- %150
+  ste e --
+  lei -- _
+  _ son, e --
+  lei -- son, e --
+  lei -- %155
+  son, e --
+  lei -- son, e --
+  lei -- son, e --
+  lei -- son, e --
+  lei  son, e -- %160
+  lei --
+  son, Chri --
+  ste, Chri --
+  ste e --
+  lei -- %165
+  son, e -- lei --
+  son, e --
+  lei -- son, e --
+  lei -- son, e --
+  lei -- %170
+  son, e --
+  lei -- son, Chri --
+  ste e --
+  lei --
+  son, e -- %175
+  lei --
+  son. %177 finis
+}
+
+KyrieFugaBasso = {
+  \relative c {
+    \clef bass
+    \twotwotime \key c \major \time 2/2 \autoBeamOff \tempoKyrieFuga
+      \set Score.currentBarNumber = #181
+    \mvTr c2\fE^\tuttiE g'
+    a r4 g
+    f( e d e8[ f)]
+    g2 r4 f
+    e d c d8[ e] %185
+    f2 e
+    d1
+    c
+    r4 c' c h
+    a g fis e %190
+    d h' h a
+    g f! e d
+    e fis g2~
+    g f
+    e r %195
+    r4 f, a c
+    d e8[ f] g4 f
+    e g, a( h)
+    c1
+    f,4( g a2) %200
+    f( g)
+    e1
+    R1*6 %208
+    c'2 g'
+    a r4 g %210
+    f( e d e8[ f])
+    g2 r4 f
+    e d c d8[ e]
+    f2 e
+    d1 %215
+    c4 r r2
+    r4 f f e
+    d c h c8[ d]
+    e4 e e d
+    c h a h8[ c] %220
+    d2 g
+    f4( g8[ f)] e4 a,
+    d( f,) g2
+    f4 f'2 f,4
+    e( f) g( a8[ h] %225
+    c4 h) a f
+    g2( a)
+    f f'
+    g( a)
+    c, r %230
+    r g
+    d' e
+    r4 d c( h
+    a h8[ c)] d2
+    r4 c h a %235
+    g a8[ h] c2
+    d g,
+    d'1
+    g,
+    R1*6 %245
+    c2 g'
+    a r4 g
+    f( e d e8[ f)]
+    g2 r4 f
+    e d c d8[ e] %250
+    f2 e
+    d1
+    c4 r r2
+    R1*2 %255
+    r2 g
+    a1
+    d
+    e
+    a, %260
+    r4 e' e fis
+    gis a h c
+    d d, d e
+    f! g! a h
+    c h a2~ %265
+    a g~
+    g f~
+    f g
+    c,4 r r d
+    e fis g fis8[ e] %270
+    dis4 e h2
+    c4( e) f!( d)
+    c2 h
+    c( d)
+    g, r4 c %275
+    g2 g
+    c g'
+    a r4 g
+    f( e d e8[ f)]
+    g2 r4 f %280
+    e d c d8[ e]
+    f2 e
+    d1
+    e4 e, f2
+    g1~ %285
+    g~
+    g~
+    g~
+    g~
+    g~ %290
+    g~
+    g
+    c2 a4( f)
+    g1
+    c %295
+    R1*2
+    r4 a' f( g)
+    c,2 r
+    R1*2 %301
+    r4 a'\ff f( g)
+    c,2 r
+    R1\fermata \bar "|." %304 finis
+  }
+}
+
+KyrieFugaBassoLyrics = \lyricmode {
+  Ky -- ri -- %181
+  e e --
+  lei --
+  son, e --
+  lei -- _ _ _ %185
+  _ _
+  _
+  son,
+  e -- lei -- _
+  _ _ _ _ %190
+  son, e -- lei -- _
+  _ _ _ _
+  _ _ _
+  _
+  son, %195
+  e -- lei -- _
+  _ _ _ _
+  son, e -- lei --
+  son,
+  e -- %200
+  lei --
+  son,
+
+  Ky -- ri -- %209
+  e e -- %210
+  lei --
+  son, e --
+  lei -- _ _ _
+  _ _
+  _ %215
+  son,
+  e -- lei -- _
+  _ _ _ _
+  son, e -- lei -- _
+  _ _ _ _ %220
+  son, e --
+  lei -- son, e --
+  lei -- son,
+  Ky -- ri -- e
+  e -- lei -- %225
+  son, e --
+  lei --
+  son, e --
+  lei --
+  son, %230
+  e --
+  lei -- son,
+  e -- lei --
+  son,
+  e -- lei -- _ %235
+  _ _ _
+  _ _
+  _
+  son,
+
+  Ky -- ri -- %246
+  e e --
+  lei --
+  son, e --
+  lei -- _ _ _ %250
+  _ _
+  _
+  son,
+
+  e -- %256
+  lei --
+  _
+  _
+  son, %260
+  e -- lei -- _
+  _ _ _ _
+  son, e -- lei -- _
+  _ _ _ _
+  _ _ _ %265
+  _
+  _
+  _
+  son, e --
+  lei -- _ _ _ %270
+  _ _ son,
+  Ky -- ri --
+  e e --
+  lei --
+  son, e -- %275
+  lei -- son,
+  Ky -- ri --
+  e e --
+  lei --
+  son, e -- %280
+  lei -- _ _ _
+  _ _
+  _
+  son, e -- lei --
+  _ %285
+
+  son, e -- %293
+  lei --
+  son, %295
+
+  e -- lei -- %298
+  son,
+
+  e -- lei -- %302
+  son. %303 finis
 }

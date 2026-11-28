@@ -4,6 +4,86 @@ KyrieTimpani = {
   \relative c {
     \clef bass
     \key c \major \time 4/4 \tempoKyrie
-    
+    c4.\fE c8 c4 r
+    R1*2 \noBreak
+    r2 g4 r\fermata \bar "||"
+    \time 3/4 \tempoKyrieB
+      \once \override Staff.TimeSignature.style = #'single-number
+      c4 r c \noBreak %5
+    g r g
+    c r c
+    g c r
+    R2.*2 %10
+    r4 g c
+    g g r
+    R2.*9 %21
+    g4 r r
+    g r r
+    R2.
+    g4 r r %25
+    R2.*2
+    g4 r r
+    R2.*2 %30
+    c4 r r
+    R2.
+    g4 r r
+    g r r
+    g r r %35
+    R2.
+    c4 r r
+    R2.*18 %55
+    g4 r r
+    c r c
+    g g r
+    c r c
+    g r g %60
+    c r c
+    g c r
+    R2.*12 %74
+    r4 r g %75
+    c r r
+    c r r
+    R2.*4 %81
+    c4 r g
+    c r r
+    R2.*2 %85
+    r4 g-\critnote g
+    r r g
+    c r g
+    c c c
+    c r r\fermata \bar "||" %90 fnis
+  }
+}
+
+KyrieFugaTimpani = {
+  \relative c {
+    \clef bass
+    \twotwotime \key c \major \time 2/2 \tempoKyrieFuga
+      \set Score.currentBarNumber = #181
+    c2\fE g
+    c r
+    R1
+    g2 r
+    R1*2 %186
+    r2 g4 g8 g
+    c4 r r2
+    R1*6 %194
+    c2 r %195
+    R1*2
+    g2 r
+    R1*10 %208
+    c2 g
+    R1*29 %238
+    g4 r r2
+    R1*54 %293
+    g2 g4. g8
+    c4 r r2 %295
+    R1*2
+    c4 c8 c g4 g
+    c r r2
+    R1*2 %301
+    c4 c8 c g4 g8 g
+    c4 c8 c c4 c
+    c2 r\fermata \bar "|." %304 finis
   }
 }

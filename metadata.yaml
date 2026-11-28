@@ -4,7 +4,7 @@ composer:
 title: Missa Sancti Hermanni
 id: HerEy 1
 genre: mass
-scoring: S, A, T, B (solo), S, A, T, B (coro), 2 fl, 2 ob, 2 clno (C), timp (C–G), 2 vl, vla, vlc, b, org
+scoring: S, A, T, B (solo), S, A, T, B (coro), 2 fl, 2 ob, 2 clno (C), timp (C–G), 2 vl, b, org
 ark: 68748/e1jle1
 license: cc-by-sa-4.0
 sources:
@@ -17,5 +17,4 @@ sources:
 imslp:
 parts:
   ottoni: Clarino I, II in C\\Timpani in C–G
-  vla: Viole
   b: Violoncello \& Bassi

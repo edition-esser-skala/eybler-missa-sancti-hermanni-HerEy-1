@@ -4,6 +4,214 @@ KyrieOboeII = {
   \relative c' {
     \clef treble
     \key c \major \time 4/4 \tempoKyrie
-    
+    e'4.\fE e8 e4 r
+    e4. e8 e4 r
+    f4. f8 fis4. fis8
+    g8 r r4 h, r\fermata \bar "||"
+    \time 3/4 \tempoKyrieB
+      \once \override Staff.TimeSignature.style = #'single-number
+      c2. \noBreak %5
+    h
+    c4 f e
+    d c r
+    f2.
+    e %10
+    e4 d c
+    c h r
+    h2.
+    a
+    a %15
+    a4 g r
+    g2 g4
+    a2 h4
+    c a a
+    a2 g4 %20
+    a g fis
+    g r8 g fis a
+    g4 r8 g fis a
+    g4 g fis
+    g r r %25
+    R2.
+    r4 a2
+    h4 g2
+    fis4 a2
+    g4 h2 %30
+    g4 a h
+    g g fis
+    g2.
+    h
+    h %35
+    a4 g r
+    c2 c4
+    a2 h4
+    c a g
+    g fis r %40
+    a2 h4
+    gis2 gis4
+    a h a
+    a gis r
+    gis2. %45
+    a
+    cis?
+    f,
+    fis
+    gis2 a4~ %50
+    a8 h a4 gis
+    a8 e' e,2
+    e2.
+    c'8 a a4 gis
+    a2. %55
+    h
+    c4 \grace e8 d4 c
+    c h r
+    c2.
+    g %60
+    c4 d e
+    \grace e8 d4 c r
+    f2.
+    e
+    e2 d4 %65
+    c r r
+    a4. f8 f f
+    e8.\trillE d16 e4 r
+    a4. f8 f f
+    e8.\trill d16 e4 r %70
+    d'4. d8 d d
+    d2 c4
+    c4. d8 d c
+    h2 c4
+    f,16 g a f e4 d %75
+    e8 g g2
+    g2.
+    g8 c c4 h
+    c8 g g2\p
+    g2. %80
+    g8\fE c c4 h
+    c8 f e d c h
+    c4 c2
+    e2.
+    f4 d e %85
+    f8 d c4 h
+    c g2
+    c h4
+    c e e
+    e r r\fermata \bar "||" %90 finis
+  }
+}
+
+KyrieFugaOboeII = {
+  \relative c' {
+    \clef treble
+    \twotwotime \key c \major \time 2/2 \tempoKyrieFuga
+      \set Score.currentBarNumber = #181
+    R1*14 %194
+    c'2\fE g' %195
+    a2. g4
+    f e d e8 f
+    g2. f4
+    e d c d8 e
+    f2 e %200
+    d1\trill
+    c
+    r4 c c h
+    a g fis e
+    d h' h a %205
+    g f! e d
+    e fis g2~
+    g f
+    e4 e' e d
+    c a a c %210
+    d e8 f g4 f
+    e g, a h
+    c1
+    f,4 g a2
+    f g %215
+    e4 e' e d
+    c h a h8 c
+    d4 d d c
+    h a g a8 h
+    c4 c c h %220
+    a2 g4 a
+    h2 c
+    d c4 h
+    a h8 c d2
+    e4 f e d %225
+    c d8 e f2~
+    f4 e d c
+    d2 h
+    f e
+    e' f %230
+    d4 h d e
+    f e8 d c4 e
+    c d e2~
+    e4 d8 c h2
+    c d4 c %235
+    h2 a~
+    a g
+    a d
+    d1
+    c4 d e c %240
+    h g'2 a4
+    g2 c,4 d
+    e g, a g~
+    g d'2 d4
+    d2 g4 f %245
+    e2 d
+    e4 f a, c
+    d e8 f g4 f
+    e g, a h
+    c1 %250
+    f,4 g a2
+    f g
+    e4 e' e d
+    c h a g
+    f d' d c %255
+    h f' e d
+    cis1
+    d4 c h a
+    gis2 r
+    a1 %260
+    gis2 r
+    R1*3
+    r2 a %265
+    h1
+    a
+    g2. a8 h
+    c4 e f d
+    c d8 c h4 fis'~ %270
+    fis e2 dis4
+    e2 r
+    c g'
+    a r4 g
+    f e d e8 f %275
+    g2 r4 f
+    e d c d8 e
+    f2 e
+    d4 g f e
+    h1 %280
+    c4 f e d8 c
+    c2. e4
+    f e d c
+    h c d c
+    h2 e~ %285
+    e4 d8 c f4 e
+    d2 d~
+    d4 c8 h e4 d
+    c e2 g4
+    f e8 d g4 f %290
+    e d8 c f4 e
+    d c8 h e4 d~
+    d c8 h c4 d
+    c2 h\trill
+    c4 r r2 %295
+    r r4 d8 c
+    h4 c d h
+    c e d2
+    e4 r r2
+    r r4 d8 c %300
+    h4 c d h
+    c e8 e d4 g
+    e e,8 e e4 e
+    e2 r\fermata \bar "|." %304 finis
   }
 }

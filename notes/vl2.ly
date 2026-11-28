@@ -4,6 +4,327 @@ KyrieViolinoII = {
   \relative c' {
     \clef treble
     \key c \major \time 4/4 \tempoKyrie
-    
+    <g' e'>4.\fE q8 q16 c,-! c( e) e( g) g( c)
+    <g e'>4. q8 q16 c,-! c( e) e( g) g( c)
+    f4 f8 f fis4 fis8 fis \noBreak
+    g16( es) d( c) c( h) h( a) <h d,>4 r\fermata \bar "||"
+    \time 3/4 \tempoKyrieB
+      \once \override Staff.TimeSignature.style = #'single-number
+    c16( c') c-! c-! c( h a g) f( e d c) \noBreak %5
+    h( d') d-! d-! d( c h a) g( f e d)
+    c( e) e( c) f( a) a( f) e( g) g( e)
+    \grace e8 d4 c r
+    a'16( c,) c( f) f( a) a( c) c( a g f)
+    g( c,) c( e) e( g) g( c) c( g) e( c) %10
+    e g, g e' d g, g d' c g g c
+    c4 h r
+    h'\f h16( a g fis) e( d c h)
+    c4 c16 a h c d e fis g
+    a a,-! a'-! a-! a( g fis e) \once \slurDashed d( c h a) %15
+    a4 g r
+    e'16( e,) e( e') e( g) g( c) c( g) g( e)
+    fis( a) a( d) d( a) a( fis) g h, d g
+    c,( a) a( c) c( a) a( c) c( a) a( c)
+    c( a) a( c) c( a) a( c) h( g) g( h) %20
+    c d e c h d h g a8 fis'
+    g16 g,( h d) g8 h16( d,) a'( d,) c'( d,)
+    h' g, h d g( d) h'( d,) a'( d,) c'( d,)
+    h' d, g h, a( g') g( a,) a( fis') fis( a,)
+    g'\p g, h d g d h' d, a' d, c' d, %25
+    h' g, h d g a h g a d, c' d,
+    h'\f d, g h, a g' g a, a fis' fis a,
+    g( g') g-! g-! g( fis e d) c( h a g)
+    fis( c'') c-! c-! c( h a g) fis( e d c)
+    h( d') d-! d-! d( c h a) g( f e d) %30
+    e( g) g-! g-! fis( a) a-! a-! g( h g d)
+    e( c h a) h d g h a,8 fis'
+    g,16( g') g-! g-! g( fis e d) c( h a g)
+    g( g') g-! g-! g( fis e d) c( h a g)
+    h( h') h-! h-! h,( c d e) fis( g a h) %35
+    a( d,) \once \slurDashed d( a') g4 r
+    e16( e,) e( e') e( g) g( c) c( g) g( e)
+    fis( a) a( d) d( a) a( fis) g( a) h( d,)
+    e e, e e' c a a c h g g h
+    h g g h <a d,>4 r %40
+    d16(\f f!) f( e) e( d) d( c) c( h) h( a)
+    gis( h) h( d) h( d) d( f!) f( d) d( h)
+    a( c) c( a) h( d) d( h) e( c) c( a)
+    c a e' c h4 r
+    f'16 d, d f f gis gis h h d d f %45
+    e c h a gis a gis a gis a gis a
+    e' e, e g g b b cis cis( e) e( g)
+    f a g f e d cis d cis d f d
+    c a' a c, h g' g h, a fis' fis a,
+    gis h h d d f f gis a e c a %50
+    a a' a d, c a' a c, h gis' gis h,
+    a8 c16 e a8 c,16 e, h' e, d' e,
+    c'( a c e) a( e c a) h( e,) d'( e,)
+    c' a' a c, h a' a h, h gis' gis h,
+    a8 c16( e) a( g! f e) d( c h a) %55
+    g( d'') d-! d-! d( c h a) g( f e d)
+    c( e) e( c) d( f) f( d) c( e) e( c)
+    c4 h r
+    c16( c') c-! c-! c( h a g) f( e d c)
+    h( d') d-! d-! d( c h a) g( f e d) %60
+    c( g c e) d( h) h( d) e( c) c( e)
+    \grace e8 d4 c r
+    a'16( c,) c( f) f( a) a( c) c( a) a( f)
+    g( c,) c( e) e( g) g( c) c( g) g( e)
+    e2 d4 %65
+    c r r
+    f16(\ff c) c( a) a(\p c) c( f) a,( c) h( d)
+    c( e) e( g) g( c) c( g) g( e) e( c)
+    f(\ff c) c( a) a(\p c) c( f) a,( c) h( d)
+    c( e) e( g) g( c) c( g) g( e) e( c) %70
+    a(\f d) d( f) f( a) a( d) d( a) f( d)
+    d f f h h d d f, e g c e,
+    a a, a' a a f f d f d e c
+    h( d) d( g) g( d) d( h) c( e g c)
+    f,, g a f e c' e c d8 h' %75
+    c,16 c, e g c8 e16 g, d' g, f' g,
+    e' c, e g c e g e d g, f' g,
+    e' c c' e, d c' c d, d h' h d,
+    e c e g c8\p e,16 g, d' g, f' g,
+    e' c e g c g e c d g, f' d %80
+    e\f c c' e, d c' c d, d h' h d,
+    c8 f16 f e e d d c c h h
+    c( c') c-! c-! c h a g f e d c
+    b( b') b-! b-! b( a g f) e d c b
+    a( c) c-! c-! h d d d c c' c c %85
+    a f e d e g h c d,8 h'
+    c16 a, a a g d'' d d d h g d
+    c e e c a8 a g d'
+    c4 <e c g c,> q
+    q r r\fermata \bar "||" %90 finis
+  }
+}
+
+ChristeViolinoII = {
+  \relative c' {
+    \clef treble
+    \twofourtime \key f \major \time 2/4 \tempoChriste
+      \set Score.currentBarNumber = #91
+    \partial 8 a'8\fE fis8.\trillE-\conSord e32 fis g8 g
+    e8.\trill d32 e f8 es
+    d c b a
+    a4 g8 a'~
+    a16[ fis] fis16.\trill e64 fis g8 g~ %95
+    g16[ e] e16.\trill d64 e f8 a
+    \tuplet 3/2 8 { \sbOn a16 g a b a g \sbOff } f8 e\trill
+    \tuplet 3/2 8 { \sbOn f16\ff f f f f f f f f f f f \sbOff }
+    b( c32 d c[ b a g)] f8 e\trill
+    e4 f8 a\p %100
+    fis4( g8) g-!
+    e8. f32 g f8 a
+    b d16 b g8 f
+    f e r a
+    a fis g g~ %105
+    g16 e a g f8 a
+    \appoggiatura c16 b8 a16 g f8 e
+    \appoggiatura e f4 a~
+    a8 g \once \slurDashed d16( e f g)
+    f8 e e'4 %110
+    f8 f16 e d8 c
+    c h r g
+    h d c e
+    d f e g
+    h, d c e %115
+    d f e b
+    a \tuplet 3/2 8 { cis16 d e } d8 as
+    g \tuplet 3/2 8 { h16 c d } c8 e
+    e16 d f d \tuplet 3/2 8 { \sbOn c c c h h h
+    a a a a a a b\f b b b b b %120
+    a a a cis cis cis \sbOff } e d e d
+    \once \slurDashed c32( d e f g a h c) d,4
+    <c e>8 r r <e a,>
+    <f a,> r r <d g,>
+    <e g,>4 e %125
+    e16 d f e e d c h
+    c8 e~ \tuplet 3/2 8 { \sbOn e16 f d e e c
+    g f g a g f \sbOff } e8 d
+    \tuplet 3/2 8 { \sbOn c16\ff c c c c c c c c c c c \sbOff }
+    f' g32 a g[ f e d] c8 h\trill %130
+    h4 c8 e\p
+    cis4 d8 d
+    h8. c32 d c8 c16 e
+    g f e d c h e d
+    \appoggiatura h8 c4 r8 e~ %135
+    e16[ cis] cis16.\trillE h64 cis d8 d~
+    d16[ h] h16.\trillE a64 h c8 g
+    \once \slurDashed g16( f a f) e8 d
+    e4 r
+    e8 e4 f16 g %140
+    a8 a4 a8
+    g b!16 a g b a g
+    \appoggiatura g8 f4 r
+    a8 f f16 c' b a
+    b8.\trill c16 d8 b %145
+    b16 a d c b a g f
+    \appoggiatura g f8 e r4
+    r8 e e e
+    r c c c
+    r b' b b %150
+    r c c c
+    \appoggiatura c b4 r8 d,16 fis
+    g8. b32 a g8 f
+    f e r c'
+    e8.\trill f16 g8 g %155
+    f8.\trill g16 a8 a
+    g8.\trill a16 b8 b
+    b16 a d c c8 es,
+    \tuplet 3/2 8 { \sbOn d16 fis g a b c \sbOff } b8 b16 d,
+    \tuplet 3/2 8 { \sbOn c16 e f g a b \sbOff } a8 c, %160
+    c16 b d b a8 g
+    \tuplet 3/2 8 { \sbOn a16 a a a a a es'\f es es es es es
+    d d d d d d a' a a a a a
+    g g g g g g as as as as as as \sbOff }
+    g c, e g c c, c' b %165
+    d, c d b a8 g
+    a4 r8 <a d,>
+    <b d,> r r <c e, g,>
+    <c f, a,> a c4
+    c16 b d b a8 g %170
+    a a\p f8.\trill e32 f
+    g8 g e8.\trillE e32 f
+    f16\cresc f f f f4:16
+    f: e:
+    f:32 f':\ff %175
+    f: e:
+    f8 r r <c e, g,>
+    <c f, a,> r r <g c,>
+    <a c,>4 <a f>8 q
+    q4 r\fermata \bar "||" %180 finis
+  }
+}
+
+KyrieFugaViolinoII = {
+  \relative c' {
+    \clef treble
+    \twotwotime \key c \major \time 2/2 \tempoKyrieFuga
+      \set Score.currentBarNumber = #181
+    c'8\fE c, c c' g' g, g g'
+    a a, c e a a, a' g
+    f g e f d d e f
+    g g, h d g g, g' f
+    e f d e c c d e %185
+    f f, f f' e e, e e'
+    d g, h d g a f g
+    e e, e e' c c, c c'
+    e e, g c e e, e' d
+    c d h c a a h c %190
+    d d, g h d e c d
+    h c a h g g a h
+    c c, c c' h d g h
+    a a, a a' h h, h h'
+    c c, c c' g g, g g' %195
+    a a, c f a a, a' g
+    f g e f d d e f
+    g g, c e g g, g' f
+    e f d e c c d e
+    f f, f f' e e, e e' %200
+    d d, d d' g a f g
+    e e, e e' c c, c c'
+    e e, g c e e, e' d
+    c d h c a a h c
+    d d, g h d d, d' c %205
+    h c a h g g a h
+    c c' c c, h h' h h,
+    a a' a a, h h' h h,
+    c c' c c, g g' g g,
+    a' a, c e a a, a' g %210
+    f g e f d d e f
+    g g, h e g g, g' f
+    e f d e c c d e
+    f f, f f' e e, e e'
+    d d, d d' g g, g g' %215
+    e g, c e g a f g
+    e f d e c c d e
+    f f, f f' f g e f
+    d e c d h h c d
+    e f d e c c d e %220
+    fis fis, fis fis' g g, g g'
+    d d, d d' e e, e e'
+    d d, d d' g g, g g'
+    a a, a a' h h, h h'
+    c c, a' a, g g' f f, %225
+    e e' f g a c, f a
+    a a, g g' f f, e e'
+    d d, d d' h h, h h'
+    h d g f e e, e e'
+    g g, g g' a a, a a' %230
+    d, d, g g' f g e f
+    d d e f g g, g g'
+    f a, f' g e f d e
+    c c d e f f, f f'
+    e e, e e' d d, d d' %235
+    d h' h d, c a' a c,
+    a c a' c, h h, c c'
+    d d, d d' d a' d c
+    h4 r r g,
+    c h a2 %240
+    g4 d' a c
+    h c c h
+    a g fis e
+    d h' h a
+    g f! e d %245
+    c e8 e' g g, g g'
+    a a, c f! a a, a' g
+    f g e f d d e f
+    g g, g g' a, a' g f
+    e f d e c c d e %250
+    f f, f f' e e, e e'
+    d d, d d' g g, g g'
+    e e, e e' g a f g
+    e f d e c d h c
+    a f' f f f g e f %255
+    d e c d h c a h
+    cis e e g a a, a g'
+    f g e f d e c d
+    h h, h h' e e, e d'
+    c a c e a a, a a' %260
+    gis gis, gis gis' gis gis, a a'
+    h, h' a, a' g, g' e g
+    f d a f f f' g, g'
+    a, a' g f e c h a
+    g g, g g' a a, a a' %265
+    h h, h h' e e, e d'
+    c c, c c' d d, d c'
+    h g h d g g, g f'
+    e c c g a c h d
+    c c h a g e' d c %270
+    h a' g e fis h, h' a
+    g g, g g' c, c, c c'
+    e e, e e' d d, d d'
+    c d h c a a h c
+    d e c d h g' e c %275
+    h c a h g g a h
+    c g c e g g, g g'
+    f f, f f' e e, e e'
+    d d, g g' f f g a
+    h h, c a' g h, c d %280
+    e e, f f' e g f e
+    a a, c f a h g a
+    f g e f d d e f
+    g g, g g' f g e f
+    d d, d d' g g, g g' %285
+    g g f e a h g a
+    f d h f f h d f
+    f f e d g a f g
+    e c e g c d h c
+    a a g f h c a h %290
+    g g f e a h g a
+    f f e d g d g f
+    f d e f e c' a f
+    e g c e, d c' d, h'
+    c,4 r r d %295
+    e f g f8 e
+    d4 e f d
+    e8 g e c d c' d, h'
+    c,4 r r d,
+    e f g f8 e %300
+    d4 e f d
+    e e'8 e d d g g
+    c,4 c,8 c c4 c
+    c2 r\fermata \bar "|." %304 finis
   }
 }
