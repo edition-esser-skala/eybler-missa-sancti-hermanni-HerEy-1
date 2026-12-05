@@ -328,3 +328,244 @@ KyrieFugaViolinoI = {
     c2 r\fermata \bar "|." %304 finis
   }
 }
+
+GloriaViolinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoGloria
+    c16(\fE h) c( h) c( h) c( h) c( d e f) g( a h c)
+    c,( h) c( h) c( h) c( h) c( d e f) g( a h c)
+    c, h c h c e g c e, d e d e g c e
+    g g, g g' g g, g f' e e, e g g c c e
+    g g, h d g g, g f' e8 \tuplet 3/2 8 { e,16 d e g f g c[ h c] } %5
+    e4.\p e,8 e4 d
+    d'4. d,8 d8. c16 c4
+    c'16\f fis fis a a fis d c h d g fis fis e d c
+    h d g h a,8 fis'\trill g,16( fis g fis) g( h d g)
+    e,( dis) e( dis) e( g h e) c, e'( fis g) d,8 fis' %10
+    g,16 fis g fis g fis g fis g a h c d e fis g
+    g, fis g fis g fis g fis g a h c d e f? g
+    g, fis g fis g c e g g, h d f g, h c e
+    g, h d h c g c e g g, g' g g g g g
+    g,4 r \tuplet 6/4 4 { e16\p g g g g g g a h c d e } %15
+    c4 h \tuplet 6/4 4 { g16 g' g g g g g f e d c b }
+    b4 a a16\f a' a a a g a f
+    f d' h! f e c' a f \tuplet 6/4 4 { e f g a h c } d,8 h'
+    \tuplet 6/4 4 { c,16 c' c c c c c h a g f e a g f e d c } d8 h'
+    c,4 r r2\fermata \bar "||" %20 finis
+  }
+}
+
+LaudamusViolinoI = {
+  \relative c' {
+    \clef treble
+    \key g \major \time 3/8 \tempoLaudamus
+      \set Score.currentBarNumber = #21
+    g'4.\pE
+    d'
+    g8 g a16 g
+    g( fis e d c h)
+    e8 e e %25
+    e16( d c h a g)
+    fis[ a] \appoggiatura d c8 h
+    \appoggiatura h a4 r8
+    a4.
+    h4 r8 %30
+    r e e
+    e d d
+    d cis cis
+    d d d
+    d\cresc g fis %35
+    g g g
+    \appoggiatura g16 fis8 e d
+    \appoggiatura fis16 e8 d cis
+    d a'[-\dolce a]
+    a8. h16 a8 %40
+    h16 d cis h a g
+    fis8 fis fis
+    fis8. g16 fis8
+    g16 h a g fis e
+    fis8 g4\ff %45
+    fis16 g fis e d cis
+    d8 g4\ff
+    fis16 g fis e d cis
+    d8^\critnote a'4
+    \tuplet 3/2 8 { h16 d cis h[ a g] fis e d %50
+    \appoggiatura d cis h a } a4
+    g'4.
+    fis16 a g fis e d
+    c!4.
+    h8 h' h %55
+    h16( a d cis h a)
+    h( d cis h a g)
+    fis( h a g fis e)
+    d4.\pE
+    a' %60
+    d8 d, d
+    d16 cis h a g fis
+    h8 h h
+    h16 a g fis e d
+    a' h a8 g\trill %65
+    fis16( h a g fis e)
+    d4.
+    a'16\trill gis a4
+    d8. e32 fis e16[ d]
+    d16 cis h a gis a %70
+    c8. d32 e d16[ c]
+    h g' g fis e d
+    d32[ cis h a] a8 r
+    r a'-\dolce a
+    a8. h16 a8 %75
+    h16( d cis h a g)
+    fis8 fis fis
+    fis8. g16 fis8
+    g16( h a g fis e)
+    d8 a'[\p a] %80
+    a-! g-! g-!
+    g-! fis-! fis-!
+    fis-! e-! e-!
+    d4.
+    e8 d cis %85
+    d e4\f
+    fis16 d fis e d cis
+    d8 c4\f
+    h8 c d
+    e a g %90
+    fis16. e32 d4
+    r8 d-\dolce d
+    d8. e16 d8
+    e16 g fis e d c
+    h8 h h %95
+    h8. c16 h8
+    c16 e d c h a
+    g8 c4\ff
+    h16 g h a g fis
+    g8 e'4\ff %100
+    d16 h d c h a
+    g4.
+    f'
+    \tuplet 3/2 8 { e16 g fis e[ d c] h a g
+    \appoggiatura g fis e d } d4 %105
+    r8 d'-\dolce d
+    d8. e16 d8
+    e16( g fis e d c)
+    h8 h h
+    h8. c16 h8 %110
+    c16 e d c h a
+    g8 c4\f
+    h16 c h a g fis
+    g8 c'4\ff
+    h16 c h a g fis %115
+    g8 c4\ff
+    h16 c h a g fis
+    g4 r8\fermata \bar "||" %118 finis
+  }
+}
+
+GratiasViolinoI = {
+  \relative c' {
+    \clef treble
+    \key e \minor \time 3/8 \tempoGratias
+      \set Score.currentBarNumber = #119
+    e'4.\pE
+    g %120
+    fis
+    a
+    g8( a h)
+    c-!\f h-! r
+    a4 c,8 %125
+    h4 a'8
+    g( dis e)
+    ais,4.
+    a4 g8
+    \tuplet 3/2 8 { a16 h c } h([ a g fis)] %130
+    \appoggiatura fis8 e4 r8
+    e'4.\p
+    g
+    fis
+    a %135
+    g8 a h
+    c h r
+    a4.~
+    a8 g fis
+    g4.~ %140
+    g8( a h)
+    c4.~
+    c8 h16 a g fis
+    g fis e8 r
+    c4 c8 %145
+    c16[ h32 c] d8 c
+    h8. c16 d8
+    e4.~
+    e8 d16 c h a
+    \appoggiatura c32 h16 a32 h c8[ h] %150
+    h a r
+    r d,-\dolce d
+    e8.\trill fis16 g8~
+    g fis16 e d c
+    \appoggiatura d c8 h r %155
+    r d d
+    e8.( fis16 g e)
+    d( e d c h a)
+    g8 g' h
+    a4 c8 %160
+    h d[-!\p d]-!~
+    d c c~
+    c h h~
+    h a c
+    h c d %165
+    e d16 c h a
+    g g a a a a
+    h8 r r
+    e r r
+    g16 g g g g g %170
+    fis fis fis fis fis fis
+    g4.
+    h
+    a
+    c\cresc %175
+    h8( c d)~
+    d c16( h a \once \tieDashed g)~
+    g8( fis g)
+    e8. fis32 g fis16[ e]
+    e8 dis r %180
+    e4.\pE
+    e
+    e4 e8
+    dis4.
+    e4 d8 %185
+    \appoggiatura d c4 h8
+    a8. h32 c h16[ a]
+    g8 a h
+    \appoggiatura d16 c8 h16 a g fis
+    e8 dis r %190
+    r h' h
+    c8. d16 e8~
+    e dis16 c h a
+    a8 g r
+    r h h %195
+    c16( d! e c h a)
+    g8 h16 a g fis
+    e8 g'4\f
+    fis a8
+    g r e\pE %200
+    fis r a,
+    g( a h)
+    c-! h-! r
+    \appoggiatura fis'32 e16 dis32 e fis8[ e]
+    dis4. %205
+    e
+    e8 fis g
+    g4\fermata r8
+    r r fis
+    e4. %210
+    g~
+    g8 fis( c')~
+    c h( dis,)
+    e4.\perd
+    g,~ %215
+    g8 fis( c')~
+    c h( dis,)
+    e4\! r8\fermata \bar "||" %218 finis
+  }
+}

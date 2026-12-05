@@ -104,3 +104,27 @@ KyrieFugaClarinoII = {
     c2 r\fermata \bar "|." %304 finis
   }
 }
+
+GloriaClarinoII = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoGloria
+    c8\fE c16 c c8 c c4 r
+    c8 c16 c c8 c c4 r
+    R1*2
+    g'8 g16 g g8 g c4 r %5
+    R1*2
+    r2 d4 r
+    g d g r
+    e, r c' d %10
+    g,8 g16 g g8 g g4 r
+    g8 g16 g g8 g g4 r
+    e e8 e g4 c
+    g c g2
+    g4 r r2 %15
+    R1*2
+    g4 c8 d c4 g
+    e r r g
+    e r r2\fermata \bar "||" %20 finis
+  }
+}

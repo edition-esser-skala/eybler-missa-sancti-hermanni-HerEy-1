@@ -546,3 +546,52 @@ KyrieFugaBassoLyrics = \lyricmode {
   e -- lei -- %302
   son. %303 finis
 }
+
+GloriaBasso = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \autoBeamOff \tempoGloria
+    \mvTr c4.\fE^\tuttiE c8 c4 r
+    c4. c8 c4 r
+    c c8 c e4 e
+    g2 e
+    g c,4 r %5
+    c\p c g' g,
+    gis gis a8. a16 a4
+    fis\f fis' g c,
+    d( d,) g r
+    R1 %10
+    g'4. g8 g4 r
+    g4. g8 g4 r
+    g g8 g g4 g
+    g g g2
+    g4 r c,\p e %15
+    g g, c e
+    f8. f,16 f4 f'4\f d
+    g c,8([ f)] g4( g,)
+    c r r2
+    R1\fermata \bar "||" %20 finis
+  }
+}
+
+GloriaBassoLyrics = \lyricmode {
+  Glo -- ri -- a,
+  glo -- ri -- a,
+  glo -- ri -- a in ex --
+  cel -- sis
+  De -- o, %5
+  et in ter -- ra
+  pax ho -- mi -- ni -- bus
+  bo -- nae vo -- lun --
+  ta -- tis.
+  %10
+  Glo -- ri -- a,
+  glo -- ri -- a,
+  glo -- ri -- a in ex --
+  cel -- sis De --
+  o, et in %15
+  ter -- ra pax ho -- mi --
+  ni -- bus bo -- nae
+  vo -- lun -- ta --
+  tis. %19 finis
+}

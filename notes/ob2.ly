@@ -215,3 +215,154 @@ KyrieFugaOboeII = {
     e2 r\fermata \bar "|." %304 finis
   }
 }
+
+GloriaOboeII = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoGloria
+    c'4.\fE c8 c4 r
+    a4. a8 a4 r
+    c c8 c e4 e
+    g2 e
+    d_\critnote c4 r %5
+    c2.\p h4
+    h2. a4
+    a2\fE g8 a16 h c8 h16 a
+    g4 fis\trill g r
+    g r c a %10
+    h4. h8 h4 r
+    h4. h8 h4 r
+    c c8 c d4 c
+    f e h2
+    h4 r r2 %15
+    R1
+    r2 d4. d8
+    d h c d c4 h\trill
+    c r r2
+    R1\fermata \bar "||" %20 finis
+  }
+}
+
+LaudamusOboeII = {
+  \relative c' {
+    \clef treble
+    \key g \major \time 3/8 \tempoLaudamus
+      \set Score.currentBarNumber = #21
+    R4.*6 %26
+    r8 a''\pE g
+    \appoggiatura g fis4 r8
+    R4.*10 %38
+    r8 fis-\dolce fis
+    fis8. g16 fis8 %40
+    g16 h a g fis e
+    d8 d d
+    d8. e16 d8
+    e16 g fis e d cis
+    d8 e4\ff %45
+    d16 h a g fis e
+    fis8 e'4\ff
+    d16 g fis e d cis
+    d4 r8
+    R4.*5 %54
+    r8 g g %55
+    \slurDashed g16( fis h a g fis)
+    g( h a g fis e)
+    d( g fis e d cis) \slurSolid
+    d4 r8
+    R4.*5 %64
+    fis16\pE g fis8 e %65
+    d16 g fis e d cis
+    d4 r8
+    R4.*6 %73
+    r8 fis-\dolce fis
+    fis8. g16 fis8 %75
+    g16( h a g fis e)
+    d8 d d
+    d8. e16 d8
+    e16( g fis e d cis)
+    d4 r8 %80
+    R4.*11 %91
+    r8 h-\dolce h
+    h8. c!16 h8
+    c16 e d c h a
+    g8 g g %95
+    g8. a16 g8
+    a16 c h a g fis
+    g8 a'4\f
+    g16 h, d c h a
+    h8 e4\ff %100
+    \once \slurDashed d16( h d c h a)
+    h4 r8
+    R4.*3 %105
+    r8 h-\dolce h
+    h8. c16 h8
+    c16( e d c h a)
+    g8 g g
+    g8. a16 g8 %110
+    a16 c h a g fis
+    g8 a4\f
+    g16 a g c h a
+    h8 c4\f
+    h16 e d c h a %115
+    h8 a'4\ff
+    g16 e d c h a
+    h4 r8\fermata \bar "||" %118 finis
+  }
+}
+
+GratiasOboeII = {
+  \relative c' {
+    \clef treble
+    \key e \minor \time 3/8 \tempoGratias
+      \set Score.currentBarNumber = #119
+    R4.*3 %121
+    fis'4.\pE
+    e8 fis g
+    a-!\f g-! r
+    R4.*4 %128
+    fis4 e8
+    \tuplet 3/2 8 { fis16 g a } g[ fis e dis] %130
+    \appoggiatura dis8 e4 r8
+    R4.*3
+    fis4.\pE %135
+    e8 fis g
+    a g r
+    R4.*14 %151
+    r8 h,-\dolce h
+    c8. d16 e8~
+    e d16 c h a
+    \appoggiatura h a8 g r %155
+    r h h
+    \once \slurDashed c8.( d16 e c)
+    h( c h a g fis)
+    g4 r8
+    R4.*15 %174
+    fis'4. %175
+    g8 r r
+    R4.*7 %183
+    fis4.\pE
+    e8 r r %185
+    R4.
+    fis8. g32 a g16[ fis]
+    e8 fis g
+    a c, a
+    g fis r %190
+    R4.*4
+    r8 g-\dolce g %195
+    a16 h c a g fis
+    e8 g16 fis e dis
+    e8 r r
+    R4.*8 %206
+    r8 r e'
+    e4\fermata r8
+    R4.*2 %210
+    e4.
+    c4 a8
+    g4_\critnote fis8
+    g4.\perd
+    g~ %215
+    g8 fis c'~
+    c h dis,\!
+    e4 r8\fermata \bar "||" %218 finis
+  }
+}

@@ -97,3 +97,214 @@ ChristeViola = {
     f,4 r\fermata \bar "||" %180 finis
   }
 }
+
+LaudamusViola = {
+  \relative c' {
+    \clef alto
+    \key g \major \time 3/8 \tempoLaudamus
+      \set Score.currentBarNumber = #21
+    h16\pE c d c d h
+    a g fis g a fis
+    g8 h h'
+    h16 a g fis fis8
+    e e16 fis g a %25
+    c h a g d8
+    d d d
+    d4 r8
+    fis16 g a g a fis
+    d4 r8 %30
+    r g g
+    fis fis fis
+    e e e
+    d16 d d d d d
+    d\cresc d a' a a a %35
+    a8 a a
+    a g fis
+    e fis e
+    fis a[-\dolce a]
+    a8. h16 a8 %40
+    h16 d cis h a g
+    fis8 fis fis
+    fis8. g16 fis8
+    g16 h a g fis e
+    fis8 a4\ff %45
+    a8 a,4
+    a8 a'4\ff
+    a8 a a,
+    fis d' fis
+    d d d %50
+    \tuplet 3/2 8 { \appoggiatura fis16 e d cis } cis4\trill
+    e8 cis e
+    fis4 g8
+    a g fis
+    g4 g8 %55
+    h16( a d cis h a)
+    h( d cis h a g)
+    fis( h a g fis e)
+    fis\pE g a g a fis
+    e d cis d e cis %60
+    fis,8 fis a'16 h
+    e,8 e e16 d
+    h8 h d16 e
+    a,4 d8
+    d8 h cis %65
+    a16( h a g fis e)
+    fis4 fis'8
+    e16 d cis e d cis
+    r8 a' h
+    e,4. %70
+    r8 g a
+    d,4 h8
+    a8. cis16( d e)
+    fis8 a[-\dolce a]
+    a8. h16 a8 %75
+    h16( d cis h a g)
+    fis8 fis fis
+    fis8. g16 fis8
+    g16( h a g fis e)
+    fis8 fis[\p a] %80
+    h-! h-! h16( g)
+    a8-! a-! \parOn a-\parenthesize-!
+    g-! g-! \parOff g-\parenthesize-!
+    fis16 d e e fis fis
+    g g fis fis e e %85
+    d8 a'4\fE
+    fis8 h, a
+    fis16 g a g a fis
+    g8 g g
+    g e' e %90
+    fis8. fis16 g a
+    h8 d,[-\dolce d]
+    d8. e16 d8
+    e16 g fis e d c
+    h8 h h %95
+    h8. c16 h8
+    c16 e d c h a
+    g8 d'4\ff
+    d8 e d
+    d g4\ff %100
+    d8 e d
+    h d c
+    h c d
+    g,4 e'8
+    a,8. fis'16 g a %105
+    h8 d,[-\dolce d]
+    d8. e16 d8
+    e16( g fis e d c)
+    h8 h h
+    h8. c16 h8 %110
+    c16 e d c h a
+    h8 d4\f
+    d16 e d c h a
+    d8 d4\ff
+    d16 e d c h a %115
+    d8 d'[\ff d,]
+    d16 e d c h a
+    h4 r8\fermata \bar "||" %118 finis
+  }
+}
+
+GratiasViola = {
+  \relative c' {
+    \clef alto
+    \key e \minor \time 3/8 \tempoGratias
+      \set Score.currentBarNumber = #119
+    R4.*2 %120
+    c'4.\pE
+    h
+    h8 a g
+    fis-!\f g-! r
+    r dis e %125
+    fis e dis
+    e a g
+    cis,4.
+    c8 h h
+    c16 e h8 h16 a %130
+    \appoggiatura a8 g4 r8
+    R4.*2
+    c'4.\pE
+    h %135
+    h8 a g
+    fis g r
+    r cis, c
+    h4.
+    h8 h h %140
+    h a g
+    e'4 fis8~
+    fis h, h
+    h16 a g8 r
+    r e' es %145
+    d4 d8
+    d4.
+    g4 c8
+    a d, d
+    d e e %150
+    d4.
+    R
+    r8 c c
+    a4 fis8
+    g8. g'16 fis e %155
+    d( c h c d h)
+    g4 r8
+    r d' d
+    d h d
+    e d4 %160
+    d8-! d-! d-!
+    e4.
+    d
+    c8 e d~
+    d c h %165
+    g g c
+    h16 h d d d d
+    d8 r r
+    c r r
+    h16 h d d d d %170
+    d d d d d d
+    d4 r8
+    R4.
+    e
+    d\cresc %175
+    g4( f8)
+    e4.
+    d4 d8
+    e h c16 cis
+    h8 h r %180
+    R4.*2
+    c4.\pE
+    a
+    h4 h8 %185
+    a e' e
+    c h h
+    h4.
+    a8 c a
+    g fis r %190
+    r g' e~
+    e a a
+    fis8. e16 dis8~
+    dis e16 e d c
+    h a g a h g %195
+    c( d e c h a)
+    g8 h16( a g fis)
+    e4 c'8~\fE
+    c a fis
+    g r g'\pE %200
+    fis r h,
+    h( a g)
+    fis-! g-! r
+    fis'4.
+    \appoggiatura g32 fis16 e32 fis g8[ fis] %205
+    e fis g
+    a fis e
+    e4\fermata r8
+    r r a
+    g4 r8 %210
+    R4.
+    a
+    g4 fis8
+    e4.\perd
+    e %215
+    c
+    h4 fis8
+    e4\! r8\fermata \bar "||" %218 finis
+  }
+}

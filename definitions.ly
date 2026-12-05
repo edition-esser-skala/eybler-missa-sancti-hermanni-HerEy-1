@@ -37,6 +37,9 @@ tempoKyrie = \tempoMarkup "Adagio"
 tempoChriste = \tempoMarkup "Andante"
 tempoKyrieFuga = \tempoMarkup "Allegro"
 
+tempoGloria = \tempoMarkup "Allegro"
+tempoLaudamus = \tempoMarkup "Allegro moderato"
+tempoGratias = \tempoMarkup "Andante"
 
 \include "notes/fl1.ly"
 \include "notes/fl2.ly"

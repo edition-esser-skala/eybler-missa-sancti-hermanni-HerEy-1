@@ -548,3 +548,213 @@ KyrieFugaTenoreLyrics = \lyricmode {
   e -- lei -- %302
   son. %303 finis
 }
+
+GloriaTenore = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoGloria
+    \mvTr g4.\fE^\tuttiE g8 g4 r
+    a4. a8 a4 r
+    c, c8 c e4 e
+    g2 e
+    g4.( h8) c4 r %5
+    g4.\p g8 g4 g
+    e4. e8 e8. e16 e4
+    d\f d' d c8([ e)]
+    d4.( c8) h4 r
+    R1 %10
+    h4. h8 h4 r
+    d4. d8 d4 r
+    c c8 c h4 c
+    f e d( c)
+    h r g\p g %15
+    g g g c
+    f,8. f16 f4 f4.\f d'8
+    d([ h)] c([ d)] c4( h)
+    c r r2
+    R1\fermata \bar "||" %20 finis
+  }
+}
+
+GloriaTenoreLyrics = \lyricmode {
+  Glo -- ri -- a,
+  glo -- ri -- a,
+  glo -- ri -- a in ex --
+  cel -- sis
+  De -- o, %5
+  et in ter -- ra
+  pax ho -- mi -- ni -- bus
+  bo -- nae vo -- lun --
+  ta -- tis.
+  %10
+  Glo -- ri -- a,
+  glo -- ri -- a,
+  glo -- ri -- a in ex --
+  cel -- sis De --
+  o, et in %15
+  ter -- ra pax ho -- mi --
+  ni -- bus bo -- nae
+  vo -- lun -- ta --
+  tis. %19 finis
+}
+
+LaudamusTenore = {
+  \relative c' {
+    \clef "treble_8"
+    \key g \major \time 3/8 \autoBeamOff \tempoLaudamus
+      \set Score.currentBarNumber = #21
+    \mvTr g4.\pE^\solo
+    d'4 d8
+    g g\trill a16([ g)]
+    g([ fis)] e([ d)] c([ h)]
+    e8 e e %25
+    e16([ d)] c([ h)] a([ g)]
+    fis a \appoggiatura d c8 h
+    \appoggiatura h a4 r8
+    a4.
+    h8.[ g16 a h] %30
+    cis[ cis32 d] e[ fis g fis] e[ d cis h]
+    a16[ h32 cis] d[ e fis e] d[ cis h a]
+    g16[ a32 h] cis[ d e d] cis[ h a g]
+    fis16.[ a32] g16.[ h32] a16.[ c32]
+    h16.[ d32] cis16.[ e32] d8 %35
+    g g g
+    fis e d
+    e([ d)] cis
+    d4 r8
+    R4. %40
+    h16([ d)] cis([ h)] a([ g)]
+    fis8 fis fis
+    fis8. g16 fis8
+    g16 h a([ g)] fis([ e)]
+    fis8 a4\f %45
+    a16 h a([ g)] fis([ e)]
+    fis8 e'4\f
+    d16 g fis([ e)] d([ cis)]
+    d4 r8
+    R4.*9 %58
+    d,4.\pE
+    a' %60
+    d8 d d
+    d16([ cis)] h([ a)] g([ fis)]
+    h8 h h
+    h16([ a]) g([ fis)] e([ d)]
+    a' h a8 g %65
+    fis r r
+    d4.
+    a'16([\trill gis)] a4
+    d8.([ e32 fis)] e16([ d)]
+    d([ cis)] h([ a)] gis([ a)] %70
+    c8.([ d32 e)] d16([ c)]
+    h([ g')] g fis e d
+    d32([ cis)] h([ a)] a8 r
+    r a a
+    a8. h16 a8 %75
+    h16([ d)] cis([ h)] a([ g)]
+    fis8 fis fis
+    fis8.([ g16]) fis8
+    g16 h a([ g)] fis([ e)]
+    fis8 a a %80
+    h16[ cis32 d] e[ fis g fis] e[ d cis h]
+    a16[ h32 cis] d[ e fis e] d[ cis h a]
+    g16[ a32 h] cis[ d e d] cis[ h a g]
+    fis8 g a
+    h16. e32 d8 cis %85
+    d e4\f
+    fis16 d fis([ e)] d([ cis)]
+    d8 c4\f
+    h8 c d
+    e([ a,)] g %90
+    fis16. e32 d8 r
+    r d' d
+    d8.([ e16)] d8
+    e16([ g)] fis([ e)] d[( c)]
+    h8 h h %95
+    h8. c16 h8
+    c16 e d([ c)] h([ a)]
+    g8 c4
+    h16 g h([ a)] g([ fis)]
+    g8 e'4 %100
+    d16 h d([ c)] h([ a)]
+    g4 r8
+    R4.*15 %117
+    R4.\fermata \bar "||" %118 finis
+  }
+}
+
+LaudamusTenoreLyrics = \lyricmode {
+  Lau -- %21
+  da -- mus
+  te, be -- ne --
+  di -- ci -- mus
+  te, be -- ne -- %25
+  di -- ci -- mus,
+  ad -- o -- ra -- mus
+  te,
+  lau --
+  da -- %30
+  _ _ _
+  _ _ _
+  _ _ _
+  _ _ _
+  _ _ mus, %35
+  glo -- ri -- fi --
+  ca -- mus, lau --
+  da -- mus
+  te,
+  %40
+  lau -- da -- mus
+  te, be -- ne --
+  di -- ci -- mus,
+  ad -- o -- ra -- mus
+  te, glo -- %45
+  ri -- fi -- ca -- mus
+  te, glo --
+  ri -- fi -- ca -- mus
+  te.
+
+  Lau -- %59
+  da -- %60
+  mus, be -- ne --
+  di -- ci -- mus
+  te, ad -- o --
+  ra -- mus, glo --
+  ri -- fi -- ca -- mus %65
+  te,
+  lau --
+  da -- mus,
+  be -- ne --
+  di -- ci -- mus, %70
+  ad -- o --
+  ra -- mus, glo -- ri -- fi --
+  ca -- mus te,
+  be -- ne --
+  di -- ci -- mus, %75
+  lau -- da -- mus
+  te, ad -- o --
+  ra -- mus,
+  ad -- o -- ra -- mus
+  te, ad -- o -- %80
+  ra -- _ _
+  _ _ _
+  _ _ _
+  _ mus, glo --
+  ri -- fi -- ca -- mus %85
+  te, glo --
+  ri -- fi -- ca -- mus
+  te, lau --
+  da -- mus te,
+  be -- ne -- %90
+  di -- ci -- mus,
+  ad -- o --
+  ra -- mus,
+  lau -- da -- mus
+  te, be -- ne -- %95
+  di -- ci -- mus,
+  ad -- o -- ra -- mus
+  te, glo --
+  ri -- fi -- ca -- mus
+  te, glo -- %100
+  ri -- fi -- ca -- mus
+  te. %102 finis
+}

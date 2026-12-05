@@ -208,3 +208,155 @@ KyrieFugaOboeI = {
     c2 r\fermata \bar "|." %304 finis
   }
 }
+
+GloriaOboeI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoGloria
+    e'4.\fE e8 e4 r
+    f4. f8 f4 r
+    \pa c c8 c e4 e
+    g2 e \pd
+    g4.^\critnote f8 e4 r %5
+    e2.\p d4
+    d2. c4
+    c2\fE h8 c16 d \grace fis?16 e8 d16 c
+    h4 a\trill \pao g r
+    e' r e fis %10
+    g4. g8 g4 r
+    g4. g8 g4 r
+    e e8 e f4 e
+    d c g'2
+    g,4 r r2 %15
+    R1
+    r2 f'4. f8
+    f8 d e f e4 d
+    \pao c r r2
+    R1\fermata \bar "||" %20 finis
+  }
+}
+
+LaudamusOboeI = {
+  \relative c' {
+    \clef treble
+    \key g \major \time 3/8 \tempoLaudamus
+      \set Score.currentBarNumber = #21
+    R4.*6 %26
+    r8 c''\pE h
+    \appoggiatura h a4 r8
+    R4.*10 %38
+    r8 a-\dolce a
+    a8. h16 a8 %40
+    h16 d cis h a g
+    fis8 fis fis
+    fis8. g16 fis8
+    g16 h a g fis e
+    fis8 g4\ff %45
+    fis16 g fis e d cis
+    d8 g4\ff
+    fis16 h a g fis e
+    \pao d4 r8
+    R4.*5 %54
+    r8 h' h %55
+    h16( a d cis h a)
+    h( d cis h a g)
+    fis( h a g fis e)
+    \pao d4 r8
+    R4.*5 %64
+    a'16\pE h a8 g %65
+    fis16 h a g fis e
+    fis4 r8
+    R4.*6 %73
+    r8 a-\dolce a
+    a8. h16 a8 %75
+    h16( d cis h a g)
+    fis8 fis fis
+    fis8. g16 fis8
+    g16( h a g fis e)
+    \pao d4 r8 %80
+    R4.*11 %91
+    r8 d-\dolce d
+    d8. e16 d8
+    e16 g fis e d c!
+    h8 h h %95
+    h8. c16 h8
+    c16 e d c h a
+    \pao g8 c'4\f
+    h16 g h a g fis
+    g8 c4\ff %100
+    h16( g h a g fis)
+    g4 r8
+    R4.*3 %105
+    r8 d-\dolce d
+    d8. e16 d8
+    e16( g fis e d c)
+    h8 h h
+    h8. c16 h8 %110
+    c16 e d c h a
+    \pao g8 c4\f
+    \pa h16 c h a g fis
+    g8 \pd a'4\f
+    g16 c h a g fis %115
+    g8 c4\ff
+    h16 c h a g fis
+    g4 r8\fermata \bar "||" %118 finis
+  }
+}
+
+GratiasOboeI = {
+  \relative c' {
+    \clef treble
+    \key e \minor \time 3/8 \tempoGratias
+      \set Score.currentBarNumber = #119
+    R4.*3 %121
+    a''4.\pE
+    g8 a h
+    c-!\f h-! r
+    R4.*4 %128
+    a4 g8
+    \tuplet 3/2 8 { a16 h c } h[ a g fis] %130
+    \pa \appoggiatura fis8 e4 \pd r8
+    R4.*3 %134
+    a4.\pE %135
+    g8 a h
+    c h r
+    R4.*14 %151
+    r8 d,-\dolce d
+    e8. fis16 g8~
+    g fis16 e d c
+    \appoggiatura d c8 h r %155
+    r d d
+    e8.( fis16 g e)
+    d( e d c h a)
+    \pao g4 r8
+    R4.*15 %174
+    a'4. %175
+    h8 r r
+    R4.*7 %183
+    a4.\pE
+    g8 r r %185
+    R4.
+    a8. h32 c h16[ a]
+    g8 a h
+    c( h16 a g fis)
+    e8 dis r %190
+    R4.*4
+    r8 h-\dolce h %195
+    c16 d e c h a
+    g8 h16 a g fis
+    \pao e8 r r
+    R4.*8 %206
+    r8 r g'
+    g4\fermata r8
+    \pa R4.
+    e %210
+    g~
+    g8 fis \once \tieDashed c'~
+    c h dis,
+    e4.\perd
+    e %215
+    c4 a'8~
+    a g fis\! \pd
+    e4 r8\fermata \bar "||" %218 finis
+  }
+}

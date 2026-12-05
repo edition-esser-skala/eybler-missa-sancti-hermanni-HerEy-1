@@ -544,3 +544,210 @@ KyrieFugaAltoLyrics = \lyricmode {
   e -- lei -- %302
   son. %303 finis
 }
+
+GloriaAlto = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \autoBeamOff \tempoGloria
+    \mvTr e4.\fE^\tuttiE e8 e4 r
+    f4. f8 f4 r
+    c c8 c e4 e
+    g2 e
+    g g4 r %5
+    c4.\p c,8 c4 h
+    h'4. h,8 h8. a16 a4
+    a4.\f a'8 g([ a16 h]) c8([ h16 a)]
+    g4( fis) g r
+    R1 %10
+    d4. d8 d4 r
+    f!4. f8 f4 r
+    e e8 e g4 g
+    h, c d2
+    d4 r e4.\p e8 %15
+    d4. f8 f4 e8([ d)]
+    c8. c16 c4 a'4.\f a8
+    g4 g8([ f)] g4.( f8)
+    e4 r r2
+    R1\fermata \bar "||" %20 finis
+  }
+}
+
+GloriaAltoLyrics = \lyricmode {
+  Glo -- ri -- a,
+  glo -- ri -- a,
+  glo -- ri -- a in ex --
+  cel -- sis
+  De -- o, %5
+  et in ter -- ra
+  pax ho -- mi -- ni -- bus
+  bo -- nae vo -- lun --
+  ta -- tis.
+  %10
+  Glo -- ri -- a,
+  glo -- ri -- a,
+  glo -- ri -- a in ex --
+  cel -- sis De --
+  o, et in %15
+  ter -- ra pax ho -- mi --
+  ni -- bus bo -- nae
+  vo -- lun -- ta --
+  tis. %19 finis
+}
+
+GratiasAlto = {
+  \relative c' {
+    \clef treble
+    \key e \minor \time 3/8 \autoBeamOff \tempoGratias
+      \set Score.currentBarNumber = #119
+    R4.*13 %131
+    \mvTr e4.\pE^\solo
+    g
+    fis4 fis8
+    a4. %135
+    g8 a h
+    c h r
+    a4.~
+    a8[ g] fis
+    g4.~ %140
+    g8[ a] h
+    c4.~
+    c8 h16([ a)] g([ fis)]
+    g([ fis)] e8 r
+    c'4 c8 %145
+    c16([ h32 c] d8) c
+    h8. c16 d8
+    d([ c16 h)] a([ g)]
+    fis4 fis8
+    a32([ g fis g)] a8 g %150
+    g fis r
+    R4.
+    r8 r g~
+    g fis16[( e)] d([ c)]
+    \appoggiatura d c8 h r %155
+    r d d
+    e8.([ fis16)] g([ e)]
+    d8 d'16([ c)] h([ a)]
+    g4 h8
+    a c4 %160
+    h8 d32[ c h a] g[ fis e d]
+    e8 e'32[ d c h] a[ g fis e]
+    d8 d'32[ c h a] g[ fis e d]
+    c8 c'32[ h a g] fis[ e' d c]
+    h8[ c] d %165
+    e d16([ c)] h([ a)]
+    g8( a4)\trill
+    h8 c d
+    e([ fis)] g
+    d8.([ e32 d)] c([ h)] a([ g)] %170
+    a4.\trill
+    g4 r8
+    R4.*8 %180
+    e4.
+    g
+    fis4 fis8
+    a4.
+    g8 e' d %185
+    \appoggiatura d c4 h8
+    a8.([ h32 c)] h16([ a)]
+    g8([ a)] h
+    c h16([ a)] g([ fis)]
+    e8 dis r %190
+    R4.
+    r8 r e'~
+    e dis16([ c)] h([ a)]
+    a8 g r
+    r h h %195
+    c16([ d! e c)] h([ a)]
+    g8 h16([ a)] g([ fis)]
+    e8 g4
+    fis a8
+    g e'32[ d c h] a[ g fis e] %200
+    fis8 fis'32[ e dis cis] h[ a g fis]
+    g8[ a] h
+    c h r
+    ais4.
+    \appoggiatura h32 a16[ g32 a] h8 a %205
+    g([ a)] h
+    c([ dis,)] e
+    g4\fermata fis16 fis
+    fis4.\trill
+    e4 r8 %210
+    R4.*7 %217
+    R4.\fermata \bar "||" %218 finis
+  }
+}
+
+GratiasAltoLyrics = \lyricmode {
+  Gra -- %132
+  _
+  _ ti --
+  as %135
+  a -- gi -- mus
+  ti -- bi
+  pro --
+  pter
+  ma -- %140
+  gnam
+  glo --
+  ri -- am
+  tu -- am,
+  pro -- pter %145
+  ma -- gnam
+  glo -- ri -- am,
+  pro -- pter
+  ma -- gnam
+  glo -- ri -- am %150
+  tu -- am,
+
+  glo --
+  ri -- am
+  tu -- am, %155
+  pro -- pter
+  ma -- gnam
+  glo -- ri -- am
+  tu -- am,
+  pro -- pter %160
+  ma -- _ _
+  _ _ _
+  _ _ _
+  _ _ _
+  _ gnam %165
+  glo -- ri -- am
+  tu --
+  am, pro -- pter
+  ma -- gnam
+  glo -- ri -- am %170
+  tu --
+  am.
+
+  Gra -- %181
+  _
+  _ ti --
+  as
+  a -- gi -- mus %185
+  ti -- bi
+  pro -- pter
+  ma -- gnam
+  glo -- ri -- am
+  tu -- am, %190
+
+  glo --
+  ri -- am
+  tu -- am,
+  pro -- pter %195
+  ma -- gnam
+  glo -- ri -- am
+  tu -- am,
+  pro -- pter
+  ma -- _ _ %200
+  _ _ _
+  _ gnam
+  tu -- am,
+  pro --
+  _ _ pter %205
+  ma -- gnam,
+  pro -- pter
+  glo -- ri -- am
+  tu --
+  am. %210 finis
+}

@@ -641,3 +641,471 @@ KyrieFugaBassFigures = \figuremode {
   r1
   r %304 finis
 }
+
+GloriaOrgano = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoGloria
+    \mvTr c16(\fE-\tuttiE h) c( h) c( h) c( h) c( d e f) g( a h c)
+    c,( h) c( h) c( h) c( h) c d e f g a h c
+    c,4 c e e
+    g h, c e
+    g8 g g, g c c e g %5
+    c16\p c, c c c4:16 g': g,:
+    gis2: a:
+    fis8\f fis fis' fis g g c, c
+    d d d, d g4 r
+    e r c8 c' d d, %10
+    g g' d h g g' g g
+    g, g' d h g g' g g
+    g, g' e c g g' g, g'
+    g g g g g g d h
+    g16 fis' g fis g a g f? e8\pE c c e %15
+    g4 g, c e
+    f f, f'8\fE f d d
+    g g c, f g g g, g
+    c c e e f a g g,
+    c4 r r2\fermata \bar "||" %20 finis
+  }
+}
+
+GloriaBassFigures = \figuremode {
+  <5 3>1
+  <6 4>
+  <5 3>
+  r
+  r %5
+  r2 <6 4>4 <5 3>
+  <6 5>2 <9 4>4 <8 3>
+  <6 5>2. <5>8 <6>
+  <6 4>4 <5 _+>2.
+  r2. <_+>4 %10
+  r1
+  <7!>
+  <6 4>2 <7 5>4 <6 4>
+  <7 5> <6 4> <5 3>2
+  r <6> %15
+  <4>4 <3> <4> <3>
+  <4-> <3>2.
+  <7 _!>4. <6>8 <6 4>4 <5 3>
+  r1
+  r %20 finis
+}
+
+LaudamusOrgano = {
+  \relative c {
+    \clef bass
+    \key g \major \time 3/8 \tempoLaudamus
+      \set Score.currentBarNumber = #21
+    \mvTr g'16\pE-\soloE a h a h g
+    fis e d e fis d
+    e e, e' d h cis
+    d8 d, d'
+    c!16 c, c' d e fis %25
+    g8 g, h
+    d fis16 d g g,
+    d'8 r16 d' a fis
+    d e fis e fis d
+    g g, g'8 r %30
+    e cis e
+    fis h, d
+    e a, cis
+    d16 d e e fis fis
+    g\cresc g e e fis d %35
+    cis h a h cis a
+    d d, d' e fis d
+    g e a g a a,
+    d8 fis a
+    d d, d' %40
+    g, a a,
+    h a g
+    fis a h
+    g a a
+    d cis16[\ff h cis a] %45
+    d g, a8 a
+    d cis16[\ff h cis a]
+    d g, a8 a
+    d fis d
+    g g, gis %50
+    a a' e
+    cis a cis
+    d4 e8
+    fis e d
+    g16 e d cis? h cis %55
+    d8 d, d'
+    g, a a
+    d16 g, a8 a
+    d16\pE e fis e fis d
+    cis h a h cis a %60
+    h fis' h a fis gis
+    a8 a, a'
+    g!16 fis g a h cis?
+    d8 d, fis
+    d e a, %65
+    d16 g, a8 a
+    d16 e fis e fis d
+    cis h a g' fis e
+    r8 fis gis
+    a4. %70
+    r8 e fis
+    g! g, gis
+    a8. g'!16 fis e
+    d8 fis a
+    d d, d %75
+    g, a ais
+    h a g
+    fis a h
+    g a a
+    d r fis %80
+    g cis, e
+    fis h, d
+    e a, cis
+    d4 d8
+    g, a4 %85
+    d8 cis16 h cis a
+    d h g8 a
+    d16 e fis e fis d
+    g g, a a' h h,
+    c! h c a h c %90
+    d d, d' c h a
+    g8 h d
+    g g, g'
+    c, d dis
+    e d c %95
+    h d e
+    c d d,
+    g16 g' fis e fis d
+    g8 c, d
+    g,16 g' c, d e fis %100
+    g8 c, d
+    g, h a
+    g a h
+    c4 cis8
+    d8. c16 h a %105
+    g8 h d
+    g g, g'
+    c, d dis
+    e d c
+    h d e %110
+    c d d,
+    g16\f g' fis e fis d
+    g c, d8 d,
+    g16\ffE g' fis e fis d
+    g c, d8 d, %115
+    g16\ff g' fis e fis d
+    g c, d8 d,
+    g g' r\fermata \bar "||" %118 finis
+  }
+}
+
+LaudamusBassFigures = \figuremode {
+  r4. %21
+  <6>
+  r4 q8
+  <6 4> <5 3>4
+  r4. %25
+  <6 4>8 <5 3>4
+  r8 <6 5>4
+  <6 4>8 <5 3>4
+  r4.
+  r %30
+  <6\\>8 <7>4
+  <7 5\+>8 <7>4
+  <7>8 <7 _+>4
+  r4.
+  r8 <6\\> <6> %35
+  <6 5>4.
+  r
+  <6>8 <6 4> <5 _+>
+  r4.
+  r %40
+  r8 <_+>4
+  <5>8 <\t>4
+  r4.
+  r8 <6 4> <5 _+>
+  r <6 5>4 %45
+  r8 <6 4> <5 _+>
+  r <6 5>4
+  r8 <6 4> <5 _+>
+  r4.
+  r4 <7>8 %50
+  <_+>4.
+  <6 5>
+  r
+  <6 5!>
+  r %55
+  <6 4>8 <5 3>4
+  r8 <_+>4
+  r8 <6 4> <5 _+>
+  r4.
+  <6> %60
+  r4 q8
+  <_+>4.
+  r4 <6>16 <7>
+  r4.
+  r8 <9 4> <7 _+> %65
+  r <_+>4
+  r4.
+  <6>
+  r8 q <6 5>
+  <_+>4. %70
+  r8 <6!> <6 5>
+  r4 <6>16 <5>
+  <_+>4.
+  r
+  r %75
+  r8 <_+> <6 _+>
+  <5> <\t>4
+  r4.
+  r8 <6 4> <5 _+>
+  r4. %80
+  <9 4>8 <7>4
+  <9 4>8 <7>4
+  <9 4>8 <7 _+>4
+  r4.
+  <6>8 <6 4> <5 _+> %85
+  r <6 5>4
+  r <_+>8
+  r <6 5!>4
+  r4.
+  <5>8 <6> <\tllur>16 <7> %90
+  r4.
+  r
+  r
+  r8 <6 4> <5 3>
+  <5> <\t>4 %95
+  <6>4.
+  q8 <6 4> <5 3>
+  r <6 5>4
+  r4.
+  r %100
+  r8 <6>4
+  r4.
+  <7!>
+  r4 <7>8
+  r4. %105
+  r
+  r
+  r8 <6 4> <5 3>
+  <5> <\t>4
+  <6>4. %110
+  q8 <6 4> <5 3>
+  r <6 5>4
+  r8 <6 4> <5 3>
+  r <6 5>4
+  r8 <6 4> <5 3> %115
+  r <6 5>4
+  r8 <6 4> <5 3>
+  r4. %118 finis
+}
+
+GratiasOrgano = {
+  \relative c {
+    \clef bass
+    \key e \minor \time 3/8 \tempoGratias
+      \set Score.currentBarNumber = #119
+    r8 e\pE e'
+    r c, c' %120
+    r a, a'
+    r h, h'
+    e,4 e8
+    dis\f e r
+    r fis e %125
+    dis cis h
+    e fis g~
+    g fis e
+    dis4 e8
+    a, h h %130
+    e h g
+    r e\pE e'
+    r c, c'
+    r a a'
+    r h, h' %135
+    e,4 e8
+    dis e r
+    fis, fis' e
+    dis4 dis8
+    e g, h %140
+    e4 e8
+    a, a'16 g fis e
+    dis cis dis h cis dis
+    e8 e, e'
+    a, a' g %145
+    fis d! fis
+    g g, g'
+    c,4 c8
+    d d' d,
+    g c, cis %150
+    d16 d, d' c h a
+    g4 r8
+    r c, c'
+    d4 d8
+    e8. e16 d c %155
+    h a g a h g
+    c8 c, c'
+    g d' d,
+    g e'16 d c h
+    c8 a d %160
+    g, h4
+    c8 fis, a
+    h e, g
+    a c d
+    g,4. %165
+    c16 c c c c c
+    d d d d d, d
+    g4 r8
+    c4 r8
+    d16 d d d d d %170
+    d, d d d d d
+    r8 g g'
+    r e, e'
+    r c, c'
+    r d,\crescE d' %175
+    g, a h
+    c4 cis8
+    d c h
+    c g a16 ais
+    h8 h'16 a! g fis %180
+    r8 e\pE e'
+    r c, c'
+    r a, a'
+    r h, h'
+    e, e, e' %185
+    a, c e
+    fis dis dis
+    e4.
+    a,
+    h8 h'16 a g fis %190
+    e dis e fis g e
+    a gis a e c a
+    h4 h'8
+    c8. c16 h a
+    g fis e fis g e %195
+    a,4 a'8
+    h4 h,8
+    e4 c8
+    a fis h
+    e r e %200
+    dis r dis
+    e4 e8
+    dis e r
+    fis4.
+    h4 h,8 %205
+    e4 e8
+    a,4 ais8
+    h4.\fermata
+    r8 r h
+    e e' e, %210
+    r c' c,
+    r a' a,
+    h4 h8
+    r e,\perd e'
+    r c c' %215
+    a,4.
+    h
+    e8 e,\! r\fermata \bar "||" %218 finis
+  }
+}
+
+GratiasBassFigures = \figuremode {
+  r4. %119
+  r %120
+  r8 <6 5>4
+  r8 <7 _+>4
+  r4.
+  <7>
+  r8 <6\\> <6> %125
+  <6 5>4.
+  r8 <6\\> <6>
+  <4\+ 2\+> <5\+ _+> <6\\ 4\+ 3>
+  <7! 5!> <6 \t>4
+  <6>8 <6 4> <5 _+> %130
+  <\t \t> <6 4>4
+  r4.
+  r
+  r8 <6 5>4
+  r8 <7 _+>4 %135
+  r4.
+  <7>
+  <5\+>4 <6! 4>8
+  <6 5>4.
+  r %140
+  r
+  r
+  <7 5>8 <6 \t>4
+  r4.
+  r4 <6- 4 2>8 %145
+  <6 5>4.
+  r
+  <9>8 <8>4
+  <9>8 <8>4
+  r8 <8 6> <7 5> %150
+  <6 4> <5 3>4
+  r4.
+  r
+  <9 4>8 <8 3>4
+  <6 4>8 <5 3>4 %155
+  <6>4.
+  r
+  r8 <6 4> <5 3>
+  r4.
+  <6 5>8 <6>4 %160
+  r4.
+  <9>8 <7>4
+  <9>8 <7>4
+  <9>8 <6 5> <7>
+  r4. %165
+  r
+  <6 4>8 <5 3>4
+  r4.
+  r
+  <6 4> %170
+  <5 3>
+  r4.
+  r
+  r8 <6 5>4
+  r8 <7>4 %175
+  r8 <7> <6 5!>
+  <9> <8> <8 6>16 <7 5>
+  <6 4>8 q <6>
+  r <\t> <8 6>16 <7 5 _+>
+  <6 4>8 <5 _+>4 %180
+  r4.
+  r
+  r8 <6 5>4
+  r8 <7 _+>4
+  <8 _!> <7! _+>8 %185
+  <4> <6> <_!>
+  r <6 5>4
+  r4.
+  r
+  <6 4>8 <5 _+>4 %190
+  r4.
+  r
+  <7 4>8 <\t _+>4
+  <\t \t>8 <5 3>4
+  <6>4. %195
+  r
+  <6 4>4 <5 _+>8
+  r4.
+  <6 5>4 <7 _+>8
+  r4. %200
+  <6>
+  r
+  <7>
+  <7 5\+ _+>
+  <7! _+> %205
+  r
+  <5 3>8 <6\\ 4\+> <7 5 _+>
+  <6 4>4.
+  r4 <7 _+>8
+  r4. %210
+  r
+  <7 5>8 <6 \t>4
+  <9 6 4>8 <8 \t \t> <7 5 _+>
+  r4.
+  r %215
+  <7>8 <6>4
+  <9 7 _+>8 <8 6 \t> <7 5 \t>
+  r4. %218 finis
+}

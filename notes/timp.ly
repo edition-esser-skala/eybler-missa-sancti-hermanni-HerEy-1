@@ -87,3 +87,27 @@ KyrieFugaTimpani = {
     c2 r\fermata \bar "|." %304 finis
   }
 }
+
+GloriaTimpani = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoGloria
+    c4\fE c8 c c4 r
+    c c8 c c4 r
+    R1*2
+    g8 g16 g g8 g c4 r %5
+    R1*2
+    r2 g4 r
+    r2 g4 r
+    R1 %10
+    g4 g8 g g4 r
+    g g8 g g4 r
+    g r g g
+    g r g8 g16 g g8 g
+    g4 r r2 %15
+    R1*2
+    g4 r r g
+    c r r g
+    c r r2\fermata \bar "||" %20 finis
+  }
+}
