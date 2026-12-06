@@ -128,3 +128,54 @@ GloriaClarinoI = {
     c r r2\fermata \bar "||" %20 finis
   }
 }
+
+DomineClarinoI = {
+  \relative c' {
+    \clef treble
+    \twofourtime \key c \major \time 2/4 \tempoDomine
+      \set Score.currentBarNumber = #219
+    e'4\f r
+    r8 \pa c,16. c32 e16. e32 g16. g32 %220
+    c4 \pd r
+    r8 c16. c32 c8 c
+    c4 r
+    R2*2 %225
+    r8 c16. c32 c4
+    R2*13
+    r4 g'8 fis %240
+    g4 \pa d8 d16. d32
+    d4 d8 d16. d32 \pd
+    h'8 h16. h32 a8 a
+    h4 \pa d,8\p d16. d32
+    d4 \pd a'8 a16. a32 %245
+    h8\f h16. h32 a8 a16. a32
+    \pao g8 r e r
+    R2
+    \pao d4 r
+    R2 %250
+    e4 g8 fis
+    g r r4
+    g r8 \pao d
+    g4 r8 a
+    h g16 g g8 g %255
+    g4 r
+    R2*17 %273
+    r4 r8 d\p
+    e d r4 %275
+    R2*7 %282
+    r4 e8\fE d
+    c e16. e32 d8 d16. d32
+    e8 e16. e32 g8 g16. g32 %285
+    e8 c'16. c32 c8 h16. h32
+    c8 e,16.\p e32 g8 g16. g32
+    e8 e16.\f e32 g8 g16. g32
+    e8 c'16. c32 c8 h16. h32
+    c8 r r4 %290
+    R2
+    d,4 r8 d
+    e4 r
+    r r8 d
+    e4 e8 e %295
+    e4 r\fermata \bar "||" %296 finis
+  }
+}

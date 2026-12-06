@@ -569,3 +569,89 @@ GratiasViolinoI = {
     e4\! r8\fermata \bar "||" %218 finis
   }
 }
+
+DomineViolinoI = {
+  \relative c' {
+    \clef treble
+    \twofourtime \key c \major \time 2/4 \tempoDomine
+      \set Score.currentBarNumber = #219
+    <c'' e,>4\f q8 <h d,>
+    <c e,> c,,16. c32 e16. e32 g16. g32 %220
+    c8 <e c'>16 q q8 <d h'>
+    <e c'>4 r8 c
+    a4-\dolce c8 a
+    g4. c8
+    g8. a16 g f e d %225
+    e d c8 r4
+    c4.\p e'8
+    d4 g,
+    c16 d e d c h a g
+    \grace g8 fis8. e16 d4 %230
+    r8 d' h g
+    e a r h16 fis
+    g8 c r d16 a
+    h4 r8 g'16 fis
+    e8 c'4 e,8 %235
+    d r r e16 d
+    c8 a'4 c,8
+    h c d e
+    fis r r a
+    g g \tuplet 6/4 4 { g16 g g fis fis fis } %240
+    g8\f h16. h32 d8 d16. d32
+    h8 h16. h32 d8 d16. d32
+    h8 h16. h32 a8 a16. a32
+    h8\p h16. h32 d8 d16. d32
+    h8 h16. h32 d8 d16. d32 %245
+    h8\f h16. h32 a8 a16. a32
+    g8 g16. d32 e8 a16. e32
+    fis8 h16. fis32 g8 c16. g32
+    \tuplet 6/4 4 { a16 d d d d d d c h a h c
+    h a g fis g a g fis e d c h %250
+    e d c h a g } a8 fis'
+    <g h, d, g,> <g h,>16 q q8 <fis a,>
+    <g h,> g,16. g32 h16. h32 d16. d32
+    g8 <g h,>16 q q8 <fis a,>
+    <g h, d, g,>4 r %255
+    \grace g,16 f!8-\dolce e4 d8
+    \grace a'16 g8 f4 e8
+    d8. e32 f e8 d
+    e16 d c8 r4
+    r8 c'-!\p c-! c-! %260
+    r c-! c-! c-!
+    c4 r8 b~
+    b a r4
+    r8 a a a
+    r c c g~ %265
+    g16 f a g f e d c
+    c8 h! r4
+    \grace g'16 f8-\dolce e4 d8
+    \grace a'16 g8 f4 e8
+    d8. e32 f e8 d %270
+    \grace f16 e8 d r4
+    \grace g16 f8 e4 d8
+    \grace a'16 g8 f4 e8
+    d8. e32 f e8 d
+    \grace f16 e8 d r4 %275
+    r r8 c'
+    a r r g
+    f r r a
+    g r r g
+    g r r g %280
+    a r r a
+    g r r d'
+    \tuplet 6/4 4 { c16\cresc c c c c c c c c h h h\! }
+    c8 e16. e32 g8 g16. g32
+    e8 e16. e32 g8 g16. g32 %285
+    e8 e16. e32 d8 d16. d32
+    e8 e16.\p e32 g8 g16. g32
+    e8 e16.\f e32 g8 g16. g32
+    e8 c'16. c32 c8 h16. h32
+    c8 b16. g32 a8 g16. e32 %290
+    f8 e16. cis32 d8 c16. a32
+    \tuplet 6/4 4 { h16 g' g g g g g f e d e f
+    e c' c c c c c h a g f e
+    a g f e d c } d8 h'
+    <c e, g,>4 q8 q %295
+    q4 r\fermata \bar "||" %296 finis
+  }
+}

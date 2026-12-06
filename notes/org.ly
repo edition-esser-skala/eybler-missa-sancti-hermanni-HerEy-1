@@ -1109,3 +1109,170 @@ GratiasBassFigures = \figuremode {
   <9 7 _+>8 <8 6 \t> <7 5 \t>
   r4. %218 finis
 }
+
+DomineOrgano = {
+  \relative c {
+    \clef bass
+    \twofourtime \key c \major \time 2/4 \tempoDomine
+      \set Score.currentBarNumber = #219
+    \mvTr c4\f-\soloE e8 g
+    c c,16. c32 e16. e32 g16. g32 %220
+    c8 c, e g
+    c c, r c
+    f f,4 a8
+    c c, c'4~
+    c8 f g g, %225
+    c c, c'16 e g e
+    r8 c\pE e c
+    g'16 g, h d g h d h
+    a8 a, h c
+    d d, d' c %230
+    h4 r8 g
+    c a d h
+    e c fis d
+    g4 r8 h,
+    c a fis a %235
+    h g e g
+    a fis d fis
+    g a h c
+    d4 r8 fis
+    g e d d, %240
+    g\f g' fis d
+    g h16. g32 fis8 d
+    g e c d
+    g,\p g' fis d
+    g h16. g32 fis8 d %245
+    g\fE e c d
+    g, h c a
+    d h e c
+    fis4 r8 fis
+    g a h h, %250
+    c c' c, d
+    g g, h d
+    g g,16. g32 h16. h32 d16. d32
+    g8 g, h d
+    g8 g, g'16 d h d %255
+    g,4 g'8 f!
+    r e a g
+    f d g g,
+    c r16 c' g c e, g
+    c,4\pE r %260
+    a r
+    e r8 e
+    f8 r16 f32 g a16 f c' a
+    f8 f' f f
+    r e e e %265
+    f f,4 fis8
+    g g' d h
+    g4 g'8 f
+    r e a g
+    f d g g, %270
+    c g g'16 d h d
+    g,4 g'8 f
+    r e a g
+    f d g g,
+    c g g'16 a f g %275
+    e4 r8 e
+    f r r e
+    d r r f
+    e r r d
+    c r r e %280
+    d r r f
+    g4 r8 h,
+    c f, g g
+    c, c' h g
+    c c' h g %285
+    c a f g
+    c, c'\p h g
+    c e16.\f c32 h8 g16. h32
+    c8 a f g
+    c, e f cis %290
+    d e f fis
+    g4 r8 h,
+    c4 r8 c
+    f a f g
+    c, c' g16. c32 e,16. g32 %295
+    c,4 r\fermata \bar "||" %296 finis
+  }
+}
+
+DomineBassFigures = \figuremode {
+  r2 %219
+  r %220
+  r
+  r
+  r
+  r
+  r4 <6 4>8 <5 3> %225
+  r2
+  r
+  r
+  r
+  <_+> %230
+  <6>
+  r4 <_+>8 <5\+>
+  r4. <_+>8
+  r2
+  r %235
+  <5\+>
+  r8 <6 5>4.
+  r2
+  <_+>
+  r8 <6> <6 4> <5 _+> %240
+  r4 <6>
+  r q
+  r <6 5>8 <_+>
+  r4 <6>
+  r q %245
+  r <6 5>8 <_+>
+  r2
+  <_+>8 <5\+>4.
+  <6 5>2
+  r8 <6\\> <6>4 %250
+  r <6>8 <_+>
+  r4. q8
+  r4. q8
+  r4. q8
+  r2 %255
+  <7! 5>8 <6 4> <\t \t> <6 4>8
+  r <\tllur \tllur> <6 4> q
+  <6 5>4 <6 4>8 <5 3>
+  r2
+  r %260
+  <6>
+  <6 5->
+  <9 4->8 <8 3>4.
+  r2
+  r8 <6>4. %265
+  <9 7>8 <8 6>4 <6>8
+  <6 4> <5 3>4.
+  <7 5>8 <6 4> <\t \t> <6 4>
+  r <\tllur \tllur> <6 4> q
+  <6 5>4 <6 4>8 <5 3> %270
+  r2
+  <7 5>8 <6 4> <\t \t> <6 4>
+  r <\tllur \tllur> <6 4> q
+  <6 5>4 <6 4>8 <5 3>
+  r2 %275
+  <6>
+  r4. <6\\>8
+  r4. <4 3>8
+  <6!>4. <6>8
+  r4. <6>8 %280
+  <7>4. <6 5>8
+  r4. q8
+  r <6 5> <6 4> <5 3>
+  r4 <6>
+  r q %285
+  r <6 5>
+  r <6>
+  r q
+  r <6 5>
+  r8 <6 5->4 <6 5>8 %290
+  r <6\\> <6> <7 5!>
+  r4. <6 5>8
+  r2
+  r4 <6 5>
+  r2 %295
+  r %296 finis
+}

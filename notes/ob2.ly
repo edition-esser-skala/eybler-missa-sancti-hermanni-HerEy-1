@@ -366,3 +366,69 @@ GratiasOboeII = {
     e4 r8\fermata \bar "||" %218 finis
   }
 }
+
+DomineOboeII = {
+  \relative c' {
+    \clef treble
+    \twofourtime \key c \major \time 2/4 \tempoDomine
+      \set Score.currentBarNumber = #219
+    e'4\f e8 d
+    e c16. c32 e16. e32 g16. g32 %220
+    e8 e16 e e8 d
+    e4 r
+    R2*2
+    e8. f16 e d c h %225
+    c h c8 r4
+    R2*13 %239
+    r4 g'8 fis %240
+    g g16. g32 a8 a16. a32
+    g8 g16. g32 a8 a16. a32
+    g8 g16. g32 g8 fis16. fis32
+    g4 r
+    r r8 a %245
+    g g16. g32 g8 fis16. fis32
+    d4 e
+    fis g
+    a16 r r8 r4
+    g8 fis d4 %250
+    e4. fis8
+    g h,16 h h8 a
+    h g16. g32 h16. h32 d16. d32
+    g8 g16 g g8 fis
+    g4 r %255
+    d8-\dolce c4 h8
+    e d4 c8
+    c4. h8
+    c16 h c8 r4
+    e2\pE %260
+    f
+    g4 r
+    R2*2
+    r4 \once \tieDashed e~ %265
+    e16 d f e d c a8
+    g4 r
+    \grace e'16 d8-\dolce c4 h8
+    \grace f'16 e8 d4 c8
+    c4. h8 %270
+    \grace d16 c8 h r4
+    \grace e16 d8 c4 h8
+    \grace f'16 e8 d4 c8
+    c4. h8
+    \grace d16 c8 h r4 %275
+    R2*7 %282
+    r4 c8\fE h
+    c c16. c32 d8 d16. d32
+    c8 c16. c32 d8 d16. d32 %285
+    c8 e16. e32 d8 d16. d32
+    e4 r
+    R2
+    c4. h8
+    c-\critnote r r4 %290
+    R2
+    h
+    g4 e'
+    c4. h8
+    c4 e8 e %295
+    e4 r\fermata \bar "||" %296 finis
+  }
+}

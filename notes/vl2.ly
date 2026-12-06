@@ -569,3 +569,89 @@ GratiasViolinoII = {
     g4\! r8\fermata \bar "||" %218 finis
   }
 }
+
+DomineViolinoII = {
+  \relative c' {
+    \clef treble
+    \twofourtime \key c \major \time 2/4 \tempoDomine
+      \set Score.currentBarNumber = #219
+    <e' g,>4\f q8 <d g,>
+    <e g,> c,16. c32 e16. e32 g16. g32 %220
+    c8 <e g,>16 q q8 <d g,>
+    <e g,>4 r8 g,
+    f4-\dolce a8 f
+    e4. e8
+    e8. f16 e d c h %225
+    c h c8 r4
+    c4.\p c'8
+    h4 g
+    c16 d e d c h a g
+    \grace g8 fis8. e16 d4 %230
+    r8 d' h g
+    e a16 e fis8 h
+    r c16 g a8 d
+    d4 r8 d
+    c4. c8 %235
+    h r r h
+    a c4 a8
+    g g g c
+    a r r d16 c
+    h8 c \tuplet 6/4 4 { d16 d d d d d } %240
+    d8\f d16. d32 d8 fis16. fis32
+    g8 g16. g32 a8 fis16. fis32
+    g8 g16. g32 g8 fis16. fis32
+    g8\p d16. d32 d8 fis16. fis32
+    g8 g16. g32 a8 fis16. fis32 %245
+    g8\f g16. g32 g8 fis16. fis32
+    g8 g,4 c8
+    a h4 c8
+    \tuplet 6/4 4 { c16 d' d d d d d c h a h a
+    h a g fis g a g fis e d c h %250
+    e d c h a g } a8 fis'
+    <g h, d,> <h, d,>16 q q8 <a d,>
+    <h d,> g,16. g32 h16. h32 d16. d32
+    g8 <h d,>16 q q8 <a d,>
+    <h d, g,>4 r %255
+    \grace e,16 d8-\dolce c4 h8
+    \grace f'!16 e8 d4 c8
+    c4. h8
+    c16 h c8 r4
+    r8 g'\p g g %260
+    r a a a
+    b4 r8 g~
+    g f r4
+    r8 f f f
+    r g g e~ %265
+    e16 d f e d c a8
+    g g r4
+    \grace e'16 d8-\dolce c4 h8
+    \grace f'16 e8 d4 c8
+    c4. h8 %270
+    \grace d16 c8 h r4
+    \grace e16 d8 c4 h8
+    \grace f'16 e8 d4 c8
+    c4. h8
+    \grace d16 c8 h r4 %275
+    r r8 g'
+    f r r cis
+    d r r d
+    e r r f
+    e r r e %280
+    f r r d
+    d r r g
+    \tuplet 6/4 4 { g16\cresc g g a a a g g g g g g\! }
+    g8 c16. c32 d8 d16. d32
+    c8 c16. c32 d8 h16. h32 %285
+    c8 c16. c32 c8 h16. h32
+    c8 c16.\p c32 d8 d16. d32
+    c8 c16.\f c32 d8 d16. d32
+    c8 e16. e32 d8 d16. d32
+    e8 c4 a8~ %290
+    a g f e
+    d r r d'
+    c4 r8 e
+    f c4 h8
+    <c e,>4 q8 q %295
+    q4 r\fermata \bar "||" %296 finis
+  }
+}

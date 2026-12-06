@@ -341,57 +341,116 @@
   %     \midi { \tempo 4. = 45 }
   %   }
   % }
+  % \bookpart {
+  %   \subsection "Gratias agimus tibi"
+  %   \addTocEntry
+  %   \paper {
+  %     system-system-spacing.basic-distance = #28
+  %     system-system-spacing.minimum-distance = #28
+  %     systems-per-page = #2
+  %   }
+  %   \score { %\articulate
+  %     <<
+  %       \new StaffGroup \with { \smallGroupDistance } <<
+  %         \new Staff <<
+  %           \set Staff.instrumentName = \markup \center-column { "ob" "1, 2" }
+  %           \partCombine #'(0 . 10) \GratiasOboeI \GratiasOboeII
+  %         >>
+  %       >>
+  %       \new StaffGroup <<
+  %         \new GrandStaff \with { \smallGroupDistance } <<
+  %           \set GrandStaff.instrumentName = "vl"
+  %           \new Staff {
+  %             \set Staff.instrumentName = "1"
+  %             \GratiasViolinoI
+  %           }
+  %           \new Staff {
+  %             \set Staff.instrumentName = "2"
+  %             \GratiasViolinoII
+  %           }
+  %         >>
+  %         \new Staff {
+  %           \set Staff.instrumentName = "vla"
+  %           \GratiasViola
+  %         }
+  %       >>
+  %       \new ChoirStaff <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = "A"
+  %           \new Voice = "Alto" { \dynamicUp \GratiasAlto }
+  %         }
+  %         \new Lyrics \lyricsto Alto \GratiasAltoLyrics
+  %       >>
+  %       \new StaffGroup <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = \markup \center-column { "org" "b" }
+  %           % \transpose c c,
+  %           \GratiasOrgano
+  %         }
+  %       >>
+  %       \new FiguredBass { \GratiasBassFigures }
+  %     >>
+  %     \layout { }
+  %     \midi { \tempo 4. = 40 }
+  %   }
+  % }
   \bookpart {
-    \subsection "Gratias agimus tibi"
+    \subsection "Domine Deus"
     \addTocEntry
-    \paper {
-      system-system-spacing.basic-distance = #28
-      system-system-spacing.minimum-distance = #28
-      systems-per-page = #2
-    }
+    \paper { systems-per-page = #1 }
     \score { %\articulate
       <<
-        \new StaffGroup \with { \smallGroupDistance } <<
+        \new StaffGroup <<
           \new Staff <<
             \set Staff.instrumentName = \markup \center-column { "ob" "1, 2" }
-            \partCombine #'(0 . 10) \GratiasOboeI \GratiasOboeII
+            \partCombine #'(0 . 10) \DomineOboeI \DomineOboeII
           >>
         >>
+        \new StaffGroup <<
+          \new Staff <<
+            \set Staff.instrumentName = \markup \center-column { "clno" "1, 2" }
+            \partCombine #'(0 . 10) \DomineClarinoI \DomineClarinoII
+          >>
+        >>
+        \new Staff {
+          \set Staff.instrumentName = "timp"
+          \DomineTimpani
+        }
         \new StaffGroup <<
           \new GrandStaff \with { \smallGroupDistance } <<
             \set GrandStaff.instrumentName = "vl"
             \new Staff {
               \set Staff.instrumentName = "1"
-              \GratiasViolinoI
+              \DomineViolinoI
             }
             \new Staff {
               \set Staff.instrumentName = "2"
-              \GratiasViolinoII
+              \DomineViolinoII
             }
           >>
           \new Staff {
             \set Staff.instrumentName = "vla"
-            \GratiasViola
+            \DomineViola
           }
         >>
         \new ChoirStaff <<
           \new Staff {
-            \set Staff.instrumentName = "A"
-            \new Voice = "Alto" { \dynamicUp \GratiasAlto }
+            \set Staff.instrumentName = "B"
+            \new Voice = "Basso" { \dynamicUp \DomineBasso }
           }
-          \new Lyrics \lyricsto Alto \GratiasAltoLyrics
+          \new Lyrics \lyricsto Basso \DomineBassoLyrics
         >>
         \new StaffGroup <<
           \new Staff {
             \set Staff.instrumentName = \markup \center-column { "org" "b" }
             % \transpose c c,
-            \GratiasOrgano
+            \DomineOrgano
           }
         >>
-        \new FiguredBass { \GratiasBassFigures }
+        \new FiguredBass { \DomineBassFigures }
       >>
       \layout { }
-      \midi { \tempo 4. = 40 }
+      \midi { \tempo 4 = 90 }
     }
   }
 }

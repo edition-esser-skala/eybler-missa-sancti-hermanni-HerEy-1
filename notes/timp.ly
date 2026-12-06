@@ -111,3 +111,48 @@ GloriaTimpani = {
     c r r2\fermata \bar "||" %20 finis
   }
 }
+
+DomineTimpani = {
+  \relative c {
+    \clef bass
+    \twofourtime \key c \major \time 2/4 \tempoDomine
+      \set Score.currentBarNumber = #219
+    c4\f r
+    r r8 g %220
+    c4 r
+    R2*4 %225
+    r8 c c4
+    R2*14 %240
+    g4 r
+    g r
+    g r
+    g\p r
+    g r %245
+    R2
+    g4\fE r
+    R2*3 %250
+    c4 r
+    g r
+    g r
+    g r
+    g r %255
+    R2*18 %273
+    r4 r8 g\p
+    c g r4 %275
+    R2*7 %282
+    r4 g8\fE g
+    c c16. c32 g8 g16. g32
+    c8 c16. c32 g8 g16. g32 %285
+    c8 r r g
+    c c16.\p c32 g8 g16. g32
+    c8 c16.\f c32 g8 g16. g32
+    c8 r r g
+    c r r4 %290
+    R2
+    g4 r8 g
+    c4 r
+    r r8 g
+    c4 c8 c %295
+    c4 r\fermata \bar "||" %296 finis
+  }
+}

@@ -308,3 +308,89 @@ GratiasViola = {
     e4\! r8\fermata \bar "||" %218 finis
   }
 }
+
+DomineViola = {
+  \relative c' {
+    \clef alto
+    \twofourtime \key c \major \time 2/4 \tempoDomine
+      \set Score.currentBarNumber = #219
+    g'4\f g8 g
+    g c,16. c32 e16. e32 g16. g32 %220
+    g8 g16 g g8 g
+    g4 r8 e
+    c4.-\dolce a8
+    g4. c8
+    c4 g8. f16 %225
+    e4 r
+    c'4.\p g'8
+    g4 g
+    a8 c, d e
+    a,8. g16 fis4 %230
+    g4. h8
+    g c a d
+    h e c fis
+    g4 r8 g
+    g a4 fis8 %235
+    fis r r g
+    e d4 d8
+    d c h g
+    d r r d'
+    d e \tuplet 6/4 4 { h16 h h a a a } %240
+    h8\f h16. h32 a8 a'16. a32
+    h8 g16. h32 a8 a16. a32
+    h8 g16. g32 e8 d16. c32
+    h8\p h16. h32 a8 a'16. a32
+    h8 g16. h32 a8 a16. a32 %245
+    h8\f g16. g32 e8 d16. c32
+    h8 d c e
+    d d e e
+    d4 r8 <d a'>
+    <d h'> c d4 %250
+    g,8 e'4 d16 c
+    h8 d16 d d8 d
+    d g,16. g32 h16. h32 d16. d32
+    g8 d16 d d8 d
+    d4 r %255
+    g,-\dolce g'8 f!
+    r e a g
+    a4 g8 g
+    g e r4
+    r8 e\p e e %260
+    r f f f
+    g4 r8 c,
+    c4 r
+    r8 c c c
+    r c c c %265
+    a4. g16 f
+    e8 d r4
+    r8 g4 g8
+    r g a4
+    a g8 g %270
+    g g r4
+    r8 g4 g8
+    r g a4
+    a g8 g
+    g g r4 %275
+    r r8 c
+    c r r a
+    a r r h
+    c r r h
+    c r r c %280
+    c r r c
+    h r r f'
+    \tuplet 6/4 4 { e16\cresc e e f f f e e e d d d\! }
+    e8 g16. g32 g8 h16. h32
+    g8 g16. g32 g8 g16. g32 %285
+    g8 a16. a32 a8 g16. g32
+    g8 g16.\p g32 g8 g16. g32
+    g8 g16.\f g32 g8 g16. g32
+    g8 a16. a32 a8 g16. f32
+    e8 g f e %290
+    d a4 c8
+    h4 r8 g'
+    g4 r8 g
+    c,4 a'8 g16 f
+    e8 c' g16. c32 e,16. g32 %295
+    c,4 r\fermata \bar "||" %296 finis
+  }
+}

@@ -6,6 +6,8 @@
 \include "ees_articulate.ly"
 
 
+% (1) modifications
+% (a) bracketed trill
 #(define (make-bracketed-trill-stencil grob)
    (let* ((font (ly:grob-default-font grob))
           (trill-stil (ly:font-get-glyph font "scripts.trill")))
@@ -24,22 +26,49 @@
 
 trillE = #(make-articulation 'trillE)
 
+% (2) display both movement and total bar numbers
+#(set-object-property! 'first-bar 'backend-type? number?)
+
+useMovementBarnumbers = \applyContext
+  #(lambda (context)
+     (let* ((score-ctx (ly:context-find context 'Score))
+            (first-bar (ly:context-property score-ctx 'currentBarNumber 1)))
+       (ly:context-pushpop-property score-ctx 'BarNumber 'first-bar first-bar)))
+
+#(define (dual-bar-numbers grob)
+   (let* ((total-str (ly:grob-property grob 'text))
+          (total-num (string->number (markup->string total-str)))
+          (first-bar (ly:grob-property grob 'first-bar 1)))
+     (if (> first-bar 1)
+         (let ((mvt-num (- total-num first-bar -1)))
+          (ly:grob-set-property! grob 'text
+            (markup #:concat (
+                (number->string total-num)
+                " ("
+                (number->string mvt-num)
+                ")"))))
+         (ly:grob-set-property! grob 'text total-str))))
+
+% (2 register these modifications)
 \layout {
   \context {
     \Score
     scriptDefinitions = #ees-script-alist-x
+    \override BarNumber.before-line-breaking = #dual-bar-numbers
   }
 }
 
 
 tempoKyrie = \tempoMarkup "Adagio"
-  tempoKyrieB = \tempoMarkup "Allegro spirituso"
+  tempoKyrieB = \tempoMarkup "Allegro spiritu[o]so"
 tempoChriste = \tempoMarkup "Andante"
 tempoKyrieFuga = \tempoMarkup "Allegro"
 
 tempoGloria = \tempoMarkup "Allegro"
 tempoLaudamus = \tempoMarkup "Allegro moderato"
 tempoGratias = \tempoMarkup "Andante"
+tempoDomine = \tempoMarkup "Allegro spirituoso"
+
 
 \include "notes/fl1.ly"
 \include "notes/fl2.ly"

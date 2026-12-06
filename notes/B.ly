@@ -595,3 +595,150 @@ GloriaBassoLyrics = \lyricmode {
   vo -- lun -- ta --
   tis. %19 finis
 }
+
+DomineBasso = {
+  \relative c {
+    \clef bass
+    \twofourtime \key c \major \time 2/4 \autoBeamOff \tempoDomine
+      \set Score.currentBarNumber = #219
+    c4^\solo e8 g
+    c c, r4 %220
+    c'8([ c, e)] g
+    c c, r4
+    a'8 c4 a8
+    g4. c8
+    g8.([ a16] g[ f]) e([ d)] %225
+    e([ d)] c8 r4
+    c4. e'8
+    d4 g,
+    c16([ d e d)] c([ h)] a([ g)]
+    \grace g8 fis8. e16 d4 %230
+    r8 d'([ h)] g
+    e a r h16 fis
+    g8 c r d16 a
+    h8[ d16 c] h[ a g fis]
+    e8 c'4 e,8 %235
+    d[ h'16 a] g[ fis e d]
+    c8 a'4 c,8
+    h16[ d c e] d[ fis e g]
+    fis8[ a16 g] fis[ e d c]
+    h8 g'16 c, d8.\trill d16 %240
+    g,4 r8 d'16 d
+    g8 g, r d'16 d
+    g8 e16 e c8 d
+    g,4 r8 d'16 d
+    g8 g, r d'16 d %245
+    g8 e16 e c8 d
+    g,4 r
+    R2*4 %251
+    g'8([ g,)] h d
+    g g, r4
+    g'8([ g, h)] d
+    g8. g,16 g8 r %255
+    f'!( e4) d8
+    g( f4) e8
+    d8.([ e32 f] e8) d
+    e16([ d)] c8 r4
+    c'4 c16([ b)] a([ g)] %260
+    \appoggiatura g f8 f4 g16([ a)]
+    b([ a g f] e[ d)] c([ b)]
+    b8 a r4
+    f' f16([ a)] g([ f)]
+    c'8([ g)] g4 %265
+    g16([ f a g]) f([ e)] d([ c)]
+    c8 h! r4
+    R2*2
+    d8.([ e32 f] e8) d %270
+    e d r4
+    R2*2
+    d8.([ e32 f]) e8 d
+    e d r4 %275
+    r8 g c g
+    a[ c16 b] a[ b g a]
+    f8[ d] d'16[ c h a]
+    g8[ h16 a] g[ a f g]
+    e8[ c] c'16[ h a g] %280
+    f8[ a16 g] f[ e d c]
+    h8[ d'16 c] h[ a] g([ f)]
+    e8 c'16 f, g4\trill
+    c, r8 g'16 g
+    c8 c, r g'16 g32 g %285
+    c8([ a f g)]
+    c,4 r8 g'16 g
+    c8 c, r g'16 g32 g
+    c8[( a f g)]
+    c,4 r %290
+    R2*5 %295
+    R2\fermata \bar "||" %296 finis
+  }
+}
+
+DomineBassoLyrics = \lyricmode {
+  Do -- mi -- ne %219
+  De -- us, %220
+  Rex __ coe --
+  le -- stis,
+  Do -- mi -- ne
+  De -- us,
+  Rex __ coe -- %225
+  le -- stis,
+  De -- us
+  Pa -- ter,
+  Pa -- ter o --
+  mni -- po -- tens, %230
+  De -- us
+  Pa -- ter, De -- us
+  Pa -- ter, De -- us
+  Pa -- _
+  _ _ _ %235
+  _ _
+  _ _ _
+  _ _
+  _ _
+  _ ter o -- mni -- po -- %240
+  tens, De -- us
+  Pa -- ter, De -- us
+  Pa -- ter o -- mni -- po --
+  tens, De -- us
+  Pa -- ter, De -- us %245
+  Pa -- ter o -- mni -- po --
+  tens.
+
+  Do -- mi -- ne %252
+  Fi -- li
+  u -- ni --
+  ge -- ni -- te, %255
+  Je -- su
+  Chri -- ste,
+  Je -- su
+  Chri -- ste,
+  Do -- mi -- ne %260
+  De -- _ us,
+  A -- gnus
+  De -- i,
+  Fi -- li -- us
+  Pa -- tris, %265
+  Fi -- li -- us
+  Pa -- tris,
+
+  A -- gnus %270
+  De -- i,
+
+  Fi -- li -- us %274
+  Pa -- tris, %275
+  Fi -- li -- us
+  Pa -- _
+  _ _
+  _ _
+  _ _ %280
+  _ _
+  _ _ tris,
+  Fi -- li -- us Pa --
+  tris, A -- gnus
+  De -- i, Fi -- li -- us %285
+  Pa --
+  tris, A -- gnus
+  De -- i, Fi -- li -- us
+  Pa --
+  tris. %290 finis
+}
