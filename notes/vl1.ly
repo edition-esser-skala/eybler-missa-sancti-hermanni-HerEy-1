@@ -655,3 +655,31 @@ DomineViolinoI = {
     q4 r\fermata \bar "||" %296 finis
   }
 }
+
+QuiTollisViolinoI = {
+  \relative c' {
+    \clef treble
+    \key a \minor \time 4/4 \tempoQuiTollis
+      \set Score.currentBarNumber = #297
+    r16^\conSord e'(\pE d c) h( a gis a) \slurDashed h( e, dis e) f( e dis e) \slurSolid
+    r f'( e d) e( d c h) c( e d c) h( a gis a)
+    r a( c e) a( a, h c) c( a e' c) h( e h gis)
+    f!( gis h d) f( d h gis) a( c e gis) a( e c a) %300
+    \slurDashed b( e g b) g( e b! g) e( g h e) g,( cis e g) \slurSolid
+    h,( e g h) h,( dis fis h) e,( g h g) g( fis!) fis( e)
+    e( dis) dis( e) fis( dis h a) g( h e g,) fis( e') fis,( dis')
+    e( h' a g) fis( e dis e) f( d) d( h) h( d) d( f)
+    f( f,) f( gis) gis( h) h( d) c( a) a( c) c( e) e( a) %305
+    a( a,) a( cis) cis( e) e( a) a( a,) a( d) d( f) f( d)
+    \slurDashed d( d') d( f,) e( c') c( e,) a( a,) a( c) c( e) e( a)
+    g( g,) g( d') d( g) g( f) e( g) c( g) g( f) f( e)
+    e( d) d( c) c( h) d( f,) e( g) c( e,) d( c') d,( h') \slurSolid
+    c( g' f e) d( c h c) \slurDashed e( d cis d) c( h a g) %310
+    f( e gis h) d( h' a c,) c( a e' c) h( e, gis! h)
+    e( gis) gis( h) \slurSolid h( gis) gis( e) a e c e a, c e a
+    b( f) f( d) \slurDashed d( b') a( c,) \slurSolid h( e) e( gis) a( e c a')
+    \slurDashed a( e h a') gis( e h gis') a( a, c e) a( e c e)
+    a(\p a,) a( a') a( a,) a( g') f( a,) a( f') e( a,) a( e') \slurSolid %315
+    f( a,) a( d) d( f) f( a) e4 r\fermata \bar "||" %316 finis
+  }
+}

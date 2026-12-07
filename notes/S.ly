@@ -576,14 +576,59 @@ GloriaSopranoLyrics = \lyricmode {
   tis. %19 finis
 }
 
+QuiTollisSoprano = {
+  \relative c' {
+    \clef treble
+    \key a \minor \time 4/4 \autoBeamOff \tempoQuiTollis
+      \set Score.currentBarNumber = #297
+    \mvTr c'2\pE^\tuttiE d4 d
+    d2 c4 c
+    r8 c c c c4 h
+    f'4. f8 e4 e %300
+    e4. e8 e4 e
+    e( dis) e r
+    R1
+    g,2 gis4 gis
+    r8 gis gis gis a4 a %305
+    g g8 g f4 f
+    f e a a
+    g2 g4 r
+    R1
+    e'2 e4 d %310
+    r8 d d c16 c c4 h
+    h4. h8 c4 c
+    b4. a8 gis4 a
+    a( gis)\trill a r
+    a4.\p g8 f4 e %315
+    f2 e4 r\fermata \bar "||" %316 finis
+  }
+}
+
+QuiTollisSopranoLyrics = \lyricmode {
+  Qui tol -- lis, %297
+  qui tol -- lis
+  pec -- ca -- ta mun -- di:
+  Mi -- se -- re -- re, %300
+  mi -- se -- re -- re
+  no -- bis.
+
+  Qui tol -- lis
+  pec -- ca -- ta mun -- di: %305
+  Su -- sci -- pe de -- pre --
+  ca -- ti -- o -- nem
+  no -- stram.
+
+  Qui se -- des %310
+  ad dex -- te -- ram Pa -- tris:
+  Mi -- se -- re -- re,
+  mi -- se -- re -- re
+  no -- bis,
+  mi -- se -- re -- re %315
+  no -- bis. %316 finis
+}
 
 
-% Qui tol -- lis pec -- ca -- ta mun -- di:
-% Mi -- se -- re -- re no -- bis.
-% Qui tol -- lis pec -- ca -- ta mun -- di:
-% Su -- sci -- pe de -- pre -- ca -- ti -- o -- nem no -- stram.
-% Qui se -- des ad dex -- te -- ram Pa -- tris:
-% Mi -- se -- re -- re no -- bis.
+
 % Quo -- ni -- am tu so -- lus san -- ctus, tu so -- lus Do -- mi -- nus,
 % tu so -- lus al -- tis -- si -- mus, Je -- su Chri -- ste.
 % Cum San -- cto Spi -- ri -- tu in glo -- ri -- a De -- i Pa -- tris, a -- men.

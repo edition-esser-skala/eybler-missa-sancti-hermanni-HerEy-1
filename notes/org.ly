@@ -1276,3 +1276,54 @@ DomineBassFigures = \figuremode {
   r2 %295
   r %296 finis
 }
+
+QuiTollisOrgano = {
+  \relative c {
+    \clef bass
+    \key a \minor \time 4/4 \tempoQuiTollis
+      \set Score.currentBarNumber = #297
+    \mvTrh a8\fp-\tuttiE a' a a gis,\fp gis' gis gis
+    gis,\fp gis' gis gis a,\fp a' a a
+    a,\fp a' f dis e e, e' e
+    d\fp d' d d c,\fp c' c c %300
+    c,\fp c' c c h, h' ais ais,
+    h\fp h' h h e, g a g
+    fis e dis dis e c a h
+    e,\fp e' e e d\fp d' d d
+    d,\fp d' d d c,\fp c' c c %305
+    cis,\fp cis' cis cis d,\fp d' c c,
+    h h c c f, f fis fis
+    g g g g c e a g
+    f e d h c a' f g
+    c,\fp c' c c g,\fp g' g g %310
+    gis,16\fp gis' gis gis a,\fp a' a a e,8\fp e' e e
+    d,\fp d' d d c,\fp c' c c
+    d,\fp d' d dis e e a, a
+    e\fp e' e e a,4 r
+    a a a a %315
+    a2 a4 r\fermata \bar "||" %316 finis
+  }
+}
+
+QuiTollisBassFigures = \figuremode {
+  r2 <6 5> %297
+  <\t \t>1
+  r4. <7 _+>8 <6 4>4 <5 _+>
+  <4\+ _!>2 <6> %300
+  <7- 5!> <6 4>4 <7 _+>
+  <6 4> <5\+ _+>2 <6\\>8 <6>
+  <6\\>4 <6 5 _+>2 <6\\ 5>8 <5\+ _+>
+  r2 <4\+ _!>
+  <\t \t> <6> %305
+  <6 5!>2. <6- 4 2>4
+  <6 5>2 <_!>4 <7>
+  <4> <3>2 <6>8 q
+  q q q <6 5>4. q4
+  r2 <6 4>4 <5 3> %310
+  <6 5> <9 4>8 <8 3> <6 4>4 <5 _+>
+  <\t \t>2 <6>
+  <6->4. <7 _+>8 <5! _+>4 <6 4>
+  <5 \t> <\t _+>2.
+  <8 _!>4 <\t _+>8 <7! \t> <6 4>4 <5 _+> %315
+  <6 4>2 <5 _+> %316 finis
+}

@@ -742,3 +742,54 @@ DomineBassoLyrics = \lyricmode {
   Pa --
   tris. %290 finis
 }
+
+QuiTollisBasso = {
+  \relative c {
+    \clef bass
+    \key a \minor \time 4/4 \autoBeamOff \tempoQuiTollis
+      \set Score.currentBarNumber = #297
+    \mvTr a'2\pE^\tuttiE gis4 gis
+    gis2 a4 a
+    r8 a f dis e4 e
+    d4. d8 c4 c %300
+    c4. c8 h4 ais
+    h2 e4 r
+    R1
+    e2 d!4 d
+    r8 d d d c4 c %305
+    cis cis8 cis d4 c
+    h c f, fis
+    g2 c4 r
+    R1
+    c2 g'4 g, %310
+    r8 gis a a16 a e'4 e
+    d4. d8 c4 c
+    d4. dis8 e4 a,
+    e'2 a,4 r
+    a\p a a a %315
+    a2 a4 r\fermata \bar "||" %316 finis
+  }
+}
+
+QuiTollisBassoLyrics = \lyricmode {
+  Qui tol -- lis, %297
+  qui tol -- lis
+  pec -- ca -- ta mun -- di:
+  Mi -- se -- re -- re, %300
+  mi -- se -- re -- re
+  no -- bis.
+
+  Qui tol -- lis
+  pec -- ca -- ta mun -- di: %305
+  Su -- sci -- pe de -- pre --
+  ca -- ti -- o -- nem
+  no -- stram.
+
+  Qui se -- des %310
+  ad dex -- te -- ram Pa -- tris:
+  Mi -- se -- re -- re,
+  mi -- se -- re -- re
+  no -- bis,
+  mi -- se -- re -- re %315
+  no -- bis. %316 finis
+}

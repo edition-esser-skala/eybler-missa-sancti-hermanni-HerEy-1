@@ -68,6 +68,7 @@ tempoGloria = \tempoMarkup "Allegro"
 tempoLaudamus = \tempoMarkup "Allegro moderato"
 tempoGratias = \tempoMarkup "Andante"
 tempoDomine = \tempoMarkup "Allegro spirituoso"
+tempoQuiTollis = \tempoMarkup "Adagio non molto"
 
 
 \include "notes/fl1.ly"

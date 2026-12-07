@@ -751,3 +751,54 @@ GratiasAltoLyrics = \lyricmode {
   tu --
   am. %210 finis
 }
+
+QuiTollisAlto = {
+  \relative c' {
+    \clef treble
+    \key a \minor \time 4/4 \autoBeamOff \tempoQuiTollis
+      \set Score.currentBarNumber = #297
+    \mvTr e2\pE^\tuttiE e4 e
+    e2 e4 e
+    r8 e f fis e4 e
+    gis4. gis8 a4 a %300
+    g4. g8 g4 g
+    g( fis) g r
+    R1
+    e2 f!4  f
+    r8 f f f e4 e %305
+    e e8 e d4 d
+    d c c e
+    d2 e4 r
+    R1
+    g2 g4 g %310
+    r8 e e e16 e e4 e
+    e4. e8 e4 e
+    d4. c8 h4 c
+    h2 c4 r
+    e4.\p e8 d4 cis %315
+    d2 cis4 r\fermata \bar "||" %316 finis
+  }
+}
+
+QuiTollisAltoLyrics = \lyricmode {
+  Qui tol -- lis, %297
+  qui tol -- lis
+  pec -- ca -- ta mun -- di:
+  Mi -- se -- re -- re, %300
+  mi -- se -- re -- re
+  no -- bis.
+
+  Qui tol -- lis
+  pec -- ca -- ta mun -- di: %305
+  Su -- sci -- pe de -- pre --
+  ca -- ti -- o -- nem
+  no -- stram.
+
+  Qui se -- des %310
+  ad dex -- te -- ram Pa -- tris:
+  Mi -- se -- re -- re,
+  mi -- se -- re -- re
+  no -- bis,
+  mi -- se -- re -- re %315
+  no -- bis. %316 finis
+}

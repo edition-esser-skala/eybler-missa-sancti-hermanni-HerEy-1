@@ -394,3 +394,31 @@ DomineViola = {
     c,4 r\fermata \bar "||" %296 finis
   }
 }
+
+QuiTollisViola = {
+  \relative c' {
+    \clef alto
+    \key a \minor \time 4/4 \tempoQuiTollis
+      \set Score.currentBarNumber = #297
+    e8\pE e e e e e e e
+    e e e e e e e e
+    e e f fis e e e e
+    h h h h c c c c %300
+    g'! g g g g g g g
+    g g fis fis g h c h
+    a g fis fis e e c h
+    g e' e e f f f f
+    f f f f e e e e %305
+    e e e e d d d d
+    d d c c c c e e
+    d d d d e g c h
+    a g f g c, a a g
+    g e' e e e e d d %310
+    h h a a a a gis gis
+    e' e e e e e e e
+    d d d c h h c c
+    h h h h c4 r
+    c4\pE^\critnote cis8 e d4 cis %315
+    d2 cis4 r\fermata \bar "||" %316 finis
+  }
+}

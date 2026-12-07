@@ -758,3 +758,54 @@ LaudamusTenoreLyrics = \lyricmode {
   ri -- fi -- ca -- mus
   te. %102 finis
 }
+
+QuiTollisTenore = {
+  \relative c' {
+    \clef "treble_8"
+    \key a \minor \time 4/4 \autoBeamOff \tempoQuiTollis
+      \set Score.currentBarNumber = #297
+    \mvTr a2\pE^\tuttiE h4 h
+    h2 a4 a
+    r8 a a a a4 gis
+    h4. h8 c4 c %300
+    b4. b8 h4 cis
+    h2 h4 r
+    R1
+    h2 h4 h
+    r8 h h h c4 c %305
+    a a8 a a4 as
+    g g a c
+    c( h) c r
+    R1
+    c2 c4 h %310
+    r8 h h a16 a a4 gis
+    gis4. gis8 a4 a
+    f4. fis8 e4 e
+    e2 e4 r
+    c'\p cis d a %315
+    a2 a4 r\fermata \bar "||" %316 finis
+  }
+}
+
+QuiTollisTenoreLyrics = \lyricmode {
+  Qui tol -- lis, %297
+  qui tol -- lis
+  pec -- ca -- ta mun -- di:
+  Mi -- se -- re -- re, %300
+  mi -- se -- re -- re
+  no -- bis.
+
+  Qui tol -- lis
+  pec -- ca -- ta mun -- di: %305
+  Su -- sci -- pe de -- pre --
+  ca -- ti -- o -- nem
+  no -- stram.
+
+  Qui se -- des %310
+  ad dex -- te -- ram Pa -- tris:
+  Mi -- se -- re -- re,
+  mi -- se -- re -- re
+  no -- bis,
+  mi -- se -- re -- re %315
+  no -- bis. %316 finis
+}

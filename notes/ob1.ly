@@ -426,3 +426,31 @@ DomineOboeI = {
     c4 r\fermata \bar "||" %296 finis
   }
 }
+
+QuiTollisOboeI = {
+  \relative c' {
+    \clef treble
+    \key a \minor \time 4/4 \tempoQuiTollis
+      \set Score.currentBarNumber = #297
+    c'2\pE d
+    d c
+    c c4 h
+    h2 c %300
+    e1
+    e4 dis e r
+    R1
+    h2 h~
+    h c %305
+    e d
+    f4 e a2
+    d,^\critnote e4 r
+    R1
+    e2. d4 %310
+    r8 d d c c4 h
+    h2 c
+    f4. fis8 gis4 a~
+    a gis a r
+    R1 %315
+    R\fermata \bar "||" %316 finis
+  }
+}
