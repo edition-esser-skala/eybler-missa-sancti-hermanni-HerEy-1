@@ -683,3 +683,167 @@ QuiTollisViolinoII = {
     f( a,) a( d) d( f) f( a) e4 r\fermata \bar "||" %316 finis
   }
 }
+
+QuoniamViolinoII = {
+  \relative c' {
+    \clef treble
+    \key f \major \time 3/4 \tempoQuoniam
+      \set Score.currentBarNumber = #317
+    a'4\fE^\senzaSord f g
+    a b g
+    a \tuplet 3/2 4 { f'8 e d c b a }
+    a4 g f %320
+    \tuplet 3/2 4 { e8-! g-! b-! b-! g-! e-! f-! a-! c,-!
+    e-! g-! b-! b-! g-! e-! f-! a-! c,-!
+    d g b } a4 g\trill
+    a r r
+    a\pE f g %325
+    a b g
+    a \tuplet 3/2 4 { f'8 e d c b a }
+    a4 g f
+    f2.
+    e4 e c' %330
+    e2 d4
+    c8(\pp h c g e c)
+    e'8( d) f( e) g( f)
+    a( gis a f e d)
+    e,2 g8 f %335
+    e2 \tuplet 3/2 4 { g8\f c e }
+    e4 d \tuplet 3/2 4 { g,8 h d }
+    d4 c r
+    e,8\p d d2
+    d8 c c2 %340
+    \grace g'8 g'4 f8 e d cis
+    e, f g f f4
+    f a f
+    e2 g8 f
+    e4 r c %345
+    h r h
+    c r c'
+    h r d,
+    c \tuplet 3/2 4 { g'8 a h c d e }
+    a,4 \tuplet 3/2 4 { a8 h c d e f } %350
+    h,4 \tuplet 3/2 4 { h8 c d e f g }
+    c,4 \tuplet 3/2 4 { c8 d e f g a }
+    f4.\fp e8 d4
+    c8( d e f g a)
+    g( f e d) a4 %355
+    g8 g g g g g
+    \tuplet 3/2 4 { g-!\fE e'-! e-! e-! d-! c-! a'-! g-! f-!
+    e-! e-! e-! e-! d-! c-! a'-! g-! f-!
+    e-! c-! d-! e-! f-! d-! e-! e-! c-! }
+    c4 g g %360
+    g r r
+    e\pE c d
+    e f d
+    e\cresc d'8 c f e
+    e4. d8 c4 %365
+    c\pE r c
+    c r d
+    e g,2
+    g8(\fE f e d c h)
+    c( e f g a b!) %370
+    a4\pE f g
+    a b g
+    a \tuplet 3/2 4 { f'8 e d c b a }
+    a4 g f
+    b2.\fp %375
+    a4 g f
+    \appoggiatura a8 g4 f e
+    f r \tuplet 3/2 4 { c'8\f f a }
+    a4\fp g \tuplet 3/2 4 { c,8 e g }
+    g4\fp f r %380
+    a,8 g g2
+    g8 f f2
+    a4 g8 es d4
+    d2.
+    d2 d4 %385
+    c2~ c8 e
+    f4 r f
+    g r g
+    f \tuplet 3/2 4 { c'8 d e f g a }
+    g4 r r %390
+    c, \tuplet 3/2 4 { c8 d e f g a }
+    f,4 b g~
+    g c a~
+    a d \tuplet 3/2 4 { f8 a b }
+    b4.\f a8 g4 %395
+    f r r
+    f, r r
+    f8 f f f e e
+    \tuplet 3/2 4 { f-! a-! a-! a-! g-! f-! d'-! c-! b-!
+    a-! a-! a-! a-! g-! f-! d'-! c-! b-! %400
+    a-! a-! a-! a-! f'-! f-! f-! f-! f-! }
+    f2\fermata e4
+    f \tuplet 3/2 4 { f,8\cresc f f g g g
+    a a a b b b c c c\! } \bar "|" %404 finis
+  }
+}
+
+CumSanctoViolinoII = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoCumSancto
+      \set Score.currentBarNumber = #405
+    \tuplet 3/2 4 { d'8-!\fE fis,-! a-! d-! a-! fis-! d-! fis-! a-! d-! a-! fis-!
+    d-! g-! b-! d-! b-! g-! d-! g-! b-! d-! b-! g-!
+    e-! gis-! h-! d-! h-! gis-! e-! gis-! h-! d-! h-! gis-!
+    e-! a-! cis-! a-! e-! cis-! d-! f-! a-! d-! a-! f-!
+    d-! g!-! h-! d-! h-! f-! e-! g-! c-! e-! c-! g-!
+    \parOn d-\parenthesize-! g-! h-! d-! h-! g-! e-! g-! \parOff c-\parenthesize-! } e4 %410
+    d2. c4 \noBreak
+    d1\fermata \bar "||"
+    \tempoCumSanctoB r8 c16 d e f g e f e f g a g a h
+    c c, e g c c, c' h a h g a fis g a fis
+    g d g f e f g e f f, f f' f a a d %415
+    h c d h c h a g f e f a g f e d
+    e e, g c e e, e' d c e a c c c, c c'
+    h g d c h c d h e e, g c e e, e e'
+    d e c d h d d g c c, e a c c, c c'
+    c a a c, h d g h a a, a a' a a, a a' %420
+    g8 c,16 d e f g e f f, f f' f d g f
+    e e, e e' e8 f16 g a c, f g a a g f
+    g g, f f' e c d e f a a d d d, d' c
+    h c d h c h a g f e f a g f e d
+    e c a a' g g, f f' e d c a' a a, a' fis %425
+    g16. d32 d8\trill g16 f e d c c, c' d e e, e' fis
+    g g, g' a h h a g a a, c e a a, a' g
+    fis g a fis g h, h g' g a, a g' f a, a f'
+    e8 c16 f e f g e f a a d h c d h
+    c c, e g c c, c b' a f c a a c h d %430
+    c c, c' d e e d c d d, d d' d a d c
+    h c d h c e a c c d, d c' h d, d h'
+    c c, c d e e, e' d c c, c' h a c a' g
+    f f, f' e d d, d' c h h, h' a g c g' f
+    e e, e' d c e e a a fis d c h g' g h, %435
+    a g' g a, fis' a a d d h gis d c a' a c,
+    h a' a h, h gis' gis h, a' a, a' g f f, f' e
+    d gis gis a h gis e d c e a c c a e c
+    h d g h d h g f e g g c c g f e
+    d d, d' c h c d e c a a' a a g f e %440
+    d d, d d' d d, d' e f8 d16 e f g a f
+    e cis a h cis d e cis d d, d' e f g a f
+    e g c, d e f g e a a, a' g f f a f
+    e cis a h cis d e cis d a' a d d d, d d'
+    d h gis d c e a c, h a' h a gis! h e, d %445
+    c a c e a a, a a' g e cis e a, cis e g
+    a f d f a, d f a g f e d cis d e cis
+    d a h cis d f a f e f d e cis d e cis
+    d d, d' e f g a f e a, cis e a a, a a'
+    g a, a g' f a d f, g h, h g' g e a g %450
+    f8 d16 e f a g f e f d e cis d e cis
+    d d, d' e f g a f e a a h h cis cis a
+    d d, f a d d, d' c h c a h g g a h
+    c c, e g c c, c' h a a, h c d d, d' c
+    h h c d e e, e' d c c d e f a, a f' %455
+    f g e f d e c d h h c d e g, g e'
+    e f d e c d h c a a h c d d, d' c
+    h8 g16 a h c d h c h c d e d e f
+    g g, g' a h a h g c h a g f e d c
+    h h, h' c d c d h c c, c' d e f g g %460
+    g a, a g' f a, f' f f8 e16 d e g, g e'
+    e a, d c d d, d' c h c d h c e g c
+    c8 h16 a h4 c <h d, g,>
+    <c e, g,> r r2\fermata \bar "|." %464 finis
+  }
+}

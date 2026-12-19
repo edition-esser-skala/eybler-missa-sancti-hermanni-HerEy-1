@@ -1327,3 +1327,328 @@ QuiTollisBassFigures = \figuremode {
   <8 _!>4 <\t _+>8 <7! \t> <6 4>4 <5 _+> %315
   <6 4>2 <5 _+> %316 finis
 }
+
+QuoniamOrgano = {
+  \relative c {
+    \clef bass
+    \key f \major \time 3/4 \tempoQuoniam
+      \set Score.currentBarNumber = #317
+    \mvTr f4\fE-\soloE r r
+    f r r
+    f, r b
+    c e f %320
+    c2 f4
+    e c f
+    b, c c,
+    f a c
+    f\pE r r %325
+    f r r
+    f, r b
+    c e f
+    f, a f
+    c' r r %330
+    g a h
+    c r r
+    f2.~
+    f4 d f
+    g g, g %335
+    c c, r
+    g'\f g' r
+    c, c' r
+    g,\p g' r
+    c, c' c, %340
+    e f8 g a g
+    f2.
+    d2 f4
+    g g, g
+    c c' c, %345
+    d r g,
+    c r e
+    d r h
+    c e c
+    f d f %350
+    g e g
+    a f a
+    g\fp a h
+    c r r
+    f,, r r %355
+    g g' g,
+    c\fE c' f,
+    c c' f,
+    c r e
+    f g g, %360
+    c e g
+    c\pE r r
+    c a f
+    e c c
+    g' g, c %365
+    e r e
+    f r f
+    e8 f g4 g,
+    c8\fE f g4 g,
+    c8 c'4 b!8 a g %370
+    f4\pE r r
+    f, r r
+    f r b
+    c e f
+    b,8 a b c d e %375
+    f4 g a
+    g c c,
+    f f, r
+    c'\fp c' r
+    f,,\fp f' r %380
+    c c' c,
+    f f, g
+    a b8 c d c
+    b2.
+    g4 a b %385
+    c c' c,
+    f f, f'
+    c d e
+    f f, r
+    c' d e %390
+    f f, r
+    b g b
+    c a c
+    d b d
+    c\f d e %395
+    f r r
+    b, r r
+    c2 c,4
+    f r b
+    f' f, b %400
+    f' d h
+    c2\fermata c,4
+    f2 r4
+    f2 r4 \bar "|" %404 finis
+  }
+}
+
+QuoniamBassFigures = \figuremode {
+  r2. %317
+  r
+  r
+  <8 6>4 <6 5>2 %320
+  <7>2.
+  <6 5>
+  <6>4 <6 4> <5 3>
+  r2.
+  r %325
+  r
+  r
+  <8 6>4 <6 5>2
+  r2.
+  r %330
+  <8 6 _!>4 <\t \t \t> <6 5>
+  r2.
+  <7>4 <6>2
+  r2.
+  <6 4>2 <5 3>4 %335
+  r2.
+  <8 6 _!>4 <7 5 \t>2
+  <9 4>4 <8 3>2
+  <8 6 _!>4 <7 5 \t>2
+  <9 4>4 <8 3>2 %340
+  r4. <6 _->8 <6 4> <6 4\+>
+  <6>2.
+  r
+  <6 4!>2 <5 3>4
+  r2. %345
+  <6!>2 <7 _!>4
+  r2.
+  <6!>2 <7 _!>4
+  r2.
+  r %350
+  r4 <5!>2
+  r2.
+  <9 7 _!>4 <\t \t 3>8 <7 5> <5 3>4
+  r2.
+  r %355
+  <6 4>2 <7 _!>4
+  r2.
+  r
+  r
+  <6 5>4 <6 4> <7 _!> %360
+  r2.
+  r
+  r4 <6> <4! 2>
+  <6>2.
+  <8 6 _!>4 <\t \t \t>8 <7 5 \t>4. %365
+  <6>2.
+  <5>2 <4 _!>4
+  <6> <6 4> <7 _!>
+  r <6 4> <5 _!>
+  r4. <2>8 <6> q %370
+  r2.
+  r
+  r
+  <8 6>4 <6 5>2
+  r2. %375
+  r4 <6> q
+  r <6 4> <5 3>
+  r2.
+  <8 6>4 <7 5>2
+  <9 4>4 <8 3>2 %380
+  <8 6>4 <7 5>2
+  <9 4>4 <8 3>2
+  r4. <6 _->8 <6 4> <6 4\+>
+  <6>2.
+  r %385
+  <6 4!>2 <5 3>4
+  r2.
+  <7>
+  r
+  q %390
+  r
+  r
+  r
+  r
+  <9 7 3>4 <\t \t 3>8 <7 5> <5 3>4 %395
+  r2.
+  r
+  <6 4>2 <7 3>4
+  r2.
+  r %400
+  r2 <7>4
+  <6 4>2 <7 3>4
+  r2.
+  <5 3>4 <6 4> <7- 5> %404 finis
+}
+
+CumSanctoOrgano = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoCumSancto
+      \set Score.currentBarNumber = #405
+    \mvTr fis4\fE-\tuttiE fis fis fis
+    g g g g
+    gis gis gis gis
+    a a d, d
+    h h c c
+    g1~ %410
+    \once \tieDashed g~ \noBreak
+    g\fermata \bar "||"
+    \tempoCumSanctoB r8 c c c f4. f8 \noBreak
+    e4 r8 e a4. a8
+    g4 r8 c, f f16 f f8 f %415
+    f4 e d2
+    << {
+      r8^\critnote g g g c4. c8 %417
+      h4 r8 h e4. e8
+      d4 r8 g, c c16 c c8 c
+      c4 h a2 %420
+    } \\ {
+      c,4 r r8 e a fis %417
+      g d g16 f e d c8 c' e, fis
+      g a h a16 g a8 e a g
+      fis d g2 f4 %420
+    } >>
+    e8 d c b a4 g
+    c2 r8 a c d
+    e d c4 f, f'
+    g a f g
+    e8 f e d c4 a8 d %425
+    g,2 c
+    h4 \clef "treble_8" g'^\critnote c, c'
+    d e c d
+    e8 \clef bass c,[ c c] f4. f8
+    e4 r8 e a4. a8 %430
+    g4 r8 c, f f16 f f8 f
+    f4 e d2
+    c4 r r f8. e16
+    d8. c16 h4 r e8. d16
+    c8. h16 a8 c d4 e %435
+    c d e a,
+    d e f d8 c
+    h4 e a,8 h c a
+    d4 h c8 d e c
+    g4 gis a2 %440
+    \clef "treble_8" h'2 a8 \clef bass d,[ d d]
+    g4. g8 f4 r8 f
+    b4. b8 a4 r8 d,
+    g g16 g g8 g g4 f
+    e a, d e %445
+    a, r r8 e' a g
+    f4 d g8 e a g
+    f4 f, g2
+    a2. a'4
+    cis, d e2 %450
+    d8 d d d g4. g8
+    f d d d g4. g8
+    f e d e16 f g8 g, g' f
+    e d c d16 e f8 e d e16 f
+    g8 f e f16 g a8 g f e %455
+    d4. e16 f g8 f e d
+    c4. d16 e f8 e d e16 f
+    g2 g,~-\tastoE
+    g1~
+    g~ %460
+    \tieDashed g~
+    g~ \tieSolid
+    g2 c4 g
+    c r r2\fermata \bar "|." %464 finis
+  }
+}
+
+CumSanctoBassFigures = \figuremode {
+  <6 5>1 %405
+  <_->
+  <6 5 _!>
+  <_+>
+  <6! 5>
+  <5 3>2 <6 4> %410
+  <5 \t> <\t 3>4 <4 2>
+  <5 3>1
+  r
+  r
+  r %415
+  r
+  r
+  r
+  r
+  r %420
+  <6>2 q4 <7 _!>
+  r2 r8 <6>4.
+  q8 q4. q4 <\t>8 <5>
+  <7>2 <6 5>
+  <6>2. <6\\>4 %425
+  r2 <3>4. <4\+>8
+  <6>2 q4 <\t>8 <5>
+  <7 _+>2 <6 5>4 <_!>
+  r2 <5>4 <6>8 <2>
+  <6>2 q %430
+  <6 4> <6>4. <5>8
+  <4 2>4 <\t \t> <7> <6>
+  r1
+  r4 <\fivehat>2.
+  r2 <7 _+> %435
+  <6 5>4 <_+> <7 _+>2
+  <6 5>4 <_+> r4. <6>8
+  <6\\>1
+  <6 4! 3>
+  r4 <6 5> <4> <3> %440
+  <7> <6> q2
+  <4\+ 2> <6>
+  <4 2!> <6>
+  <4\+ 2> <5 \t>4 <6>
+  <7 _+> <_!> <6 5> <_+> %445
+  r2 r8 <6\\ _!>4.
+  <6>2 <4\+ 2>
+  <6> <4\+ 2>
+  <6 5>4 <\t 4> <7 _+>2
+  <6 5> <7>4 <6\\> %450
+  r2 <4\+ 2>
+  <6> <4\+ 2>
+  <6>1
+  q
+  r %455
+  r
+  r
+  r
+  r
+  r %460
+  r
+  r2 <5 3>4 <6 4>
+  <5 \t>4 <\t 3>2.
+  r1 %464 finis
+}

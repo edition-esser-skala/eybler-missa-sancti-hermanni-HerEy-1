@@ -460,3 +460,133 @@ QuiTollisOboeII = {
     R\fermata \bar "||" %316 finis
   }
 }
+
+QuoniamOboeII = {
+  \relative c' {
+    \clef treble
+    \key f \major \time 3/4 \tempoQuoniam
+      \set Score.currentBarNumber = #317
+    R2.*3 %319
+    a''4\fE g f %320
+    g2 f4
+    g2 f4
+    g f e
+    f r r
+    R2.*3 %327
+    a4\pE g f
+    f2.
+    e4 r r %330
+    e2 d4\trill
+    c r r
+    R2.*2
+    e,2 g8 f %335
+    e4 r r
+    e' d r
+    d c r
+    R2.*5 %343
+    e,2 g8 f
+    e4 r r %345
+    d'2.
+    c
+    d
+    c
+    R2.*3 %352
+    f4.\fp e8 d4
+    c r r
+    R2. %355
+    e,2 g8 f
+    e4\fE r f'(
+    e) r f(
+    e) r r
+    d c h %360
+    c r r
+    R2.*3
+    e4.\pE d8 c4 %365
+    e2.
+    f
+    g8 r c,4 h
+    c r r
+    r r8 e( f g) %370
+    a4 r r
+    R2.*2
+    a4 g f
+    b2.\fp %375
+    a4 g f
+    g f e
+    f r r
+    a g r
+    g f r %380
+    R2.*5 %385
+    a,2 c8 b
+    a4 r f'
+    g2.
+    f
+    g %390
+    f4 r r
+    R2.*3
+    b4.\f a8 g4 %395
+    f r r
+    R2.
+    a,2 c8 b
+    a2 b4(
+    a) r b( %400
+    a) d f
+    f2\fermata e4
+    f f, g
+    a b c \bar "|" %404 finis
+  }
+}
+
+CumSanctoOboeII = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoCumSancto
+      \set Score.currentBarNumber = #405
+    d'4\fE r r2
+    R1*4
+    h2 c~ %410
+    c h4 a \noBreak
+    h1\fermata \bar "||"
+    \tempoCumSanctoB R1*12 %424
+    r8 g g g c4. c8 %425
+    h4 r8 h e4. e8
+    d4 r8 g, c c16 c c8 c
+    c4 h a2
+    g4 r r8 a d h
+    c g c16 b a g f8 f' a, h %430
+    c d e d16 c d8 a d c
+    h g c2 h4
+    c c8. h16 a8. g16 f4
+    r h8. a16 g8. f16 e4
+    r c' c8 c16 c h8 h %435
+    a4 d8 d d d c c
+    h2 a4 r
+    R1
+    h2 c
+    h a %440
+    a4 g a r
+    r8 a h cis d e f4
+    e8 c d e f e d4
+    cis8 a h cis d2
+    h4 a2 gis4 %445
+    a2 cis
+    d4 r r2
+    a a
+    a4 r r2
+    cis4 d2 cis4 %450
+    d r r8 cis cis cis
+    d4. d8 cis a h cis
+    d4. c8 h a g a16 h
+    c4. h8 a h16 c d8 c
+    h c16 d e8 d c d16 e f4~ %455
+    f8 e d c h c16 d e4~
+    e8 d c h a h16 c d8 c
+    h g g g c4. c8
+    h g g g c4. c8
+    h g g g c4 e~ %460
+    e8 a, d4. c16 h c4
+    a d8 c h4 c~
+    c8 h16 a h4 c d
+    e r r2\fermata \bar "|." %464 finis
+  }
+}

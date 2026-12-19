@@ -802,3 +802,120 @@ QuiTollisAltoLyrics = \lyricmode {
   mi -- se -- re -- re %315
   no -- bis. %316 finis
 }
+
+CumSanctoAlto = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \autoBeamOff \tempoCumSancto
+      \set Score.currentBarNumber = #405
+    \mvTr a'2\fE^\tuttiE a4 a
+    g4. g8 g2
+    e e4 e
+    e4. e8 f4 f
+    f f8 f e4 e
+    d2 e %410
+    d2.( c4) \noBreak
+    d1\fermata \bar "||"
+    \tempoCumSanctoB R1*8 %420
+    r8 c c c f4. f8
+    e4 r8 e a4. a8
+    g4 r8 c, f f16 f f8 f
+    f4 e d2
+    c4 r r8 e([ a fis)] %425
+    g d( g16[ f e d] c8[ c' e, fis])
+    g a h[ a16 g] a8[ e a g]
+    fis[ d] g2 f4
+    e8 d[( c b] a4 g)
+    c2 r8 a([ c d] %430
+    e[ d)] c4 f, f'
+    g a f g
+    e c'8.([ h16] a8.[ g16)] f4
+    r h8.([ a16] g8.[ f16)] e4
+    r a a8 a16 a g8 g %435
+    g4 fis8 fis gis gis16 gis a8 a
+    a4( gis) a r
+    r8 e e e a4. a8
+    g!4 r8 g c4. c8
+    h4 r8 e, a a16 a a8 a %440
+    a4 g f2
+    e8 cis([ d e] f[ g)] a4
+    g8[ e f g] a[ g] f4
+    a e d2
+    d4( e f e8[ d)] %445
+    c a' a a e4. e8
+    f4 r8 f cis4. cis8
+    d4 r8 a' e e16 e e8 e
+    e4 f g2~
+    g4 d d( cis) %450
+    d r r8 cis cis cis
+    d4. d8 cis cis d e16 e
+    f4. e8 d c h c16([ d)]
+    e4. d8 c[ d16 e] f8[ e]
+    d[ e16 f] g8[ f] e[ f16 g] a4~ %455
+    a8[ g f e] d[ e16 f] g4~
+    g8[ f e d] c[ d16 e] f8[ e]
+    d4 r r8 c c c
+    g'4 f e r
+    r8 g g g16 g g8 g e4~ %460
+    e8 a d4.( c16[ h]) c4
+    a4. a8 g4 g
+    g2 g4 g
+    g r r2\fermata \bar "|." %464 finis
+  }
+}
+
+CumSanctoAltoLyrics = \lyricmode {
+  Cum San -- cto %405
+  Spi -- ri -- tu,
+  cum San -- cto
+  Spi -- ri -- tu in
+  glo -- ri -- a De -- i
+  Pa -- tris, %410
+  a --
+  men,
+
+  cum San -- cto Spi -- ri -- %421
+  tu in glo -- ri --
+  a, in glo -- ri -- a De -- i
+  Pa -- tris, a --
+  men, a -- %425
+  men, a --
+  men, a -- _ _
+  _ _ _
+  men, a --
+  men, a -- %430
+  men, a -- _
+  _ _ _ _
+  men, a -- men,
+  a -- men,
+  in glo -- ri -- a De -- i %435
+  Pa -- tris, in glo -- ri -- a De -- i
+  Pa -- tris,
+  cum San -- cto Spi -- ri --
+  tu in glo -- ri --
+  a, in glo -- ri -- a De -- i %440
+  Pa -- tris, a --
+  men, a -- men,
+  a -- _ _
+  _ _ men,
+  a -- %445
+  men, cum San -- cto Spi -- ri --
+  tu in glo -- ri --
+  a, in glo -- ri -- a De -- i
+  Pa -- tris, a --
+  men, a -- %450
+  men, cum San -- cto
+  Spi -- ri -- tu in glo -- ri -- a,
+  De -- i Pa -- tris, a -- men,
+  a -- _ _ _
+  _ _ _ _ %455
+  _ _
+  _ _
+  men, cum San -- cto
+  Spi -- ri -- tu
+  in glo -- ri -- a De -- i Pa -- %460
+  tris, a -- men,
+  a -- men, a -- men,
+  a -- men, a --
+  men. %464 finis
+}

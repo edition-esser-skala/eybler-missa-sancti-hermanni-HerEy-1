@@ -627,14 +627,279 @@ QuiTollisSopranoLyrics = \lyricmode {
   no -- bis. %316 finis
 }
 
+QuoniamSoprano = {
+  \relative c' {
+    \clef treble
+    \key f \major \time 3/4 \autoBeamOff \tempoQuoniam
+      \set Score.currentBarNumber = #317
+    R2.*8 %324
+    \mvTr c'4(\pE^\solo a) b %325
+    c( d) e
+    f( \tuplet 3/2 4 { a8[ g f)] e([ d c)] }
+    c4( b) a
+    a2.
+    g4 c e %330
+    g2 f4
+    e2 r4
+    e8[ d f e g f]
+    a[ gis a f] e([ d)]
+    c2( e8[ d)] %335
+    c4 r r
+    R2.
+    r4 r g8([ g')]
+    g([ f)] f2
+    f8([ e)] e2 %340
+    g4 f8([ e)] d([ cis)]
+    cis([ d)] e([ d)] d4
+    a' g8([ f)] e([ d)]
+    c!2 e8([ d)]
+    c4 r g' %345
+    \tuplet 3/2 4 { f8([ e d] c[ h a)] g([ a f)]
+    e([ f g)] } g4 r
+    \tuplet 3/2 4 { f'8([ e d] c[ h a)] g([ a f)]
+    e([ f)] g } g4 r
+    a \tuplet 3/2 4 { a8([ h c)] d([ e f)] } %350
+    h,4 \tuplet 3/2 4 { h8([ c d)] e([ f g)] }
+    c,4 \tuplet 3/2 4 { c8([ d e)] f([ g a)] }
+    a4. g8 f4
+    e8[ f g a h c]
+    h[ a g f] e([ d)] %355
+    c2( e8[ d)]
+    c4 r r
+    R2.*4 %361
+    g4( e) f
+    g( a) h
+    c( f8[ e)] a([ g)]
+    g4.( f8) e4 %365
+    g f8([ e)] d([ c)]
+    a'4 g8([ f)] e([ d)]
+    g a c,4( \grace e8 d4)
+    c r r
+    R2. %370
+    c4( a) b!
+    c( d) e
+    f( \tuplet 3/2 4 { a8[ g f)] e([ d c)] }
+    c4( b) a
+    d2. %375
+    c4 b a
+    c8([ b] a4) g
+    f r r
+    R2.
+    r4 r a8([ c)] %380
+    c([ b)] b2
+    b8([ a)] a2
+    c4 b8([ a)] g([ fis)]
+    fis([ g)] a([ g)] g4
+    d' c8([ b)] a([ g)] %385
+    f2 a8([ g)]
+    f4 r a(
+    \tuplet 3/2 4 { b8[ a g] g'[ f e)] d([ c b)]
+    a([ d c)] } c4 r
+    \tuplet 3/2 4 { b8([ a g] g'[ f e)] d([ c b)] %390
+    a([ d c)] } c4 r
+    d \tuplet 3/2 4 { d,8([ e f)] g([ a b)] }
+    e,4 \tuplet 3/2 4 { e8([ f g)] a([ b c)] }
+    f,4 \tuplet 3/2 4 { f8([ g a)] b([ c d)] }
+    d4. c8 b4 %395
+    a8[ b c d e f]
+    e[ d c b] a([ g)]
+    f2( a8[ g)]
+    f4 r r
+    R2.*2 %401
+    f4.\fermata g8 g4\trill
+    f4 r r
+    R2. \bar "|" %404 finis
+  }
+}
+
+QuoniamSopranoLyrics = \lyricmode {
+  Quo -- ni -- %325
+  am tu
+  so -- lus
+  san -- ctus,
+  tu
+  so -- lus al -- %330
+  tis -- si --
+  mus,
+  Je --
+  _ su
+  Chri -- %335
+  ste,
+
+  tu
+  so -- lus
+  san -- ctus, %340
+  tu so -- lus
+  Do -- mi -- nus,
+  so -- lus al --
+  tis -- si --
+  mus, tu %345
+  so -- lus
+  san -- ctus,
+  so -- lus
+  Do -- mi -- nus,
+  tu so -- lus %350
+  san -- ctus, tu
+  so -- lus al --
+  tis -- si -- mus,
+  Je --
+  _ su %355
+  Chri --
+  ste.
+
+  Quo -- ni -- %362
+  am tu
+  so -- lus
+  san -- ctus, %365
+  so -- lus al --
+  tis -- si -- mus,
+  Je -- su Chri --
+  ste.
+  %370
+  Quo -- ni --
+  am tu
+  so -- lus
+  san -- ctus,
+  tu %375
+  so -- lus al --
+  tis -- si --
+  mus,
+
+  tu %380
+  so -- lus
+  san -- ctus,
+  tu so -- lus
+  Do -- mi -- nus,
+  so -- lus al -- %385
+  tis -- si --
+  mus, Je --
+  su
+  Chri -- ste,
+  Je -- su %390
+  Chri -- ste,
+  tu so -- lus
+  san -- ctus, tu
+  so -- lus al --
+  tis -- si -- mus, %395
+  Je --
+  _ su
+  Chri --
+  ste,
+
+  Je -- su Chri -- %402
+  ste. %403 finis
+}
+
+CumSanctoSoprano = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \autoBeamOff \tempoCumSancto
+      \set Score.currentBarNumber = #405
+    \mvTr c'2\fE^\tutti c4 c
+    b4. b8 b2
+    h h4 h
+    a4. a8 a4 a
+    g g8 g g4 g
+    g2 g %410
+    g1 \noBreak
+    g\fermata \bar "||"
+    \tempoCumSanctoB R1*12 %424
+    r8 g g g c4. c8 %425
+    h4 r8 h e4. e8
+    d4 r8 g, c c16 c c8 c
+    c4 h a2
+    g4 r r8 a[( d h])
+    c g c16[ b a g] f8[ f' a, h] %430
+    c[ d] e[ d16 c] d8[ a d c]
+    h[ g] c2 h4
+    c e8.([ d16] c8.[ h16)] a4
+    r d8.([ c16] h8.[ a16)] g4
+    r c c8 c16 c h8 h %435
+    a4 d8 d d d16 d c8 c
+    h2 a4 f8([ e]
+    gis4. h8) a4. c8(
+    h[ c] d[ c16 d)] e4. e8(
+    d[ c h e]) e2 %440
+    d4.( e8) f4 r
+    r8 a, a a d4. d8
+    c4 r8 c f4. f8
+    e4 r8 a, d d16 d d8 d
+    d4 c h2 %445
+    a cis
+    d8 a a a e4. e8
+    f4 r8 f cis4. cis8
+    d4 r8 a' e e16 e e8 e
+    e4 f g2 %450
+    f4 r r8 e e e
+    f4. f8 e8 a h cis16 cis
+    d4. c8 h a g a16([ h)]
+    c4. h8 a[ h16 c] d8[ c]
+    h[ c16 d] e8[ d] c[ d16 e] f4~ %455
+    f8[ e d c] h[ c16 d] e4~
+    e8[ d c h] a[ h16 c] d8[ c]
+    h g g g c4. c8
+    h4 h e4. e8
+    d4 h c8[ e] g4~ %460
+    g8[ c,] f4. e16[ d] e4~
+    e8[ d16 c] d8[ c] h4 c~
+    c8[ h16 a] h4 c d
+    e r r2\fermata \bar "|." %464 finis
+  }
+}
+
+CumSanctoSopranoLyrics = \lyricmode {
+  Cum San -- cto %405
+  Spi -- ri -- tu,
+  cum San -- cto
+  Spi -- ri -- tu in
+  glo -- ri -- a De -- i
+  Pa -- tris, %410
+  a --
+  men,
+
+  cum San -- cto Spi -- ri -- %425
+  tu in glo -- ri --
+  a, in glo -- ri -- a De -- i
+  Pa -- tris, a --
+  men, a --
+  men, a -- _ _ %430
+  _ _ _
+  _ _ _
+  men, a -- men,
+  a -- men,
+  in glo -- ri -- a De -- i %435
+  Pa -- tris, in glo -- ri -- a De -- i
+  Pa -- tris, a --
+  men, a --
+  men, a --
+  men, %440
+  a -- men,
+  cum San -- cto Spi -- ri --
+  tu in glo -- ri --
+  a, in glo -- ri -- a De -- i
+  Pa -- tris, a -- %445
+  men, a --
+  men, cum San -- cto Spi -- ri --
+  tu in glo -- ri --
+  a, in glo -- ri -- a De -- i
+  Pa -- tris, a -- %450
+  men, cum San -- cto
+  Spi -- ri -- tu in glo -- ri -- a
+  De -- i Pa -- tris, a -- men,
+  a -- _ _ _
+  _ _ _ _ %455
+  _ _
+  _ _
+  men, cum San -- cto Spi -- ri --
+  tu in glo -- ri --
+  a, a -- _ _ %460
+  _ _ _
+  _ _ _
+  _ men, a --
+  men. %464 finis
+}
 
 
-% Quo -- ni -- am tu so -- lus san -- ctus, tu so -- lus Do -- mi -- nus,
-% tu so -- lus al -- tis -- si -- mus, Je -- su Chri -- ste.
-% Cum San -- cto Spi -- ri -- tu in glo -- ri -- a De -- i Pa -- tris, a -- men.
-
-
-% ## Credo
 
 % Cre -- do in u -- num De -- um,
 % Pa -- trem o -- mni -- po -- ten -- tem,

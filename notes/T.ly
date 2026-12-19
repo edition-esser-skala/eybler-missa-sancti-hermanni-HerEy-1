@@ -809,3 +809,128 @@ QuiTollisTenoreLyrics = \lyricmode {
   mi -- se -- re -- re %315
   no -- bis. %316 finis
 }
+
+CumSanctoTenore = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoCumSancto
+      \set Score.currentBarNumber = #405
+    \mvTr d2\fE^\tuttiE d4 d
+    d4. d8 d2
+    d d4 d
+    cis4. cis8 d4 d
+    d d8 d c4 c
+    h2 c~ %410
+    c h4( a) \noBreak
+    h1\fermata \bar "||"
+    \tempoCumSanctoB R1*4 %416
+    r8 g g g c4. c8
+    h4 r8 h e4. e8
+    d4 r8 g, c c16 c c8 c
+    c4 h a2 %420
+    g4 r r8 a([ d h)]
+    c g( c16[ b a g] f8[ f' a, h])
+    c d e[ d16 c] d8[ a d c]
+    h[ g] c2 h4
+    c8 a([ g f] e4 d) %425
+    g2 r8 e([ g a]
+    h[ a)] g4 c, c'
+    d e c d
+    e e,8([ g)] f4 d8([ g)]
+    c,2 f %430
+    e4 r8 e a4 d~
+    d a2 f4
+    g r r a8.([ g16]
+    f8.[ e16)] d4 r g8.([ f16]
+    e8.[ d16)] c8 e fis fis16 fis g8 g %435
+    e'4 d8 d h h16 h c8 e
+    f4( e8[ d)] c a a a
+    d4. d8 c4 r8 c
+    f4. f8 e4 r8 a,
+    d d16 d d8 d d4 c %440
+    h2 a4 d
+    cis8[ a h cis] d[ e] f4
+    e8 c[ d e] f[ e] d4
+    cis2 a
+    gis4( a2 gis4) %445
+    a e8[( f] g4 f8[ e])
+    d4 r r e'(
+    a,8[ h16 cis)] d4 r a
+    a d8 d cis4 cis
+    a d h( a) %450
+    a r r8 a a a
+    a4. a8 a4. a8
+    a[ g] f[ g16 a] h4. a8
+    g[ f] e[ f16 g] a8[ g] f[ g16 a]
+    h8[ a] g[ a16 h] c8[ h a g] %455
+    f4. g16[ a] h8[ a g f]
+    e4. f16[ g] a8[ g] f[ g16 a]
+    h4 r r2
+    r8 g g g c4. c8
+    h4 d c4. e,16 e %460
+    a4. g16([ f)] g4. f16([ e)]
+    a4 f'8([ e)] d4 e
+    d2 e4 h
+    c r r2\fermata \bar "|." %464 finis
+  }
+}
+
+CumSanctoTenoreLyrics = \lyricmode {
+  Cum San -- cto %405
+  Spi -- ri -- tu,
+  cum San -- cto
+  Spi -- ri -- tu in
+  glo -- ri -- a De -- i
+  Pa -- tris, __ %410
+  a --
+  men,
+
+  cum San -- cto Spi -- ri -- %417
+  tu in glo -- ri --
+  a, in glo -- ri -- a De -- i
+  Pa -- tris, a -- %420
+  men, a --
+  men, a --
+  men, a -- _ _
+  _ _ _
+  men, a -- %425
+  men, a --
+  men, a -- _
+  _ _ _ _
+  men, a -- men, a --
+  men, a -- %430
+  men, a -- men, a --
+  men, a --
+  men, a --
+  men, a --
+  men, in glo -- ri -- a De -- i %435
+  Pa -- tris, in glo -- ri -- a De -- i
+  Pa -- tris, cum San -- cto
+  Spi -- ri -- tu in
+  glo -- ri -- a, in
+  glo -- ri -- a De -- i Pa -- tris, %440
+  a -- men, a --
+  _ _ _
+  men, a -- _ _
+  _ men,
+  a -- %445
+  men, a --
+  men, a --
+  men, in
+  glo -- ri -- a De -- i
+  Pa -- tris, a -- %440
+  men, cum San -- cto
+  Spi -- ri -- tu, a --
+  _ _ _ _
+  _ _ _ _
+  _ _ _ %445
+  _ _ _
+  _ _ _ _
+  men,
+  cum San -- cto Spi -- ri --
+  tu in glo -- ri -- a %450
+  De -- i Pa -- tris,
+  a -- men, a -- men,
+  a -- men, a --
+  men. %454 finis
+}

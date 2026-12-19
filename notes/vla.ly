@@ -422,3 +422,160 @@ QuiTollisViola = {
     d2 cis4 r\fermata \bar "||" %316 finis
   }
 }
+
+QuoniamViola = {
+  \relative c' {
+    \clef alto
+    \key f \major \time 3/4 \tempoQuoniam
+      \set Score.currentBarNumber = #317
+    c4\fE a b
+    c d e
+    f \tuplet 3/2 4 { a8 g f e d c }
+    c4 b\trill a %320
+    g e a
+    g e a
+    d c b\trill
+    a r r
+    f'\pE r r %325
+    f r r
+    f c d
+    e2 f4
+    c2.
+    c4 r r %330
+    g'2 g4
+    g r r
+    a2.
+    a4 f8( a g f)
+    g4 g, g %335
+    g r r
+    g'\f g r
+    g g r
+    g,\pE h g
+    g2 r4 %340
+    g' a8 b! f e
+    a,2.
+    a2 a4
+    g2 g4
+    g r g %345
+    g r g
+    g r g'
+    g r g,
+    g2 e'4
+    c f d~ %350
+    d g e~
+    e a f
+    h,\fp c d
+    \slurDashed e8( f g a h c)
+    h( a g f) \slurSolid f4 %355
+    e8 e e e f f
+    \tuplet 3/2 4 { e8-!\fE e-! e-! g-! f-! e-! c'-! h-! a-!
+    g-! g-! g-! g-! f-! e-! c'-! h-! a-!
+    g-! e-! f-! g-! a-! h-! c-! g-! e-! }
+    a4 e f %360
+    e r r
+    c\pE r r
+    c r r
+    c f8 e a g
+    g2 g4 %365
+    g r g
+    f r h
+    c e, \grace g8 f4
+    e\fE r r
+    r8 c( d e f g) %370
+    a4\pE a, b!
+    c d e
+    f \tuplet 3/2 4 { a8 g f e d c }
+    c2 c4
+    f2.\fpE %375
+    a,4 b c
+    d c c8 b
+    a4 r r
+    c2\f r4
+    c2\f r4 %380
+    c2.\p
+    c2 r4
+    c d8 es b a
+    a b c b b4
+    b b c8 b %385
+    a2 c8 b
+    a4 r c
+    c r c
+    c \tuplet 3/2 4 { c8 d e f g a }
+    c,4 r r %390
+    c \tuplet 3/2 4 { c8 d e f g a }
+    d,4 \tuplet 3/2 4 { d8 e f g a b }
+    e,4 \tuplet 3/2 4 { e8 f g a b c }
+    f,4 \tuplet 3/2 4 { f8 g a b c d }
+    e,4\f f g %395
+    c, r r
+    b r r
+    a8 a a a b b
+    \tuplet 3/2 4 { a8-! c-! c-! c-! b-! a-! f'-! e-! d-!
+    c-! c-! c-! c-! b-! a-! f'-! e-! d-! %400
+    f-! f-! f-! f-! f-! f-! d-! d-! d-! }
+    c2\fermata b4
+    a r r
+    a2 r4 \bar "|" %404 finis
+  }
+}
+
+CumSanctoViola = {
+  \relative c' {
+    \clef alto
+    \key c \major \time 4/4 \tempoCumSancto
+      \set Score.currentBarNumber = #405
+    d2\fE d4 d
+    d2 d
+    d d4 d
+    a a d d
+    d d c c
+    g1~
+    g
+    g\fermata \bar "||"
+    \tempoCumSanctoB R1*8 %420
+    r8 c c c f4. f8
+    e4 r8 e a4. a8
+    g4 r8 c, f f16 f f8 f
+    f4 e d2
+    c4 r r8 e a fis %425
+    g d g16 f e d c8 c' e, fis
+    g a h a16 g a8 e a g
+    fis d g2 f4
+    e8 d c b a4 g
+    c2 r8 a c d %430
+    e d c4 f, f'
+    g a f g
+    e c'8. h16 a8. g16 f4
+    r h8. a16 g8. f16 e4
+    r a a8 a16 a g8 g %435
+    g4 fis8 fis gis gis16 gis a8 a
+    a4 gis a r
+    r8 e e e a4. a8
+    g!4 r8 g c4. c8
+    h4 r8 e, a a16 a a8 a %440
+    a4 g f2
+    e8 cis d e f g a4
+    g8 e f g a g f4
+    a e d2
+    d4 e f e8 d %445
+    c a' a a e4. e8
+    f4 r8 f cis4. cis8
+    d4 r8 a' e e16 e e8 e
+    e4 f g2~
+    g4 d2 cis4 %450
+    d r r8 cis cis cis
+    d4. d8 cis cis d e16 e
+    f4. e8 d c h c16 d
+    e4. d8 c d16 e f8 e
+    d e16 f g8 f e f16 g a4~ %455
+    a8 g f e d e16 f g4~
+    g8 f e d c d16 e f8 e
+    d4 r r8 c c c
+    g'4 f e r
+    r8 g g g g g e4~ %460
+    e8 a d4. c16 h c4
+    a4. a8 g4 g
+    g2 g4 g
+    g r r2\fermata \bar "|." %464 finis
+  }
+}

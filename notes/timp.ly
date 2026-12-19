@@ -156,3 +156,23 @@ DomineTimpani = {
     c4 r\fermata \bar "||" %296 finis
   }
 }
+
+CumSanctoTimpani = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoCumSancto
+      \set Score.currentBarNumber = #405
+    R1*7 \noBreak %412
+    R1\fermata \bar "||"
+    \tempoCumSanctoB R1*40 %452
+    r2 r4 g\fE
+    c r r2
+    g4 r r2 %455
+    R1*2
+    g4 r r2
+    R1*3 %461
+    r2 g4 c
+    g8 g16 g g8 g c4 g
+    c r r2\fermata \bar "|." %464 finis
+  }
+}

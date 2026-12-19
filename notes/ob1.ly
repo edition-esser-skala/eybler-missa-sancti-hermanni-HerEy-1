@@ -454,3 +454,137 @@ QuiTollisOboeI = {
     R\fermata \bar "||" %316 finis
   }
 }
+
+QuoniamOboeI = {
+  \relative c' {
+    \clef treble
+    \key f \major \time 3/4 \tempoQuoniam
+      \set Score.currentBarNumber = #317
+    R2.*3 %319
+    c''4\fE b a %320
+    b2 a4
+    b2 a4
+    b a g
+    \pao f r r
+    R2.*3 %327
+    c'4\pE b a
+    a2.
+    g4 r r %330
+    g2 f4\trill
+    e r r
+    R2.*2
+    c2 e8 d %335
+    c4 r r
+    g' f r
+    f e r
+    R2.*5 %343
+    c2 e8 d
+    c4 r r %345
+    f2.
+    e
+    f
+    e
+    R2.*3 %352
+    a4.\fp g8 f4
+    e r r
+    R2. %355
+    c2 e8 d
+    c4\fE r a'(
+    g) r a(
+    g) r r
+    f e d %360
+    \pao c r r
+    R2.*3
+    g'4.\pE f8 e4 %365
+    g2.
+    a
+    \pao g8 r e4 d
+    \pao c r r
+    r r8 g'( a b!) %370
+    c4 r r
+    R2.*2
+    c4 b a
+    d2.\fp %375
+    c4 b a
+    b a g
+    \pao f r r
+    c' b r
+    b a r %380
+    R2.*5 %385
+    f2 a8 g
+    f4 r a
+    b2.
+    a
+    b %390
+    a4 r r
+    R2.*3
+    d4.\f c8 b4 %395
+    a r r
+    R2.
+    f2 a8 g
+    f4 c d(
+    c) r d( %400
+    c) f a
+    a2\fermata g4
+    \pao f a, b
+    c d es \bar "|" %404 finis
+  }
+}
+
+CumSanctoOboeI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoCumSancto
+      \set Score.currentBarNumber = #405
+    \pao d'4\fE r r2
+    R1*4
+    d2 e %410
+    d1 \noBreak
+    d\fermata \bar "||"
+    \tempoCumSanctoB R1*8 %420
+    r8 c c c f4. f8
+    e4 r8 e a4. a8
+    g4 r8 c, f f16 f f8 f
+    f4 e d2
+    \pa c4 r r8 e a fis %425
+    g d g16 f e d c8 c' e, fis
+    g a h a16 g a8 e a g
+    fis d g2 f4
+    e8 d c b a4 g
+    c2 r8 a c d %430
+    e d c4 f, f'
+    g a f g \pd
+    e e8. d16 c8. h16 a4
+    r d8. c16 h8. a16 g4
+    r a' a8 a16 a g8 g %435
+    g4 fis8 h h h a a
+    a4 gis a r
+    R1
+    d,2 e
+    d c %440
+    d4. e8 f4 r
+    r8 cis d e f g a4
+    g8 e f g a g f4
+    e8 cis d e \pa d2
+    d4 c h2 %445
+    a \pd e'
+    f4 r r2
+    d cis
+    d4 r r2
+    e4 f g2 %450
+    f4 r r8 e e e
+    f4. f8 e cis d e
+    f4. e8 d c h c16 d
+    e4. d8 c d16 e f8 e
+    d e16 f g8 f e f16 g a4~ %455
+    a8 g f e d e16 f g4~
+    g8 f e d c d16 e f8 e
+    \pa d4 r r8 c c c
+    g'4 f e8 c c c
+    g'4. f8 e c \pd g'4~ %460
+    g8 c, f4. e16 d \once \tieDashed e4~
+    e8 d16 c f8 e d4 e
+    d2 e4 h'
+    c r r2\fermata \bar "|." %464 finis
+  }
+}
