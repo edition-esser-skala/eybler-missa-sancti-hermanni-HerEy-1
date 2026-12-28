@@ -590,3 +590,66 @@ CumSanctoOboeII = {
     e r r2\fermata \bar "|." %464 finis
   }
 }
+
+CredoOboeII = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 3/4 \tempoCredo
+    c'2.\fE
+    c
+    d4 c h
+    c c r
+    c c8 c c c %5
+    c4 h r8 h
+    d d d4 d8 d
+    d4 c c8 c
+    h4. h8 g4
+    a4. a8 a4 %10
+    g4. g8 h4
+    e8 c h4 a
+    h r r
+    h2 c8 h
+    h4. a8 a4 %15
+    a g2
+    fis4 r r
+    fis4. fis8 g4
+    a4. a8 g4~
+    g8 a g4 fis %20
+    g r r
+    g4. g8 g g
+    gis2 gis4
+    gis2 gis4
+    a d c %25
+    c h r
+    gis2.
+    a
+    g!
+    g4. f8 f4 %30
+    d'2.
+    c
+    c8 d c4 h
+    c r r
+    g2. %35
+    g
+    f4. f8 f f
+    e4 f g
+    g f r
+    a2 a4 %40
+    cis2 d4
+    d2 cis4
+    d r d
+    d2.
+    c %45
+    d
+    c4 d c
+    c h r
+    r r g
+    c c c %50
+    h2.
+    c4 r r
+    R2.
+    c4. d8 h4
+    c r8 e d d %55
+    e4 r r\fermata \bar "||" %56 finis
+  }
+}

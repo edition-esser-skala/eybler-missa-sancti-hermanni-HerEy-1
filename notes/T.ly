@@ -934,3 +934,124 @@ CumSanctoTenoreLyrics = \lyricmode {
   a -- men, a --
   men. %454 finis
 }
+
+CredoTenore = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 3/4 \autoBeamOff \tempoCredo
+    \mvTr g2.\fE^\tuttiE
+    a2 a4
+    a( g) g
+    g g r
+    c c8 c c c %5
+    c4 h r8 h
+    h h d4 d8 d
+    d4 c c8 c
+    h4. h8 c4
+    e4. e8 d4 %10
+    d4. d8 e4
+    e d d
+    h r r
+    d4. d8 d d
+    d4. d8 d4 %15
+    h8 h h2
+    h4 r r
+    h4. h8 h4
+    h4. h8 h4
+    c h h %20
+    g r r
+    h4. h8 h h
+    h2 h4
+    h2 h4
+    c d e %25
+    e8. e16 e4 r
+    h h h
+    c2 c4
+    a a a
+    a4. a8 a4 %30
+    g2 g4
+    g4. g8 a4
+    a8 a g2
+    g4 r r
+    c4. c8 c4 %35
+    c c c
+    c4. c8 c c
+    c2 c4
+    c c r
+    a2 a4 %40
+    a4. a8 a4
+    b( a) a
+    a r a
+    g g g
+    g4. g8 g4 %45
+    g g g
+    g g g
+    g g r
+    R2.
+    r4 r c %50
+    g' g, f'
+    e8.([ d16)] c4 c
+    c\p c c
+    c4.(\f d8 h4)
+    c r r %55
+    R2.\fermata \bar "||" %56 finis
+  }
+}
+
+CredoTenoreLyrics = \lyricmode {
+  Cre --
+  do in
+  u -- num
+  De -- um,
+  Pa -- trem o -- mni -- po -- %5
+  ten -- tem, fa --
+  cto -- rem coe -- li et
+  ter -- rae, vi -- si --
+  bi -- li -- um
+  o -- mni -- um %10
+  et in -- vi --
+  si -- bi -- li --
+  um.
+  Et in u -- num
+  Do -- mi -- num %15
+  Je -- sum Chri --
+  stum,
+  Fi -- li -- um
+  De -- i u --
+  ni -- ge -- ni -- %20
+  tum,
+  et ex Pa -- tre
+  na -- tum
+  an -- te
+  o -- mni -- a %25
+  sae -- cu -- la.
+  De -- um de
+  De -- o,
+  lu -- men de
+  lu -- mi -- ne, %30
+  De -- um
+  ve -- rum de
+  De -- o ve --
+  ro.
+  Ge -- ni -- tum %35
+  non fa -- ctum,
+  con -- sub -- stan -- ti --
+  a -- lem
+  Pa -- tri,
+  per quem %40
+  o -- mni -- a
+  fa -- cta
+  sunt. Qui
+  pro -- pter nos
+  ho -- mi -- nes %45
+  et pro -- pter
+  no -- stram sa --
+  lu -- tem
+
+  de -- %50
+  scen -- dit de
+  coe -- lis, de --
+  scen -- dit de
+  coe --
+  lis. %55 finis
+}

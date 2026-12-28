@@ -899,24 +899,128 @@ CumSanctoSopranoLyrics = \lyricmode {
   men. %464 finis
 }
 
+CredoSoprano = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 3/4 \autoBeamOff \tempoCredo
+    \mvTr c'2.\fE^\tuttiE
+    c2 c4
+    d( c) h
+    c c r
+    e e8 e e e %5
+    e4 d r8 d
+    f f f4 f8 f
+    f4 e e8 e
+    d4. d8 e4
+    c4. c8 d4 %10
+    h4. h8 h4~
+    h8 c h4( a8) a
+    g4 r r
+    h4. h8 c h
+    h4. a8 a4 %15
+    a8 a \appoggiatura a g2
+    fis4 r r
+    fis4. fis8 g4
+    a4. a8 g4~
+    g8 a g4 fis %20
+    e r r
+    g4. g8 g g
+    gis2 gis4
+    gis2 gis4
+    a h c %25
+    c8. h16 h4 r
+    e e e
+    e2 e4
+    e e e
+    e4. d8 d4 %30
+    d2 d4
+    c4. c8 c4
+    c8 d c4( h)
+    c r r
+    e4. e8 e4 %35
+    e e e
+    f4. f8 e d
+    c2 b4
+    b a r
+    a2 a4 %40
+    cis4. cis8 d4
+    d2 cis4
+    d r d
+    d d d
+    c!4. c8 c4 %45
+    d d d
+    c f e
+    e d d
+    g g, f'
+    e8.([ d16)] c4 c %50
+    h8.([ a16)] g4 h
+    c8.([ d16)] e4 e
+    es\p es es
+    e4.(\f f8 d4)
+    c r r %55
+    R2.\fermata \bar "||" %56 finis
+  }
+}
+
+CredoSopranoLyrics = \lyricmode {
+  Cre --
+  do in
+  u -- num
+  De -- um,
+  Pa -- trem o -- mni -- po -- %5
+  ten -- tem, fa --
+  cto -- rem coe -- li et
+  ter -- rae, vi -- si --
+  bi -- li -- um
+  o -- mni -- um %10
+  et in -- vi --
+  si -- bi -- li --
+  um.
+  Et in u -- num
+  Do -- mi -- num %15
+  Je -- sum Chri --
+  stum,
+  Fi -- li -- um
+  De -- i u --
+  ni -- ge -- ni -- %20
+  tum,
+  et ex Pa -- tre
+  na -- tum
+  an -- te
+  o -- mni -- a %25
+  sae -- cu -- la.
+  De -- um de
+  De -- o,
+  lu -- men de
+  lu -- mi -- ne, %30
+  De -- um
+  ve -- rum de
+  De -- o ve --
+  ro.
+  Ge -- ni -- tum %35
+  non fa -- ctum,
+  con -- sub -- stan -- ti --
+  a -- lem
+  Pa -- tri,
+  per quem %40
+  o -- mni -- a
+  fa -- cta
+  sunt. Qui
+  pro -- pter nos
+  ho -- mi -- nes %45
+  et pro -- pter
+  no -- stram sa --
+  lu -- tem de --
+  scen -- dit de
+  coe -- lis, de -- %50
+  scen -- dit de
+  coe -- lis, de --
+  scen -- dit de
+  coe --
+  lis. %55 finis
+}
 
 
-% Cre -- do in u -- num De -- um,
-% Pa -- trem o -- mni -- po -- ten -- tem,
-% fa -- cto -- rem coe -- li et ter -- rae,
-% vi -- si -- bi -- li -- um o -- mni -- um
-% et in -- vi -- si -- bi -- li -- um.
-% Et in u -- num Do -- mi -- num Je -- sum Chri -- stum,
-% Fi -- li -- um De -- i u -- ni -- ge -- ni -- tum,
-% et ex Pa -- tre na -- tum an -- te o -- mni -- a sae -- cu -- la.
-% De -- um de De -- o, lu -- men de lu -- mi -- ne,
-% De -- um ve -- rum de De -- o ve -- ro,
-% ge -- ni -- tum non fa -- ctum,
-% con -- sub -- stan -- ti -- a -- lem Pa -- tri,
-% per quem o -- mni -- a fa -- cta sunt.
-% Qui pro -- pter nos ho -- mi -- nes
-% et pro -- pter no -- stram sa -- lu -- tem
-% de -- scen -- dit de coe -- lis.
 
 % Et in -- car -- na -- tus est de Spi -- ri -- tu San -- cto
 % ex Ma -- ri -- a Vir -- gi -- ne, et ho -- mo fa -- ctus est.

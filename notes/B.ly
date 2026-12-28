@@ -924,3 +924,122 @@ CumSanctoBassoLyrics = \lyricmode {
   men, a --
   men. %464 finis
 }
+
+CredoBasso = {
+  \relative c {
+    \clef bass
+    \key c \major \time 3/4 \autoBeamOff \tempoCredo
+    \mvTr c2.\fE^\tuttiE
+    a2 a'4
+    f( g) g,
+    c c r
+    c c8 c e c %5
+    g'4 g, r8 g
+    g g h4 h8 g
+    c4 c e8 c
+    g'4. f8 e([ c)]
+    a4( a'8) g fis4 %10
+    g4. fis8 e4
+    c d d
+    g, r r
+    g'4. g8 fis g
+    d4. d8 d4 %15
+    dis8 dis e2
+    h4 r r
+    a'4. a8 g4
+    fis4. dis8 e4(
+    c8) a h4 h %20
+    e r r
+    e4. e8 e e
+    d!2 d4
+    d2 d4
+    c h a %25
+    e'8. e16 e4 r
+    e e d
+    c2 c4
+    cis cis cis
+    d4. d8 d4 %30
+    h2 h4
+    c!4. h8 a([ g)]
+    f f g2
+    c4 r r
+    c4. c8 c4 %35
+    b b b
+    a4. a8 b b
+    c4( d) e
+    f f, r
+    f'2 f4 %40
+    e4. e8 d4
+    g( a) a,
+    d r c!
+    h h h
+    c4. c8 c4 %45
+    h h h
+    c d c
+    g' g, r
+    R2.*2 %50
+    r4 r g'
+    c c, e
+    fis\p fis fis
+    g2(\f g,4)
+    c r r %55
+    R2.\fermata \bar "||" %56 finis
+  }
+}
+
+CredoBassoLyrics = \lyricmode {
+  Cre --
+  do in
+  u -- num
+  De -- um,
+  Pa -- trem o -- mni -- po -- %5
+  ten -- tem, fa --
+  cto -- rem coe -- li et
+  ter -- rae, vi -- si --
+  bi -- li -- um
+  o -- mni -- um %10
+  et in -- vi --
+  si -- bi -- li --
+  um.
+  Et in u -- num
+  Do -- mi -- num %15
+  Je -- sum Chri --
+  stum,
+  Fi -- li -- um
+  De -- i u --
+  ni -- ge -- ni -- %20
+  tum,
+  et ex Pa -- tre
+  na -- tum
+  an -- te
+  o -- mni -- a %25
+  sae -- cu -- la.
+  De -- um de
+  De -- o,
+  lu -- men de
+  lu -- mi -- ne, %30
+  De -- um
+  ve -- rum de
+  De -- o ve --
+  ro.
+  Ge -- ni -- tum %35
+  non fa -- ctum,
+  con -- sub -- stan -- ti --
+  a -- lem
+  Pa -- tri,
+  per quem %40
+  o -- mni -- a
+  fa -- cta
+  sunt. Qui
+  pro -- pter nos
+  ho -- mi -- nes %45
+  et pro -- pter
+  no -- stram sa --
+  lu -- tem
+
+  de -- %51
+  scen -- dit, de --
+  scen -- dit de
+  coe --
+  lis. %55 finis
+}

@@ -200,3 +200,42 @@ CumSanctoClarinoI = {
     e r r2\fermata \bar "|." %464 finis
   }
 }
+
+CredoClarinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 3/4 \tempoCredo
+    c'4\fE r r
+    e r r
+    r e d
+    e e r
+    e e8 e e e %5
+    e4 d r8 d
+    f4 f f
+    f e r
+    d r r
+    R2. %10
+    g4 r r
+    r \pa d d \pd
+    d r r
+    R2.*11 %24
+    r4 e e %25
+    e e r
+    R2.*4 %30
+    r4 d8 d16 d d8 d
+    e4 r r
+    r e d
+    c r r
+    R2.*8 %42
+    r4 r d
+    d d d
+    e4. e8 e4 %45
+    f f f
+    e f e
+    e d r
+    R2.*5 %53
+    e4. f8 d4
+    c r8 e d d %55
+    c4 r r\fermata \bar "||" %56 finis
+  }
+}

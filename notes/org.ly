@@ -1652,3 +1652,124 @@ CumSanctoBassFigures = \figuremode {
   <5 \t>4 <\t 3>2.
   r1 %464 finis
 }
+
+CredoOrgano = {
+  \relative c {
+    \clef bass
+    \key c \major \time 3/4 \tempoCredo
+    \mvTr c8\fE-\tuttiE c'16 h c8 c, c' h
+    a16 a, c e a8 a, a' g
+    f d g f g g,
+    c16-! c'-! h-! a-! g-! a-! g-! f-! e-! f-! e-! d-!
+    c8 c'16 h c8 c,16 d e8 c %5
+    g' g, g'16 g fis e d c h a
+    g8 g'16 fis g8 g,16 a h8 g
+    c c'16 h c8 c,16 d e8 c
+    g' g, g' f e c
+    a'16 a, c e a8 g fis d %10
+    g g, g' fis e d
+    c a d c d d,
+    g16 g' fis e d e d c h c h a
+    g8 g' g g fis g
+    d d, d' e fis e %15
+    dis h e e, g e
+    h'16 h cis dis e dis e fis g fis g ais
+    h8 h, a! a' g g,
+    fis fis'16 e fis8 dis e d
+    c a h a h h %20
+    e16 e fis g a g a h cis h cis dis
+    e8\f e, e\p e e e
+    d,!\p d' d\p d d d
+    d\f d, d'\p d d d
+    c c' h h, a c %25
+    e e, e'16 e fis gis a h cis dis
+    e8 e, e e' d d,
+    c\f c c\p c c c
+    cis\f cis cis\p cis cis cis
+    d d d d d c %30
+    h h h h h h
+    c c, c' h a g
+    f f' g f g g,
+    c16 c' h a g a g f e f e d
+    c8 c'16 h c8 c, e c %35
+    b b'16 a b8 b, b b
+    a g f a b b'
+    c c, d d e e
+    f f, f'16 f e d c b a g
+    f8 f'16 e f8 f, f f' %40
+    e e, e e' d d,
+    g g' a g a a,
+    d d'16 c d8 d, c! c'
+    h h, h h h h
+    c c c c c c %45
+    h h h h h h
+    c c' d d, c e
+    g4 g, r
+    R2.*2 %50
+    r4 r g'
+    c c, e
+    fis8\p fis fis fis fis fis
+    g\f g g g g, g
+    c4 r8 a' f g %55
+    c,4 r r\fermata \bar "||" %56 finis
+  }
+}
+
+CredoBassFigures = \figuremode {
+  r2.
+  r
+  <6>4 <6 4> <5 3>
+  r2.
+  r %5
+  <6 4>4 <5 3>2
+  <7>2.
+  <9 4>4 <8 3>2
+  r <6>4
+  r2 q4 %10
+  r2 <5>4
+  <7 5>8 <10 8> <6 4>4 <5 _+>
+  r2.
+  r2 <6 5>4
+  <6 4>4. <\tllur>8 <6>4 %15
+  <6 5 _+> <9\\ 4> <6>
+  <5\+ _+>2.
+  q4 <\t \t> <6>
+  <6\\>2.
+  r8 <6\\> <6 4>4 <5\+ _+> %20
+  r2.
+  r
+  <4\+ _!>
+  <\t \t>
+  <6>4 <6\\>2 %25
+  <6 4>4 <5 _+>2
+  <_+>2 <\t>4
+  <6>2.
+  <6 5!>
+  <9 4>4. <8 3>4 <\t \t>8 %30
+  <6 5>2.
+  r
+  <7>8 <6> <6 4>4 <5 3>
+  r2.
+  r %35
+  <\t>
+  <6>2 <6 4>8 <5 3>
+  r4 <7> <6 5->
+  <9 4-> <8 3>2
+  <6>2. %40
+  <6\\>
+  <6 5 _->4 <4> <_+>
+  r2 <\t>4
+  <6 5>2.
+  r %45
+  q
+  r4 <4 3>2
+  <6 4>4 <5 3>2
+  r2.
+  r %50
+  r
+  r
+  <7->
+  <6! 4>4. <7 5>8 <5 3>4
+  r2 <6 5>4 %55
+  r2. %56 finis
+}

@@ -73,6 +73,8 @@ tempoQuoniam = \tempoMarkup "Allegro"
 tempoCumSancto = \tempoMarkup "Allegro"
   tempoCumSanctoB = \tempoTitleMarkup "Fuga" "[Allegro]"
 
+tempoCredo = \tempoMarkup "Allegro moderato"
+
 
 \include "notes/fl1.ly"
 \include "notes/fl2.ly"

@@ -176,3 +176,39 @@ CumSanctoTimpani = {
     c r r2\fermata \bar "|." %464 finis
   }
 }
+
+CredoTimpani = {
+  \relative c {
+    \clef bass
+    \key c \major \time 3/4 \tempoCredo
+    c4\fE r r
+    R2.
+    r4 r g
+    c c r
+    c c8 c c c %5
+    c4 g r8 g
+    g4 g g
+    c c r
+    g r r
+    R2. %10
+    g4 r r
+    R2.
+    g4 r r
+    R2.*17 %30
+    r4 g8 g16 g g8 g
+    c4 r r
+    r g g
+    c r r
+    R2.*8 %42
+    r4 r g
+    g r g
+    c r c %45
+    g g g
+    c g c
+    g g r
+    R2.*5 %53
+    g8 g16 g g8 g g g
+    c4 r8 c g g %55
+    c4 r r\fermata \bar "||" %56 finis
+  }
+}

@@ -579,3 +579,66 @@ CumSanctoViola = {
     g r r2\fermata \bar "|." %464 finis
   }
 }
+
+CredoViola = {
+  \relative c' {
+    \clef alto
+    \key c \major \time 3/4 \tempoCredo
+    c8\fE c'16 h c8 c, c' h
+    a16 a, c e a8 a, a' g
+    f d g f g g,
+    c16-! c'-! h-! a-! g-! a-! g-! f-! e-! f-! e-! d-!
+    c4 c8 g' g g %5
+    g4 g r8 g
+    g g g4 g8 g
+    g4 g g8 g
+    g4. g8 g4
+    a4. a8 a4 %10
+    g4. g8 g4~
+    g8 a g4 fis
+    g r r
+    g4. g8 a g
+    g4. fis8 fis4 %15
+    fis8 fis e2
+    dis4 r r
+    dis4. dis8 e4
+    dis4. fis8 e4~
+    e8 fis e4 dis %20
+    e r r
+    e4. e8 e e
+    f!2 f4
+    f2 f4
+    e gis a %25
+    a8. gis16 gis4 r
+    gis gis gis
+    a2 a4
+    g! g g
+    g4. f8 f4 %30
+    f2 f4
+    e4. e8 e4
+    e8 f e4 d
+    e16 c' h a g a g f e f e d
+    c4. g'8 g4 %35
+    g g g
+    a4. a8 g f
+    e4 f g
+    g f r
+    d2 d4 %40
+    g4. g8 f4
+    e2 e4
+    f r f
+    f f f
+    e4. e8 e4 %45
+    f f f
+    e h c
+    c h r
+    r r g'
+    c c, g' %50
+    g g g
+    g g g
+    a\p a a
+    g2.\f
+    e4 r8 a a g %55
+    g4 r r\fermata \bar "||" %56 finis
+  }
+}

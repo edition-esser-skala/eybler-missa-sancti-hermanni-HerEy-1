@@ -847,3 +847,66 @@ CumSanctoViolinoII = {
     <c e, g,> r r2\fermata \bar "|." %464 finis
   }
 }
+
+CredoViolinoII = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 3/4 \tempoCredo
+    <c' e>2\fE r4
+    q2 r4
+    \slurDashed d16( f) f( d) c( e) e( c) h( d) d( h) \slurSolid
+    c e-! d-! c-! h-! c-! h-! a-! g-! a-! g-! f-!
+    e g c e g, c e g c g f e %5
+    e8 c h4 r8 d
+    f32 d e f g a h c d16 h h d d h d d,
+    e d c d c4 c16 e e c
+    d4 d16 h h d e g e c
+    c a c e a a, a a' a fis d c %10
+    h32 g a h c d e fis g16 g, g h h g g h
+    c e a c, h d g h a,16. fis'32 fis8\trill
+    g16-! h-! a-! g-! fis-! g-! fis-! e-! d-! e-! d-! c-!
+    h c32 d e fis g a h16 g d h c a' h, g'
+    h, d g h h, h' a fis a fis d a %15
+    a a' a a, g h e g h g e h'
+    <fis dis> dis, e fis g fis g ais h ais h cis
+    dis fis, fis h h dis dis fis e g g h
+    a h, h a' a h, h a' g h, h g'
+    g e c a' g e h' g fis h fis dis %20
+    e g, a h cis h cis dis e dis e fis
+    g g, g h h g g h h g g h
+    h gis gis h h gis gis h h gis gis h
+    h gis gis h h gis gis h h gis gis h
+    c a a c d h h d e c c e %25
+    e c a e' gis gis, a h cis dis e fis
+    gis h, h e e h h e e gis e h
+    c e c e a, c e c c a a c
+    e a, a e' g! e cis e a, cis e g
+    g a, e' g g a, a f' f a, a f' %30
+    f d d f f h h d d h h f
+    e g g c c e, e c' c e, e c'
+    c e, f d' c e, e c' h d, d h'
+    <c e,> e,-! d-! c-! h-! c-! h-! a-! g-! a-! g-! f-!
+    e g c e e c g c e, g c e %35
+    e, g c e e c g c e, g c e
+    f a, a f' f a, a f' e g, f d'
+    c e, e c' c f, f c' b g' g b,
+    b4 a16 a' g f e d c b!
+    a d d f d f f a a a, a a' %40
+    g a, a cis cis e e g f a a d
+    d e, e d' d e, e d' cis e, e cis'
+    <d d,>4 r f,
+    f16 d e f g a h c! d h g f
+    e c c e e g g c c g g e %45
+    f d e f g a h c d h g f
+    e g c e, f d' d f, e c' c e,
+    e c e c h4 r
+    r r g
+    c c, e %50
+    d8. c16 h4 g'
+    g8. f16 e4 c'
+    c16\p es es c c es es c c es es c
+    e4.\f f8 d4
+    e16 g a h c g e c d8 h' %55
+    c,4 r r\fermata \bar "||" %56 finis
+  }
+}

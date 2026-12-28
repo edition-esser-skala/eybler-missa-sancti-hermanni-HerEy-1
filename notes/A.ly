@@ -919,3 +919,124 @@ CumSanctoAltoLyrics = \lyricmode {
   a -- men, a --
   men. %464 finis
 }
+
+CredoAlto = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 3/4 \autoBeamOff \tempoCredo
+    \mvTr e2.\fE^\tuttiE
+    e2 e4
+    f( e) d
+    e e r
+    g g8 g g g %5
+    g4 g r8 g
+    g g g4 g8 g
+    g4 g g8 g
+    g4. g8 g4
+    a4. a8 a4 %10
+    g4. g8 g4~
+    g8 a g4( fis8) fis
+    g4 r r
+    g4. g8 a g
+    g4. fis8 fis4 %15
+    fis8 fis \appoggiatura fis e2
+    dis4 r r
+    dis4. dis8 e4
+    dis4. fis8 e4~
+    e8 fis e4 dis %20
+    e r r
+    e4. e8 e e
+    f!2 f4
+    f2 f4
+    e gis a %25
+    a8. gis16 gis4 r
+    gis gis gis
+    a2 a4
+    g! g g
+    g4. f8 f4 %30
+    f2 f4
+    e4. e8 e4
+    e8 f e4( d)
+    e r r
+    g4. g8 g4 %35
+    g g g
+    a4. a8 g f
+    e4( f) g
+    g f r
+    d2 d4 %40
+    g4. g8 f4
+    e2 e4
+    f r f
+    f f f
+    e4. e8 e4 %45
+    f f f
+    e h c
+    c h r
+    r r g'
+    c c, e %50
+    d8.([ c16)] h4 g'
+    g8.([ f16)] e4 g
+    a\p a a
+    g2.\f
+    e4 r r %55
+    R2.\fermata \bar "||" %56 finis
+  }
+}
+
+CredoAltoLyrics = \lyricmode {
+  Cre --
+  do in
+  u -- num
+  De -- um,
+  Pa -- trem o -- mni -- po -- %5
+  ten -- tem, fa --
+  cto -- rem coe -- li et
+  ter -- rae, vi -- si --
+  bi -- li -- um
+  o -- mni -- um %10
+  et in -- vi --
+  si -- bi -- li --
+  um.
+  Et in u -- num
+  Do -- mi -- num %15
+  Je -- sum Chri --
+  stum,
+  Fi -- li -- um
+  De -- i u --
+  ni -- ge -- ni -- %20
+  tum,
+  et ex Pa -- tre
+  na -- tum
+  an -- te
+  o -- mni -- a %25
+  sae -- cu -- la.
+  De -- um de
+  De -- o,
+  lu -- men de
+  lu -- mi -- ne, %30
+  De -- um
+  ve -- rum de
+  De -- o ve --
+  ro.
+  Ge -- ni -- tum %35
+  non fa -- ctum,
+  con -- sub -- stan -- ti --
+  a -- lem
+  Pa -- tri,
+  per quem %40
+  o -- mni -- a
+  fa -- cta
+  sunt. Qui
+  pro -- pter nos
+  ho -- mi -- nes %45
+  et pro -- pter
+  no -- stram sa --
+  lu -- tem
+  de --
+  scen -- dit de %50
+  coe -- lis, de --
+  scen -- dit, de --
+  scen -- dit de
+  coe --
+  lis. %55 finis
+}
